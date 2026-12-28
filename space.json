@@ -1,242 +1,272 @@
 [
   {
-    "id": "Sun",
     "name": "الشمس",
     "emoji": "☀️",
-    "image_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2026/10/24/384849_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Sun",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/sun_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/sun_video.mp4",
+    "id": "Sun"
   },
   {
-    "id": "Moon",
     "name": "القمر",
     "emoji": "🌕",
-    "image_url": "https://images-assets.nasa.gov/image/KSC-20170809-PH_KLS02_0009/KSC-20170809-PH_KLS02_0009~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2026/08/13/370344_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Moon",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/moon_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/moon_video.mp4",
+    "id": "Moon"
   },
   {
-    "id": "Earth",
     "name": "الأرض",
     "emoji": "🌍",
-    "image_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002131/GSFC_20171208_Archive_e002131~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2015/09/08/732-138678113_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Earth",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/earth_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/earth_video.mp4",
+    "id": "Earth"
   },
   {
-    "id": "Mercury",
     "name": "عطارد",
     "emoji": "🪨",
-    "image_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000797/GSFC_20171208_Archive_e000797~small.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2022/05/10/116577-708388505_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Mercury",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/mercury_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/mercury_video.mp4",
+    "id": "Mercury"
   },
   {
-    "id": "Venus",
     "name": "الزهرة",
     "emoji": "🌤️",
-    "image_url": "https://images-assets.nasa.gov/image/PIA14936/PIA14936~small.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2022/05/10/116577-708388505_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Venus",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/venus_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/venus_video.mp4",
+    "id": "Venus"
   },
   {
-    "id": "Mars",
     "name": "المريخ",
     "emoji": "🔴",
-    "image_url": "https://images-assets.nasa.gov/image/S91-32389/S91-32389~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2022/08/10/127432-738466672_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Mars",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/mars_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/mars_video.mp4",
+    "id": "Mars"
   },
   {
-    "id": "Jupiter",
     "name": "المشتري",
     "emoji": "🪐",
-    "image_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000795/GSFC_20171208_Archive_e000795~small.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2020/08/30/48563-455410032_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Jupiter",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/jupiter_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/jupiter_video.mp4",
+    "id": "Jupiter"
   },
   {
-    "id": "Saturn",
     "name": "زحل",
     "emoji": "🪐",
-    "image_url": "https://images-assets.nasa.gov/image/PIA14935/PIA14935~small.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2022/02/01/106311-672600347_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Saturn",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/saturn_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/saturn_video.mp4",
+    "id": "Saturn"
   },
   {
-    "id": "Uranus",
     "name": "أورانوس",
     "emoji": "🔵",
-    "image_url": "https://images-assets.nasa.gov/image/PIA01281/PIA01281~thumb.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2022/05/10/116577-708388505_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Uranus",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/uranus_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/uranus_video.mp4",
+    "id": "Uranus"
   },
   {
-    "id": "Neptune",
     "name": "نبتون",
     "emoji": "🌌",
-    "image_url": "https://images-assets.nasa.gov/image/PIA01285/PIA01285~thumb.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2022/05/10/116577-708388505_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Neptune",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/neptune_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/neptune_video.mp4",
+    "id": "Neptune"
   },
   {
-    "id": "Stars",
     "name": "النجوم",
     "emoji": "⭐",
-    "image_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001500/GSFC_20171208_Archive_e001500~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2017/06/28/10339-865412856_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Stars",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/stars_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/stars_video.mp4",
+    "id": "Stars"
   },
   {
-    "id": "Rocket",
     "name": "الصاروخ",
     "emoji": "🚀",
-    "image_url": "https://images-assets.nasa.gov/image/MSFC-1500666/MSFC-1500666~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2015/08/07/8-135682271_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Rocket",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/rocket_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/rocket_video.mp4",
+    "id": "Rocket"
   },
   {
-    "id": "Satellite",
     "name": "القمر الصناعي",
     "emoji": "🛰️",
-    "image_url": "https://images-assets.nasa.gov/image/s07-32-1667/s07-32-1667~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2020/11/09/55990-478348906_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Satellite",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/satellite_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/satellite_video.mp4",
+    "id": "Satellite"
   },
   {
-    "id": "Meteor",
     "name": "الشهب",
     "emoji": "🌠",
-    "image_url": "https://images-assets.nasa.gov/image/GRC-1962-C-61709/GRC-1962-C-61709~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2024/05/21/212913_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Meteor",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/meteor_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/meteor_video.mp4",
+    "id": "Meteor"
   },
   {
-    "id": "Comet",
     "name": "المذنب",
     "emoji": "☄️",
-    "image_url": "https://images-assets.nasa.gov/image/PIA17443/PIA17443~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2024/10/22/237574_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Comet",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/comet_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/comet_video.mp4",
+    "id": "Comet"
   },
   {
-    "id": "Milky Way",
     "name": "المجرة",
     "emoji": "🌌",
-    "image_url": "https://images-assets.nasa.gov/image/PIA18913/PIA18913~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2020/11/09/55990-478348906_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Milky Way",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/milky_way_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/milky_way_video.mp4",
+    "id": "Milky Way"
   },
   {
-    "id": "Astronaut",
     "name": "رائد الفضاء",
     "emoji": "👨‍🚀",
-    "image_url": "https://images-assets.nasa.gov/image/iss071e419164/iss071e419164~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2015/08/10/227-135860408_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Astronaut",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/astronaut_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/astronaut_video.mp4",
+    "id": "Astronaut"
   },
   {
-    "id": "Telescope",
     "name": "التلسكوب",
     "emoji": "🔭",
-    "image_url": "https://images-assets.nasa.gov/image/PIA23644/PIA23644~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2015/08/07/14-135703617_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Telescope",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/telescope_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/telescope_video.mp4",
+    "id": "Telescope"
   },
   {
-    "id": "Crescent",
     "name": "الهلال",
     "emoji": "🌙",
-    "image_url": "https://images-assets.nasa.gov/image/iss071e407666/iss071e407666~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2026/07/28/367134_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Crescent",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/crescent_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/crescent_video.mp4",
+    "id": "Crescent"
   },
   {
-    "id": "Solar Eclipse",
     "name": "كسوف الشمس",
     "emoji": "🌑",
-    "image_url": "https://images-assets.nasa.gov/image/MAF_20240408_NOLAeclipse02/MAF_20240408_NOLAeclipse02~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2026/08/13/370344_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Solar Eclipse",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/solar_eclipse_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/solar_eclipse_video.mp4",
+    "id": "Solar Eclipse"
   },
   {
-    "id": "Andromeda galaxy",
     "name": "مجرة أندروميدا",
     "emoji": "🌌",
-    "image_url": "https://images-assets.nasa.gov/image/PIA25163/PIA25163~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2024/05/26/213804_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Andromeda galaxy",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/andromeda_galaxy_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/andromeda_galaxy_video.mp4",
+    "id": "Andromeda galaxy"
   },
   {
-    "id": "Orion nebula",
     "name": "سديم الجبار",
     "emoji": "🌫️",
-    "image_url": "https://images-assets.nasa.gov/image/PIA04227/PIA04227~small.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2016/03/20/2528-159729627_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Orion nebula",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/orion_nebula_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/orion_nebula_video.mp4",
+    "id": "Orion nebula"
   },
   {
-    "id": "black hole",
     "name": "الثقب الأسود",
     "emoji": "🕳️",
-    "image_url": "https://images-assets.nasa.gov/image/behemoth-black-hole-found-in-an-unlikely-place_26209716511_o/behemoth-black-hole-found-in-an-unlikely-place_26209716511_o~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2015/08/07/10-135702966_medium.mp4",
-    "all_ok": true
+    "englishQuery": "black hole",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/black_hole_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/black_hole_video.mp4",
+    "id": "black hole"
   },
   {
-    "id": "International Space Station",
     "name": "محطة الفضاء الدولية",
     "emoji": "🛰️",
-    "image_url": "https://images-assets.nasa.gov/image/international-space-station-mockup-training_52233924879_o/international-space-station-mockup-training_52233924879_o~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2019/10/16/27980-366792816_medium.mp4",
-    "all_ok": true
+    "englishQuery": "International Space Station",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/international_space_station_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/international_space_station_video.mp4",
+    "id": "International Space Station"
   },
   {
-    "id": "Titan moon",
     "name": "قمر تيتان",
     "emoji": "🪐",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Titan_in_true_color_by_Kevin_M._Gill.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "video_url": "https://cdn.pixabay.com/video/2026/08/13/370344_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Titan moon",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/titan_moon_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/titan_moon_video.mp4",
+    "id": "Titan moon"
   },
   {
-    "id": "Europa moon",
     "name": "قمر يوروبا",
     "emoji": "🧊",
-    "image_url": "https://images-assets.nasa.gov/image/europa02-photoa-plumes1042x1042-160919/europa02-photoa-plumes1042x1042-160919~small.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2026/08/13/370344_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Europa moon",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/europa_moon_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/europa_moon_video.mp4",
+    "id": "Europa moon"
   },
   {
-    "id": "Ganymede moon",
     "name": "قمر غانيميد",
     "emoji": "🌑",
-    "image_url": "https://images-assets.nasa.gov/image/PIA25012/PIA25012~medium.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2026/08/13/370344_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Ganymede moon",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/ganymede_moon_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/ganymede_moon_video.mp4",
+    "id": "Ganymede moon"
   },
   {
-    "id": "Pluto dwarf planet",
     "name": "بلوتو",
     "emoji": "🪨",
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Pluto_in_True_Color_-_High-Res.jpg/3840px-Pluto_in_True_Color_-_High-Res.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "video_url": "https://cdn.pixabay.com/video/2015/09/08/732-138678113_medium.mp4",
-    "all_ok": true
+    "englishQuery": "Pluto dwarf planet",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/pluto_dwarf_planet_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/pluto_dwarf_planet_video.mp4",
+    "id": "Pluto dwarf planet"
   },
   {
-    "id": "aurora borealis",
     "name": "الشفق القطبي",
     "emoji": "🌈",
-    "image_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000614/GSFC_20171208_Archive_e000614~small.jpg",
-    "video_url": "https://cdn.pixabay.com/video/2024/10/16/236537_medium.mp4",
-    "all_ok": true
+    "englishQuery": "aurora borealis",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/aurora_borealis_image.jpg",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/aurora_borealis_video.mp4",
+    "id": "aurora borealis"
   },
   {
-    "id": "neutron star",
     "name": "النجم النيوتروني",
     "emoji": "✨",
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Pulsar_schematic.svg/langar-1280px-Pulsar_schematic.svg.png?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "video_url": "https://cdn.pixabay.com/video/2017/06/28/10339-865412856_medium.mp4",
-    "all_ok": true
+    "englishQuery": "neutron star",
+    "all_ok": true,
+    "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/neutron_star_image.png",
+    "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-space-media-v1/neutron_star_video.mp4",
+    "id": "neutron star"
   }
 ]
