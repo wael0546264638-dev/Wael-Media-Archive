@@ -7,8 +7,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lion_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lion_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lion_sound.mp3",
-  "sound_name": "Lion Growl.wav",
-  "sound_source": "https://freesound.org/people/LilMati/sounds/516829/"
+  "sound_name": "Lion",
+  "sound_source": "https://animalsounds.org/sounds/savannah_desert/lion.mp3",
+  "sound_duration": 4.15
  },
  {
   "id": "elephant",
@@ -18,8 +19,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/elephant_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/elephant_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/elephant_sound.mp3",
-  "sound_name": "Elephant Trumpets Growls.flac",
-  "sound_source": "https://freesound.org/people/D.jones/sounds/527845/"
+  "sound_name": "Elephant",
+  "sound_source": "https://animalsounds.org/sounds/savannah_desert/elephant.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "sheep",
@@ -29,8 +31,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/sheep_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/sheep_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/sheep_sound.mp3",
-  "sound_name": "sheep sound.mp3",
-  "sound_source": "https://freesound.org/people/Hamad263/sounds/642584/"
+  "sound_name": "Sheep",
+  "sound_source": "https://animalsounds.org/sounds/farm/sheep.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "horse",
@@ -40,8 +43,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/horse_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/horse_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/horse_sound.mp3",
-  "sound_name": "Hevonen hörähtelee / Horse guffaws, a close sound",
-  "sound_source": "https://freesound.org/people/YleArkisto/sounds/319330/"
+  "sound_name": "Horse",
+  "sound_source": "https://animalsounds.org/sounds/farm/horse.mp3",
+  "sound_duration": 3.11
  },
  {
   "id": "cow",
@@ -51,8 +55,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cow_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cow_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cow_sound.mp3",
-  "sound_name": "Bovines - Cattle; Cow Mooing, Take 3",
-  "sound_source": "https://freesound.org/people/TheKingOfGeeks360/sounds/847404/"
+  "sound_name": "Cow",
+  "sound_source": "https://animalsounds.org/sounds/farm/cow.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "rooster",
@@ -62,8 +67,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/rooster_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/rooster_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/rooster_sound.mp3",
-  "sound_name": "Rooster Crowing",
-  "sound_source": "https://freesound.org/people/pooky1/sounds/556913/"
+  "sound_name": "Rooster",
+  "sound_source": "https://animalsounds.org/sounds/farm/rooster.mp3",
+  "sound_duration": 4.47
  },
  {
   "id": "duck",
@@ -73,8 +79,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/duck_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/duck_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/duck_sound.mp3",
-  "sound_name": "FEMALE DUCK - 1",
-  "sound_source": "https://freesound.org/people/SamuelGremaud/sounds/517792/"
+  "sound_name": "Duck",
+  "sound_source": "https://animalsounds.org/sounds/farm/duck.mp3",
+  "sound_duration": 3.27
  },
  {
   "id": "cat",
@@ -85,7 +92,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cat_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cat_sound.mp3",
   "sound_name": "Cat_Twit1.wav",
-  "sound_source": "https://freesound.org/people/steffcaffrey/sounds/262306/"
+  "sound_source": "https://freesound.org/people/steffcaffrey/sounds/262306/",
+  "sound_duration": 3.11
  },
  {
   "id": "frog",
@@ -95,8 +103,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/frog_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/frog_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/frog_sound.mp3",
-  "sound_name": "frogs1.wav",
-  "sound_source": "https://freesound.org/people/quality83/sounds/546159/"
+  "sound_name": "Frog",
+  "sound_source": "https://animalsounds.org/sounds/lake_lagoon/frog.mp3",
+  "sound_duration": 3.19
  },
  {
   "id": "eagle",
@@ -105,7 +114,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/eagle_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/eagle_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/eagle_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/eagle_sound.mp3",
+  "sound_name": "Eagle",
+  "sound_source": "https://animalsounds.org/sounds/mountain/eagle.mp3",
+  "sound_duration": 3.19
  },
  {
   "id": "bee",
@@ -115,8 +127,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bee_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bee_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bee_sound.mp3",
-  "sound_name": "Bee flying loop",
-  "sound_source": "https://freesound.org/people/fury12/sounds/496237/"
+  "sound_name": "Bee",
+  "sound_source": "https://animalsounds.org/sounds/insects/bee.mp3",
+  "sound_duration": 3.21
  },
  {
   "id": "camel",
@@ -126,8 +139,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/camel_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/camel_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/camel_sound.mp3",
-  "sound_name": "G12-05-Camel Grunt.wav",
-  "sound_source": "https://freesound.org/people/craigsmith/sounds/437937/"
+  "sound_name": "Camel",
+  "sound_source": "https://animalsounds.org/sounds/savannah_desert/camel.mp3",
+  "sound_duration": 3.16
  },
  {
   "id": "wolf",
@@ -137,8 +151,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/wolf_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/wolf_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/wolf_sound.mp3",
-  "sound_name": "wolf1.wav",
-  "sound_source": "https://freesound.org/people/genel/sounds/399184/"
+  "sound_name": "Wolf",
+  "sound_source": "https://animalsounds.org/sounds/forest/wolf.mp3",
+  "sound_duration": 5.04
  },
  {
   "id": "bird",
@@ -149,7 +164,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bird_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bird_sound.mp3",
   "sound_name": "Magpie",
-  "sound_source": "https://freesound.org/people/kangaroovindaloo/sounds/584903/"
+  "sound_source": "https://freesound.org/people/kangaroovindaloo/sounds/584903/",
+  "sound_duration": 5.04
  },
  {
   "id": "giraffe",
@@ -158,7 +174,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/giraffe_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/giraffe_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/giraffe_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/giraffe_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 4.13
  },
  {
   "id": "dolphin",
@@ -168,8 +187,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/dolphin_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/dolphin_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/dolphin_sound.mp3",
-  "sound_name": "Dolphin Talk 2 (Wet)",
-  "sound_source": "https://freesound.org/people/1LOVE/sounds/711182/"
+  "sound_name": "Dolphin",
+  "sound_source": "https://animalsounds.org/sounds/ocean/dolphin.mp3",
+  "sound_duration": 3.21
  },
  {
   "id": "tiger",
@@ -180,7 +200,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/tiger_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/tiger_sound.mp3",
   "sound_name": "Tiger roar female",
-  "sound_source": "https://freesound.org/people/eZZin/sounds/811790/"
+  "sound_source": "https://freesound.org/people/eZZin/sounds/811790/",
+  "sound_duration": 3.16
  },
  {
   "id": "bear",
@@ -190,8 +211,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bear_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bear_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bear_sound.mp3",
-  "sound_name": "move and growl grizzly bear",
-  "sound_source": "https://freesound.org/people/Nivatius/sounds/519596/"
+  "sound_name": "Bear",
+  "sound_source": "https://animalsounds.org/sounds/forest/bear.mp3",
+  "sound_duration": 3.21
  },
  {
   "id": "monkey",
@@ -202,7 +224,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/monkey_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/monkey_sound.mp3",
   "sound_name": "monkey noises.mp3",
-  "sound_source": "https://freesound.org/people/CrazyGreenFluff/sounds/674253/"
+  "sound_source": "https://freesound.org/people/CrazyGreenFluff/sounds/674253/",
+  "sound_duration": 3.68
  },
  {
   "id": "rabbit",
@@ -212,8 +235,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/rabbit_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/rabbit_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/rabbit_sound.mp3",
-  "sound_name": "Rabbit snarls and growls",
-  "sound_source": "https://freesound.org/people/kessir/sounds/372076/"
+  "sound_name": "Rabbit",
+  "sound_source": "https://animalsounds.org/sounds/farm/rabbit.mp3",
+  "sound_duration": 5.04
  },
  {
   "id": "fox",
@@ -223,8 +247,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/fox_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/fox_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/fox_sound.mp3",
-  "sound_name": "Fox Mating Call.wav",
-  "sound_source": "https://freesound.org/people/Benbojangles/sounds/156488/"
+  "sound_name": "Fox",
+  "sound_source": "https://animalsounds.org/sounds/forest/fox.mp3",
+  "sound_duration": 3.21
  },
  {
   "id": "deer",
@@ -234,8 +259,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/deer_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/deer_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/deer_sound.mp3",
-  "sound_name": "baby deer4.wav",
-  "sound_source": "https://freesound.org/people/motchka/sounds/369795/"
+  "sound_name": "Deer",
+  "sound_source": "https://animalsounds.org/sounds/forest/deer.mp3",
+  "sound_duration": 3.37
  },
  {
   "id": "zebra",
@@ -245,8 +271,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/zebra_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/zebra_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/zebra_sound.mp3",
-  "sound_name": "Zebras - Grant's Zebra Braying",
-  "sound_source": "https://freesound.org/people/TheKingOfGeeks360/sounds/850661/"
+  "sound_name": "Zebra",
+  "sound_source": "https://animalsounds.org/sounds/savannah_desert/zebra.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "hippo",
@@ -256,8 +283,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hippo_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hippo_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hippo_sound.mp3",
-  "sound_name": "Hippopotamus Sounds",
-  "sound_source": "https://freesound.org/people/cmp1/sounds/759858/"
+  "sound_name": "Hippopotamus",
+  "sound_source": "https://animalsounds.org/sounds/savannah_desert/hippopotamus.mp3",
+  "sound_duration": 3.34
  },
  {
   "id": "rhino",
@@ -267,8 +295,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/rhino_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/rhino_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/rhino_sound.mp3",
-  "sound_name": "Rhino-07.wav",
-  "sound_source": "https://freesound.org/people/patchen/sounds/3382/"
+  "sound_name": "Rhinoceros",
+  "sound_source": "https://animalsounds.org/sounds/savannah_desert/rhinoceros.mp3",
+  "sound_duration": 5.04
  },
  {
   "id": "crocodile",
@@ -278,8 +307,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/crocodile_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/crocodile_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/crocodile_sound.mp3",
-  "sound_name": "Baby Crocodile",
-  "sound_source": "https://freesound.org/people/tarane468/sounds/814471/"
+  "sound_name": "Crocodile",
+  "sound_source": "https://animalsounds.org/sounds/lake_lagoon/crocodile.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "snake",
@@ -290,7 +320,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/snake_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/snake_sound.mp3",
   "sound_name": "Angry snake hissing. OWI.wav",
-  "sound_source": "https://freesound.org/people/JesterWhoo/sounds/706977/"
+  "sound_source": "https://freesound.org/people/JesterWhoo/sounds/706977/",
+  "sound_duration": 5.04
  },
  {
   "id": "turtle",
@@ -299,7 +330,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/turtle_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/turtle_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/turtle_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/turtle_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "whale",
@@ -310,7 +344,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/whale_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/whale_sound.mp3",
   "sound_name": "blue_whale_blow_4",
-  "sound_source": "https://freesound.org/people/mrkultra/sounds/834492/"
+  "sound_source": "https://freesound.org/people/mrkultra/sounds/834492/",
+  "sound_duration": 5.04
  },
  {
   "id": "shark",
@@ -321,7 +356,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/shark_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/shark_sound.mp3",
   "sound_name": "Shark01.wav",
-  "sound_source": "https://freesound.org/people/acclivity/sounds/13698/"
+  "sound_source": "https://freesound.org/people/acclivity/sounds/13698/",
+  "sound_duration": 5.04
  },
  {
   "id": "octopus",
@@ -332,7 +368,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/octopus_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/octopus_sound.mp3",
   "sound_name": "octopus tentacles.wav",
-  "sound_source": "https://freesound.org/people/caseymoura/sounds/445488/"
+  "sound_source": "https://freesound.org/people/caseymoura/sounds/445488/",
+  "sound_duration": 3.21
  },
  {
   "id": "penguin",
@@ -342,8 +379,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/penguin_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/penguin_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/penguin_sound.mp3",
-  "sound_name": "Penguin Calls & Noises",
-  "sound_source": "https://freesound.org/people/iamaviolin/sounds/463033/"
+  "sound_name": "Penguin",
+  "sound_source": "https://animalsounds.org/sounds/ocean/penguin.mp3",
+  "sound_duration": 3.58
  },
  {
   "id": "owl",
@@ -353,8 +391,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/owl_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/owl_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/owl_sound.mp3",
-  "sound_name": "owls.wav",
-  "sound_source": "https://freesound.org/people/drdock/sounds/698683/"
+  "sound_name": "Great Horned Owl",
+  "sound_source": "https://animalsounds.org/sounds/mountain/great_horned_owl.mp3",
+  "sound_duration": 3.21
  },
  {
   "id": "parrot",
@@ -364,8 +403,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/parrot_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/parrot_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/parrot_sound.mp3",
-  "sound_name": "Parrots - Goffin's Cockatoo, Squawk",
-  "sound_source": "https://freesound.org/people/TheKingOfGeeks360/sounds/759965/"
+  "sound_name": "Parrot",
+  "sound_source": "https://animalsounds.org/sounds/jungle/parrot.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "peacock",
@@ -375,8 +415,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/peacock_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/peacock_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/peacock_sound.mp3",
-  "sound_name": "Fowl - Indian Peafowl; White Peacock, Single",
-  "sound_source": "https://freesound.org/people/TheKingOfGeeks360/sounds/848106/"
+  "sound_name": "Peacock",
+  "sound_source": "https://animalsounds.org/sounds/farm/peacock.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "butterfly",
@@ -386,8 +427,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/butterfly_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/butterfly_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/butterfly_sound.mp3",
-  "sound_name": "Butterfly flying loop",
-  "sound_source": "https://freesound.org/people/fury12/sounds/496719/"
+  "sound_name": "Butterfly",
+  "sound_source": "https://animalsounds.org/sounds/insects/butterfly.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "ant",
@@ -398,7 +440,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/ant_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/ant_sound.mp3",
   "sound_name": "Fieldrecording_sound_ants_contact_mic_1.wav",
-  "sound_source": "https://freesound.org/people/leonseptavaux/sounds/707158/"
+  "sound_source": "https://freesound.org/people/leonseptavaux/sounds/707158/",
+  "sound_duration": 5.04
  },
  {
   "id": "spider",
@@ -407,7 +450,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/spider_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/spider_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/spider_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/spider_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "mouse",
@@ -416,7 +462,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/mouse_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/mouse_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/mouse_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/mouse_sound.mp3",
+  "sound_name": "Mouse",
+  "sound_source": "https://animalsounds.org/sounds/city_countryside/mouse.mp3",
+  "sound_duration": 4.94
  },
  {
   "id": "dog",
@@ -427,7 +476,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/dog_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/dog_sound.mp3",
   "sound_name": "dog-woof.wav",
-  "sound_source": "https://freesound.org/people/TobyNT-SFX/sounds/613261/"
+  "sound_source": "https://freesound.org/people/TobyNT-SFX/sounds/613261/",
+  "sound_duration": 3.21
  },
  {
   "id": "goat",
@@ -437,19 +487,21 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/goat_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/goat_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/goat_sound.mp3",
-  "sound_name": "goat sounds",
-  "sound_source": "https://freesound.org/people/hello_world+123/sounds/764930/"
+  "sound_name": "Goat",
+  "sound_source": "https://animalsounds.org/sounds/farm/goat.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "donkey",
   "name": "الحمار",
-  "emoji": "🫏",
+  "emoji": "🐴",
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/donkey_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/donkey_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/donkey_sound.mp3",
-  "sound_name": "donkey braying call field recording",
-  "sound_source": "https://freesound.org/people/Garuda1982/sounds/539505/"
+  "sound_name": "Donkey",
+  "sound_source": "https://animalsounds.org/sounds/farm/donkey.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "chicken",
@@ -459,8 +511,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/chicken_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/chicken_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/chicken_sound.mp3",
-  "sound_name": "chicken_01.aif",
-  "sound_source": "https://freesound.org/people/HerraBilbo/sounds/361571/"
+  "sound_name": "Chicken",
+  "sound_source": "https://animalsounds.org/sounds/farm/chicken.mp3",
+  "sound_duration": 3.42
  },
  {
   "id": "turkey",
@@ -470,8 +523,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/turkey_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/turkey_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/turkey_sound.mp3",
-  "sound_name": "Fowl - Turkey Gobble, Close Perspective",
-  "sound_source": "https://freesound.org/people/TheKingOfGeeks360/sounds/768391/"
+  "sound_name": "Turkey",
+  "sound_source": "https://animalsounds.org/sounds/farm/turkey.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "swan",
@@ -481,8 +535,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/swan_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/swan_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/swan_sound.mp3",
-  "sound_name": "hissing swan animal field recording",
-  "sound_source": "https://freesound.org/people/Garuda1982/sounds/539299/"
+  "sound_name": "Swan",
+  "sound_source": "https://animalsounds.org/sounds/lake_lagoon/swan.mp3",
+  "sound_duration": 3.74
  },
  {
   "id": "seal",
@@ -492,8 +547,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/seal_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/seal_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/seal_sound.mp3",
-  "sound_name": "G12-28-Seal Bark.wav",
-  "sound_source": "https://freesound.org/people/craigsmith/sounds/437960/"
+  "sound_name": "Seal",
+  "sound_source": "https://animalsounds.org/sounds/ocean/seal.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "bat",
@@ -503,8 +559,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bat_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bat_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bat_sound.mp3",
-  "sound_name": "bat echolocation at 0.07 times speed",
-  "sound_source": "https://freesound.org/people/Garuda1982/sounds/755272/"
+  "sound_name": "Bat",
+  "sound_source": "https://animalsounds.org/sounds/forest/bat.mp3",
+  "sound_duration": 3.16
  },
  {
   "id": "panda",
@@ -513,7 +570,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/panda_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/panda_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/panda_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/panda_sound.mp3",
+  "sound_name": "Giant Panda",
+  "sound_source": "https://animalsounds.org/sounds/jungle/giant_panda.mp3",
+  "sound_duration": 3.97
  },
  {
   "id": "squirrel",
@@ -523,8 +583,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/squirrel_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/squirrel_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/squirrel_sound.mp3",
-  "sound_name": "Squirrel Chirping",
-  "sound_source": "https://freesound.org/people/eclectic-kitty/sounds/757642/"
+  "sound_name": "Grey Squirrel",
+  "sound_source": "https://animalsounds.org/sounds/forest/grey_squirrel.mp3",
+  "sound_duration": 3.06
  },
  {
   "id": "fish",
@@ -533,7 +594,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/fish_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/fish_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/fish_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/fish_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.11
  },
  {
   "id": "koala",
@@ -542,7 +606,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/koala_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/koala_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/koala_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/koala_sound.mp3",
+  "sound_name": "Koala",
+  "sound_source": "https://animalsounds.org/sounds/jungle/koala.mp3",
+  "sound_duration": 3.19
  },
  {
   "id": "hedgehog",
@@ -552,8 +619,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hedgehog_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hedgehog_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hedgehog_sound.mp3",
-  "sound_name": "Hedgehog eating superworms 3",
-  "sound_source": "https://freesound.org/people/fthgurdy/sounds/528185/"
+  "sound_name": "Hedgehog",
+  "sound_source": "https://animalsounds.org/sounds/city_countryside/hedgehog.mp3",
+  "sound_duration": 3.63
  },
  {
   "id": "gorilla",
@@ -563,8 +631,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/gorilla_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/gorilla_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/gorilla_sound.mp3",
-  "sound_name": "Gorillaschrei.wav",
-  "sound_source": "https://freesound.org/people/J0ck0/sounds/397054/"
+  "sound_name": "Gorilla",
+  "sound_source": "https://animalsounds.org/sounds/jungle/gorilla.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "leopard",
@@ -575,7 +644,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/leopard_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/leopard_sound.mp3",
   "sound_name": "Leopard.wav",
-  "sound_source": "https://freesound.org/people/Puniho/sounds/114418/"
+  "sound_source": "https://freesound.org/people/Puniho/sounds/114418/",
+  "sound_duration": 3.19
  },
  {
   "id": "cheetah",
@@ -586,7 +656,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cheetah_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cheetah_sound.mp3",
   "sound_name": "cheetah.wav",
-  "sound_source": "https://freesound.org/people/fstagi/sounds/405570/"
+  "sound_source": "https://freesound.org/people/fstagi/sounds/405570/",
+  "sound_duration": 3.13
  },
  {
   "id": "kangaroo",
@@ -595,7 +666,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/kangaroo_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/kangaroo_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/kangaroo_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/kangaroo_sound.mp3",
+  "sound_name": "Kangaroo",
+  "sound_source": "https://animalsounds.org/sounds/city_countryside/kangaroo.mp3",
+  "sound_duration": 3.6
  },
  {
   "id": "sloth",
@@ -604,7 +678,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/sloth_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/sloth_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/sloth_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/sloth_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "otter",
@@ -613,7 +690,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/otter_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/otter_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/otter_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/otter_sound.mp3",
+  "sound_name": "Otter",
+  "sound_source": "https://animalsounds.org/sounds/lake_lagoon/otter.mp3",
+  "sound_duration": 5.04
  },
  {
   "id": "raccoon",
@@ -623,8 +703,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/raccoon_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/raccoon_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/raccoon_sound.mp3",
-  "sound_name": "racoon gecker.wav",
-  "sound_source": "https://freesound.org/people/h_sylvan/sounds/637445/"
+  "sound_name": "Raccoon",
+  "sound_source": "https://animalsounds.org/sounds/forest/raccoon.mp3",
+  "sound_duration": 4.41
  },
  {
   "id": "skunk",
@@ -633,7 +714,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/skunk_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/skunk_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/skunk_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/skunk_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "badger",
@@ -642,7 +726,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/badger_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/badger_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/badger_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/badger_sound.mp3",
+  "sound_name": "Badger",
+  "sound_source": "https://animalsounds.org/sounds/forest/badger.mp3",
+  "sound_duration": 3.21
  },
  {
   "id": "boar",
@@ -653,7 +740,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/boar_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/boar_sound.mp3",
   "sound_name": "01161 boar oink 3.wav",
-  "sound_source": "https://freesound.org/people/Robinhood76/sounds/76796/"
+  "sound_source": "https://freesound.org/people/Robinhood76/sounds/76796/",
+  "sound_duration": 3.21
  },
  {
   "id": "bison",
@@ -663,8 +751,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bison_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bison_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/bison_sound.mp3",
-  "sound_name": "Bison bellowing - Yellowstone National Park",
-  "sound_source": "https://freesound.org/people/Nivatius/sounds/519594/"
+  "sound_name": "Bison",
+  "sound_source": "https://animalsounds.org/sounds/forest/bison.mp3",
+  "sound_duration": 4.41
  },
  {
   "id": "llama",
@@ -673,7 +762,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/llama_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/llama_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/llama_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/llama_sound.mp3",
+  "sound_name": "Llama",
+  "sound_source": "https://animalsounds.org/sounds/savannah_desert/llama.mp3",
+  "sound_duration": 5.04
  },
  {
   "id": "hamster",
@@ -684,18 +776,20 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hamster_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hamster_sound.mp3",
   "sound_name": "hamster.mp3",
-  "sound_source": "https://freesound.org/people/Olivaque/sounds/181426/"
+  "sound_source": "https://freesound.org/people/Olivaque/sounds/181426/",
+  "sound_duration": 5.04
  },
  {
   "id": "goose",
   "name": "الإوزة",
-  "emoji": "🪿",
+  "emoji": "🦆",
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/goose_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/goose_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/goose_sound.mp3",
-  "sound_name": "Goose Trumpet (loud honk) - Best Capture",
-  "sound_source": "https://freesound.org/people/el_boss/sounds/740197/"
+  "sound_name": "Goose",
+  "sound_source": "https://animalsounds.org/sounds/farm/goose.mp3",
+  "sound_duration": 3.47
  },
  {
   "id": "pigeon",
@@ -705,8 +799,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/pigeon_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/pigeon_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/pigeon_sound.mp3",
-  "sound_name": "Pigeons & Doves - Homing Pigeon Cooing",
-  "sound_source": "https://freesound.org/people/TheKingOfGeeks360/sounds/808001/"
+  "sound_name": "Pigeon",
+  "sound_source": "https://animalsounds.org/sounds/city_countryside/pigeon.mp3",
+  "sound_duration": 5.04
  },
  {
   "id": "flamingo",
@@ -716,8 +811,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/flamingo_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/flamingo_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/flamingo_sound.mp3",
-  "sound_name": "Greater flamingo call recorded in March 2005 at Mayani, Satara.wav",
-  "sound_source": "https://commons.wikimedia.org/wiki/File:Greater_flamingo_call_recorded_in_March_2005_at_Mayani,_Satara.wav"
+  "sound_name": "Flamingo",
+  "sound_source": "https://animalsounds.org/sounds/lake_lagoon/flamingo.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "snail",
@@ -726,18 +822,22 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/snail_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/snail_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/snail_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/snail_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.19
  },
  {
   "id": "worm",
   "name": "الدودة",
-  "emoji": "🪱",
+  "emoji": "🐛",
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/worm_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/worm_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/worm_sound.mp3",
   "sound_name": "Squishy slimy sounds - worms, mud, etc. 3",
-  "sound_source": "https://freesound.org/people/Valerie-Vivegnis/sounds/759019/"
+  "sound_source": "https://freesound.org/people/Valerie-Vivegnis/sounds/759019/",
+  "sound_duration": 5.04
  },
  {
   "id": "moth",
@@ -748,7 +848,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/moth_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/moth_sound.mp3",
   "sound_name": "Flying moth 2.wav",
-  "sound_source": "https://freesound.org/people/nahmandub/sounds/131340/"
+  "sound_source": "https://freesound.org/people/nahmandub/sounds/131340/",
+  "sound_duration": 3.21
  },
  {
   "id": "walrus",
@@ -757,7 +858,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/walrus_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/walrus_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/walrus_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/walrus_sound.mp3",
+  "sound_name": "Walrus",
+  "sound_source": "https://animalsounds.org/sounds/ocean/walrus.mp3",
+  "sound_duration": 3.24
  },
  {
   "id": "seahorse",
@@ -766,7 +870,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/seahorse_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/seahorse_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/seahorse_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/seahorse_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "starfish",
@@ -775,7 +882,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/starfish_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/starfish_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/starfish_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/starfish_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "crab",
@@ -786,18 +896,20 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/crab_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/crab_sound.mp3",
   "sound_name": "crab walking",
-  "sound_source": "https://freesound.org/people/stuniverso/sounds/761559/"
+  "sound_source": "https://freesound.org/people/stuniverso/sounds/761559/",
+  "sound_duration": 3.21
  },
  {
   "id": "jellyfish",
   "name": "قنديل البحر",
-  "emoji": "🪼",
+  "emoji": "🐙",
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/jellyfish_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/jellyfish_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/jellyfish_sound.mp3",
   "sound_name": "JellyFish.wav",
-  "sound_source": "https://freesound.org/people/acclivity/sounds/13695/"
+  "sound_source": "https://freesound.org/people/acclivity/sounds/13695/",
+  "sound_duration": 5.04
  },
  {
   "id": "lobster",
@@ -806,7 +918,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lobster_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lobster_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lobster_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lobster_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "shrimp",
@@ -817,7 +932,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/shrimp_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/shrimp_sound.mp3",
   "sound_name": "Hydrophone at boatramp 2.wav",
-  "sound_source": "https://freesound.org/people/digifishmusic/sounds/45437/"
+  "sound_source": "https://freesound.org/people/digifishmusic/sounds/45437/",
+  "sound_duration": 5.04
  },
  {
   "id": "albatross",
@@ -826,7 +942,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/albatross_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/albatross_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/albatross_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/albatross_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "hawk",
@@ -836,8 +955,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hawk_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hawk_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hawk_sound.mp3",
-  "sound_name": "Hawk 1 .wav",
-  "sound_source": "https://freesound.org/people/basedMedia/sounds/548117/"
+  "sound_name": "Goshawk",
+  "sound_source": "https://animalsounds.org/sounds/savannah_desert/goshawk.mp3",
+  "sound_duration": 4.94
  },
  {
   "id": "sparrow",
@@ -847,8 +967,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/sparrow_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/sparrow_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/sparrow_sound.mp3",
-  "sound_name": "Chipping sparrow",
-  "sound_source": "https://freesound.org/people/vincauc/sounds/826400/"
+  "sound_name": "Sparrow",
+  "sound_source": "https://animalsounds.org/sounds/city_countryside/sparrow.mp3",
+  "sound_duration": 3.21
  },
  {
   "id": "finch",
@@ -857,7 +978,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/finch_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/finch_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/finch_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/finch_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.13
  },
  {
   "id": "hummingbird",
@@ -868,7 +992,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hummingbird_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/hummingbird_sound.mp3",
   "sound_name": "Hummingbird Sound",
-  "sound_source": "https://freesound.org/people/ricardoemfield/sounds/791038/"
+  "sound_source": "https://freesound.org/people/ricardoemfield/sounds/791038/",
+  "sound_duration": 5.04
  },
  {
   "id": "woodpecker",
@@ -879,7 +1004,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/woodpecker_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/woodpecker_sound.mp3",
   "sound_name": "Woodpecker Bird Peck 6",
-  "sound_source": "https://freesound.org/people/Geoff-Bremner-Audio/sounds/734815/"
+  "sound_source": "https://freesound.org/people/Geoff-Bremner-Audio/sounds/734815/",
+  "sound_duration": 3.16
  },
  {
   "id": "kingfisher",
@@ -890,7 +1016,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/kingfisher_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/kingfisher_sound.mp3",
   "sound_name": "kingfisher",
-  "sound_source": "https://freesound.org/people/EricBuechel/sounds/683646/"
+  "sound_source": "https://freesound.org/people/EricBuechel/sounds/683646/",
+  "sound_duration": 5.04
  },
  {
   "id": "heron",
@@ -901,7 +1028,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/heron_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/heron_sound.mp3",
   "sound_name": "Grey heron call recorded in January 2023 at Sangli.wav",
-  "sound_source": "https://commons.wikimedia.org/wiki/File:Grey_heron_call_recorded_in_January_2023_at_Sangli.wav"
+  "sound_source": "https://commons.wikimedia.org/wiki/File:Grey_heron_call_recorded_in_January_2023_at_Sangli.wav",
+  "sound_duration": 3.21
  },
  {
   "id": "stork",
@@ -912,7 +1040,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/stork_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/stork_sound.mp3",
   "sound_name": "A Young White Stork's Begging Call",
-  "sound_source": "https://freesound.org/people/MichiJung/sounds/870389/"
+  "sound_source": "https://freesound.org/people/MichiJung/sounds/870389/",
+  "sound_duration": 3.19
  },
  {
   "id": "crane",
@@ -923,7 +1052,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/crane_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/crane_sound.mp3",
   "sound_name": "20070318.jurassik.05.wav",
-  "sound_source": "https://freesound.org/people/dobroide/sounds/32552/"
+  "sound_source": "https://freesound.org/people/dobroide/sounds/32552/",
+  "sound_duration": 3.79
  },
  {
   "id": "ibis",
@@ -934,7 +1064,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/ibis_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/ibis_sound.mp3",
   "sound_name": "Hadida Ibis",
-  "sound_source": "https://freesound.org/people/Nixi_Oodle/sounds/708277/"
+  "sound_source": "https://freesound.org/people/Nixi_Oodle/sounds/708277/",
+  "sound_duration": 5.04
  },
  {
   "id": "pelican",
@@ -943,7 +1074,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/pelican_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/pelican_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/pelican_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/pelican_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.19
  },
  {
   "id": "seagull",
@@ -953,8 +1087,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/seagull_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/seagull_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/seagull_sound.mp3",
-  "sound_name": "Seagulls_short.wav",
-  "sound_source": "https://freesound.org/people/Lydmakeren/sounds/510917/"
+  "sound_name": "Seagull",
+  "sound_source": "https://animalsounds.org/sounds/ocean/seagull.mp3",
+  "sound_duration": 4.34
  },
  {
   "id": "vulture",
@@ -965,7 +1100,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/vulture_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/vulture_sound.mp3",
   "sound_name": "vulture.wav",
-  "sound_source": "https://freesound.org/people/PacificSea/sounds/409559/"
+  "sound_source": "https://freesound.org/people/PacificSea/sounds/409559/",
+  "sound_duration": 5.04
  },
  {
   "id": "condor",
@@ -976,7 +1112,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/condor_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/condor_sound.mp3",
   "sound_name": "Condor Scream",
-  "sound_source": "https://freesound.org/people/floatby/sounds/838963/"
+  "sound_source": "https://freesound.org/people/floatby/sounds/838963/",
+  "sound_duration": 5.04
  },
  {
   "id": "scorpion",
@@ -985,7 +1122,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/scorpion_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/scorpion_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/scorpion_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/scorpion_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.06
  },
  {
   "id": "ladybug",
@@ -994,7 +1134,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/ladybug_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/ladybug_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/ladybug_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/ladybug_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "grasshopper",
@@ -1003,7 +1146,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/grasshopper_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/grasshopper_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/grasshopper_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/grasshopper_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "cricket",
@@ -1013,19 +1159,21 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cricket_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cricket_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cricket_sound.mp3",
-  "sound_name": "cricket",
-  "sound_source": "https://freesound.org/people/CoolDudefromthe90s/sounds/709038/"
+  "sound_name": "Cricket",
+  "sound_source": "https://animalsounds.org/sounds/insects/cricket.mp3",
+  "sound_duration": 3.16
  },
  {
   "id": "dragonfly",
   "name": "يعسوب",
-  "emoji": "🪰",
+  "emoji": "🦟",
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/dragonfly_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/dragonfly_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/dragonfly_sound.mp3",
   "sound_name": "Dragonfly Flying By.wav",
-  "sound_source": "https://freesound.org/people/RatBird/sounds/570203/"
+  "sound_source": "https://freesound.org/people/RatBird/sounds/570203/",
+  "sound_duration": 3.21
  },
  {
   "id": "slug",
@@ -1034,7 +1182,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/slug_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/slug_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/slug_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/slug_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.19
  },
  {
   "id": "centipede",
@@ -1043,7 +1194,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/centipede_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/centipede_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/centipede_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/centipede_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.21
  },
  {
   "id": "millipede",
@@ -1052,7 +1206,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/millipede_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/millipede_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/millipede_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/millipede_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.19
  },
  {
   "id": "lizard",
@@ -1061,7 +1218,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lizard_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lizard_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lizard_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lizard_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.21
  },
  {
   "id": "gecko",
@@ -1071,8 +1231,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/gecko_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/gecko_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/gecko_sound.mp3",
-  "sound_name": "gecko.mp3",
-  "sound_source": "https://freesound.org/people/vollkornbrot/sounds/149924/"
+  "sound_name": "Gecko",
+  "sound_source": "https://animalsounds.org/sounds/jungle/gecko.mp3",
+  "sound_duration": 5.04
  },
  {
   "id": "iguana",
@@ -1081,7 +1242,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/iguana_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/iguana_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/iguana_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/iguana_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.45
  },
  {
   "id": "chameleon",
@@ -1090,7 +1254,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/chameleon_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/chameleon_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/chameleon_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/chameleon_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.06
  },
  {
   "id": "python",
@@ -1099,7 +1266,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/python_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/python_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/python_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/python_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.11
  },
  {
   "id": "cobra",
@@ -1108,7 +1278,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cobra_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cobra_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cobra_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/cobra_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "viper",
@@ -1117,7 +1290,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/viper_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/viper_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/viper_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/viper_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.21
  },
  {
   "id": "tortoise",
@@ -1126,7 +1302,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/tortoise_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/tortoise_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/tortoise_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/tortoise_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.08
  },
  {
   "id": "toad",
@@ -1136,8 +1315,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/toad_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/toad_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/toad_sound.mp3",
-  "sound_name": "toad or something.wav",
-  "sound_source": "https://freesound.org/people/Reitanna/sounds/343978/"
+  "sound_name": "Toad",
+  "sound_source": "https://animalsounds.org/sounds/lake_lagoon/toad.mp3",
+  "sound_duration": 4.81
  },
  {
   "id": "salamander",
@@ -1146,7 +1326,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/salamander_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/salamander_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/salamander_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/salamander_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "newt",
@@ -1155,7 +1338,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/newt_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/newt_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/newt_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/newt_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "alligator",
@@ -1166,7 +1352,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/alligator_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/alligator_sound.mp3",
   "sound_name": "Alligator Growls 02.wav",
-  "sound_source": "https://freesound.org/people/D.jones/sounds/527844/"
+  "sound_source": "https://freesound.org/people/D.jones/sounds/527844/",
+  "sound_duration": 5.04
  },
  {
   "id": "caiman",
@@ -1175,7 +1362,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/caiman_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/caiman_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/caiman_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/caiman_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "komodo",
@@ -1184,7 +1374,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/komodo_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/komodo_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/komodo_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/komodo_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "monitor",
@@ -1193,7 +1386,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/monitor_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/monitor_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/monitor_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/monitor_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 3.19
  },
  {
   "id": "tyrannosaurus",
@@ -1203,8 +1399,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/tyrannosaurus_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/tyrannosaurus_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/tyrannosaurus_sound.mp3",
-  "sound_name": "T-rex roar -KingofTheForest.wav",
-  "sound_source": "https://freesound.org/people/Nerdwizard78/sounds/643747/"
+  "sound_name": "Tyrannosaurus",
+  "sound_source": "https://animalsounds.org/sounds/dinosaurs/tyrannosaurus.mp3",
+  "sound_duration": 3.53
  },
  {
   "id": "triceratops",
@@ -1214,8 +1411,9 @@
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/triceratops_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/triceratops_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/triceratops_sound.mp3",
-  "sound_name": "Dinosaur 5.wav",
-  "sound_source": "https://freesound.org/people/JarredGibb/sounds/233284/"
+  "sound_name": "Triceratops",
+  "sound_source": "https://animalsounds.org/sounds/dinosaurs/triceratops.mp3",
+  "sound_duration": 3.21
  },
  {
   "id": "ostrich",
@@ -1224,7 +1422,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/ostrich_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/ostrich_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/ostrich_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/ostrich_sound.mp3",
+  "sound_name": "Ostrich",
+  "sound_source": "https://animalsounds.org/sounds/savannah_desert/ostrich.mp3",
+  "sound_duration": 4.41
  },
  {
   "id": "beaver",
@@ -1233,7 +1434,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/beaver_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/beaver_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/beaver_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/beaver_sound.mp3",
+  "sound_name": "Beaver",
+  "sound_source": "https://animalsounds.org/sounds/lake_lagoon/beaver.mp3",
+  "sound_duration": 4.91
  },
  {
   "id": "lynx",
@@ -1244,7 +1448,8 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lynx_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/lynx_sound.mp3",
   "sound_name": "Wild Cats - Siberian Lynx, Huff",
-  "sound_source": "https://freesound.org/people/TheKingOfGeeks360/sounds/844316/"
+  "sound_source": "https://freesound.org/people/TheKingOfGeeks360/sounds/844316/",
+  "sound_duration": 3.21
  },
  {
   "id": "gazelle",
@@ -1253,7 +1458,10 @@
   "all_ok": true,
   "image_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/gazelle_image.jpg",
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/gazelle_video.mp4",
-  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/gazelle_sound.mp3"
+  "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/gazelle_sound.mp3",
+  "sound_name": "",
+  "sound_source": "",
+  "sound_duration": 5.04
  },
  {
   "id": "alpaca",
@@ -1264,6 +1472,7 @@
   "video_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/alpaca_video.mp4",
   "sound_url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-animals-media-v1/alpaca_sound.mp3",
   "sound_name": "Alpaca noises",
-  "sound_source": "https://freesound.org/people/gtg777/sounds/623809/"
+  "sound_source": "https://freesound.org/people/gtg777/sounds/623809/",
+  "sound_duration": 5.04
  }
 ]

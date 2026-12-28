@@ -177,7 +177,7 @@
  {
   "id": "donkey",
   "section": "animals",
-  "emoji": "🫏",
+  "emoji": "🐴",
   "name": "الحمار",
   "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/donkey.webp"
  },
@@ -359,7 +359,7 @@
  {
   "id": "goose",
   "section": "animals",
-  "emoji": "🪿",
+  "emoji": "🦆",
   "name": "الإوزة",
   "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/goose.webp"
  },
@@ -380,7 +380,7 @@
  {
   "id": "jellyfish",
   "section": "animals",
-  "emoji": "🪼",
+  "emoji": "🐙",
   "name": "قنديل البحر",
   "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/jellyfish.webp"
  },
@@ -653,7 +653,7 @@
  {
   "id": "Jupiter",
   "section": "space",
-  "emoji": "🪐",
+  "emoji": "🌌",
   "name": "المشتري",
   "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/jupiter.webp"
  },
@@ -667,7 +667,7 @@
  {
   "id": "Mercury",
   "section": "space",
-  "emoji": "🪨",
+  "emoji": "⛰️",
   "name": "عطارد",
   "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/mercury.webp"
  },
@@ -751,7 +751,7 @@
  {
   "id": "Saturn",
   "section": "space",
-  "emoji": "🪐",
+  "emoji": "🌌",
   "name": "زحل",
   "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/saturn.webp"
  },
@@ -772,7 +772,7 @@
  {
   "id": "Pluto dwarf planet",
   "section": "space",
-  "emoji": "🪨",
+  "emoji": "⛰️",
   "name": "بلوتو",
   "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/pluto_dwarf_planet.webp"
  },
@@ -814,7 +814,7 @@
  {
   "id": "Titan moon",
   "section": "space",
-  "emoji": "🪐",
+  "emoji": "🌌",
   "name": "قمر تيتان",
   "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/titan_moon.webp"
  },
