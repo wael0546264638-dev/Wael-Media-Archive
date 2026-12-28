@@ -1,0 +1,1109 @@
+[
+  {
+    "id": "lion",
+    "name": "الأسد",
+    "emoji": "🦁",
+    "sound_url": "https://archive.org/download/lionroar_0/roar.mp3",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/3840px-020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2021/12/07/99890-654330867_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "elephant",
+    "name": "الفيل",
+    "emoji": "🐘",
+    "sound_url": "https://archive.org/download/GOLD_TAPE_12_Animals/G12-17-Elephant%20Trumpeting.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/African_Bush_Elephant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2024/07/03/219323_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "sheep",
+    "name": "الخروف",
+    "emoji": "🐑",
+    "sound_url": "https://archive.org/download/SSE_Library_ANIMALS/FARM/ANMLFarm_Sheep%20calling_CS_USC.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Flock_of_sheep.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2020/11/28/57647-486227472_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "horse",
+    "name": "الحصان",
+    "emoji": "🐴",
+    "sound_url": "https://archive.org/download/horse-neigh-261131/horse-neigh-261131.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Nokota_Horses_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2022/09/29/132996-755379429_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "cow",
+    "name": "البقرة",
+    "emoji": "🐄",
+    "sound_url": "https://archive.org/download/horse-neigh-261131/cow-mooing-type-04-293297.mp3",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg/3840px-Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2023/09/05/179207-861403607_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "rooster",
+    "name": "الديك",
+    "emoji": "🐓",
+    "sound_url": "https://archive.org/download/GOLD_TAPE_12_Animals/G12-24-Rooster%20Crow.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Male_and_female_chicken_sitting_together.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2017/07/16/10685-226624850_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "duck",
+    "name": "البطة",
+    "emoji": "🦆",
+    "sound_url": "https://archive.org/download/duckquackringtonesforandroidanimalringtones/Duck%20QuackRingtones%20for%20AndroidAnimal%20Ringtones.mp3",
+    "image_url": "https://pixabay.com/get/gf1d9835107d7945061f23c77e62311cbdc6af92b5b7d8172d4adee0c688b734a59ed97f57e042243455bb38ab8831b1b144548ee62e74e88bee02c848af9bbb4_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2021/11/20/98504-649310753_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "cat",
+    "name": "القطة",
+    "emoji": "🐱",
+    "sound_url": "https://archive.org/download/GOLD_TAPE_12_Animals/G12-36-Cat%20Meows.mp3",
+    "image_url": "https://pixabay.com/get/gad9dd6aa8ecd705f1649bc35ba94732bff8f827d34e8125832427d816eead5dad2e9c83ca7a8890c831edba40c78849faff38d0798321d8987c37e0f1c8be5c1_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2020/05/13/39009-420224623_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "frog",
+    "name": "الضفدع",
+    "emoji": "🐸",
+    "sound_url": "https://archive.org/download/GOLD_TAPE_12_Animals/G12-20-Frogs%20Croaking.mp3",
+    "image_url": "https://pixabay.com/get/gc3c5f5c63a5bc8f13c56a857b276ca0d91256c5b1f88a0a18f91487350a4e895d2fea5cedbf064010b320e537cb6ffa61e3f6d5397d4ec53d720d2e63f01cccc_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/04/09/113403-697718184_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "eagle",
+    "name": "الصقر",
+    "emoji": "🦅",
+    "sound_url": "https://archive.org/download/GOLD_TAPE_12_Animals/G12-35a-Eagle%20Cries.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Eagles_together.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2018/09/15/18244-290348856_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "bee",
+    "name": "النحلة",
+    "emoji": "🐝",
+    "sound_url": "https://archive.org/download/SSE_Library_ANIMALS/INSECT/ANMLInsc_Bees%20swarming_CS_USC.mp3",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/%28MHNT%29_Apis_mellifera_%28female%29_-_on_viburnum_tinus_flowers.jpg/3840px-%28MHNT%29_Apis_mellifera_%28female%29_-_on_viburnum_tinus_flowers.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2023/09/02/178826-860734645_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "camel",
+    "name": "الجمل",
+    "emoji": "🐪",
+    "sound_url": "https://archive.org/download/GOLD_TAPE_12_Animals/G12-05-Camel%20Grunt.mp3",
+    "image_url": "https://pixabay.com/get/gbad966787e3e50671a4495da43960e3a700838b96e248bbfee7e6d8e95116f70fc77f79461f07c9f6ba0e592749a095cdd57b83a2ea8641eae140226bf418289_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/03/27/112038-695204658_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "wolf",
+    "name": "الذئب",
+    "emoji": "🐺",
+    "sound_url": "https://archive.org/download/animalsounds1/11wolfhowls.mp3",
+    "image_url": "https://pixabay.com/get/gccb4ef107eebbcfdc6873e8e79c0d9dfaf073a1ae477d20b07a8de7ea88cb16c48b2c27ce47fd68e4a0d4ea86f078d7a1dba2118b9cd533948ef881a05534eae_1280.png",
+    "video_url": "https://cdn.pixabay.com/video/2019/09/30/27400-363524230_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "bird",
+    "name": "العصفور",
+    "emoji": "🐦",
+    "sound_url": "https://archive.org/download/Red_Library_Animals_Birds/R01-10-Birds%20Chirping%20Quickly.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kleiber_Flug.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2026/06/20/359535_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "giraffe",
+    "name": "الزرافة",
+    "emoji": "🦒",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g74998d7a68480a72e2698236924429dff398455d52b977ca36b3e0b55b2bf2a801a8f745f8dd51a60b8edc8fcad76542ed61aec7c87549b33e4ad225a836f77e_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2021/07/16/81661-576083145_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "dolphin",
+    "name": "الدولفين",
+    "emoji": "🐬",
+    "sound_url": "https://archive.org/download/GOLD_TAPE_12_Animals/G12-15-Dolphins%20Underwater.mp3",
+    "image_url": "https://pixabay.com/get/g14e01785697b135d186e45cc44c1e2588ecc7b511a75a4791bb55d614c6291eee887b192a2aeaeff54d6bd220b204dbf19c6d6c6c91f066630923f68a6851c03_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2020/01/06/30968-384234019_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "tiger",
+    "name": "النمر",
+    "emoji": "🐯",
+    "sound_url": "https://raw.githubusercontent.com/IkunoZ/EsmaeSounds/HEAD/sound-files/tiger.mp3",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg/3840px-Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2023/01/04/145320-786403437_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "bear",
+    "name": "الدب",
+    "emoji": "🐻",
+    "sound_url": "https://archive.org/download/GOLD_TAPE_12_Animals/G12-27-Snarls%20and%20Growls.mp3",
+    "image_url": "https://pixabay.com/get/gd5ec48ecade5e83d1e113ce4d096e8419fd024aa3278581b4d7b11ec301d4eac91b4c970ff1406b8bae16a2cb13692ef98fcd5810be758e7c00d9bdb33d793ac_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2023/09/15/180696-864967748_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "monkey",
+    "name": "القرد",
+    "emoji": "🐵",
+    "sound_url": "https://raw.githubusercontent.com/IkunoZ/EsmaeSounds/HEAD/sound-files/monkey.mp3",
+    "image_url": "https://pixabay.com/get/g03cfbdc0e7727fe96b4a3fd13083660be03d727ea7a0f07515fbda9e254ae63a6d9c754036fe8bfda8ffa58a052b6af7290ca5c33b737923d0007bfce252f57a_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2018/08/05/17644-283838519_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "rabbit",
+    "name": "الأرنب",
+    "emoji": "🐰",
+    "sound_url": "https://cdn.freesound.org/previews/697/697139_14288770-hq.mp3",
+    "image_url": "https://pixabay.com/get/ge3152ccbee11e1fefead3f970c0421bb8cf35e24e7e19f131a217b9b826592b9b5caf907a41e125e95bdb54c5a641d18c2341716b5b204ef573d4d9303cb7693_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2023/07/21/172613-847835452_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "fox",
+    "name": "الثعلب",
+    "emoji": "🦊",
+    "sound_url": "https://raw.githubusercontent.com/IkunoZ/EsmaeSounds/HEAD/sound-files/coyote.mp3",
+    "image_url": "https://pixabay.com/get/g82c5d32e97026f7b27b1980d322261c7302ca02bdcb8d7211fe3908f905af845b599ce31e8d6a71fba119960f3d58cdc980d49c1f9f7a8377eb687c837ac6d4e_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2024/04/28/209818_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "deer",
+    "name": "الغزال",
+    "emoji": "🦌",
+    "sound_url": "https://cdn.freesound.org/previews/369/369004_6812364-hq.mp3",
+    "image_url": "https://pixabay.com/get/g47d4d1dd49a375d52460bf835e061929270221e709ecae14d5c35ea124c51ff1b29900d35b6a21698f718882f9e9dc4fd3b4ff51b824e7133cea1bc824317fb7_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2021/10/20/92653-637274968_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "zebra",
+    "name": "الحمار الوحشي",
+    "emoji": "🦓",
+    "sound_url": "https://archive.org/download/dragon-studio-gentle-horse-neigh-1-499655/dragon-studio-gentle-horse-neigh-1-499655.mp3",
+    "image_url": "https://pixabay.com/get/g66e771b440218b69997071ec679172566cec7a15fd683461b1c92dce942f4b3b06d85c5d35b2c9feea26c048c191703754c66c7aec47f8f69e69f4834e2876f4_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2020/07/08/44236-438612236_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "hippo",
+    "name": "فرس النهر",
+    "emoji": "🦛",
+    "sound_url": null,
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/3840px-Portrait_Hippopotamus_in_the_water.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2021/07/20/82210-578691546_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "rhino",
+    "name": "وحيد القرن",
+    "emoji": "🦏",
+    "sound_url": "https://cdn.freesound.org/previews/3/3382_6997-hq.mp3",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/081_White_rhinoceros_%28male%29_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg/3840px-081_White_rhinoceros_%28male%29_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2024/04/29/209992_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "crocodile",
+    "name": "التمساح",
+    "emoji": "🐊",
+    "sound_url": "https://raw.githubusercontent.com/IkunoZ/EsmaeSounds/HEAD/sound-files/alligator.mp3",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Nile_crocodile_head.jpg/3840px-Nile_crocodile_head.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2022/10/24/136331-764387848_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "snake",
+    "name": "الأفعى",
+    "emoji": "🐍",
+    "sound_url": "https://cdn.freesound.org/previews/413/413641_7062176-hq.mp3",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Trimeresurus_sabahi_fucatus%2C_Banded_pit_viper_-_Takua_Pa_District%2C_Phang-nga_Province_%2846710893582%29.jpg/3840px-Trimeresurus_sabahi_fucatus%2C_Banded_pit_viper_-_Takua_Pa_District%2C_Phang-nga_Province_%2846710893582%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2022/12/18/143409-782363218_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "turtle",
+    "name": "السلحفاة",
+    "emoji": "🐢",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g4fe022570d977943a100fb3308681d6f777fdd9d2745f83012406191f4e33427c57e14599c73f06d14f1b4b7dabd7c260fc3b3c63d182da3a22b4fdeeb7f9209_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2020/04/08/35427-407130886_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "whale",
+    "name": "الحوت",
+    "emoji": "🐋",
+    "sound_url": "https://raw.githubusercontent.com/jshsam/ZooApp/HEAD/app/src/main/res/raw/humpback.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Southern_right_whale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2024/12/01/244188_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "shark",
+    "name": "سمك القرش",
+    "emoji": "🦈",
+    "sound_url": "https://cdn.freesound.org/previews/468/468903_3692246-hq.mp3",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Corl0207_%2828225976491%29.jpg/3840px-Corl0207_%2828225976491%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2016/12/06/6681-194868557_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "octopus",
+    "name": "الأخطبوط",
+    "emoji": "🐙",
+    "sound_url": "https://cdn.freesound.org/previews/445/445488_8287398-hq.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Octopus2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2024/06/11/216284_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "penguin",
+    "name": "البطريق",
+    "emoji": "🐧",
+    "sound_url": "https://archive.org/download/animalsounds1/43100sofsnowgeese.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguin_%28Pygoscelis_antarctica%29_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2026/01/11/327101_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "owl",
+    "name": "البومة",
+    "emoji": "🦉",
+    "sound_url": "https://archive.org/download/Red_Library_Animals_Birds/R01-27-Great%20Horned%20Owl%20Hoot.mp3",
+    "image_url": "https://pixabay.com/get/g7322a267b40bda0676f9a0fd289ac6884fe6a1bd559fe2aa72c0ab011b56e088c3982ba3a4847091236fa90100c0a7646d6060272cf4e766d32839f3786431cf_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2018/09/15/18244-290348856_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "parrot",
+    "name": "الببغاء",
+    "emoji": "🦜",
+    "sound_url": "https://archive.org/download/Red_Library_Animals_Birds/R01-25-Squawking%20Gulls%20or%20Parrots.mp3",
+    "image_url": "https://pixabay.com/get/gf4e8928f322a11df829504a9f4451773a65fd8b0ccf7de6609d6b5ccbbf3a75426ce16f5d7653a94bc36af5f1e437197ad5c54642433d8bffad5c873b8eeb34d_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2020/07/30/46026-447087782_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "peacock",
+    "name": "الطاووس",
+    "emoji": "🦚",
+    "sound_url": "https://cdn.freesound.org/previews/770/770089_16610442-hq.mp3",
+    "image_url": "https://pixabay.com/get/g6c8a1e851d78444caed407582cbf27abde6734f2d59a6426efb89c69e4142d577ff5547642c011daf1f6ade7c8ecc884cd6c49645f08fea2dbdd0d5ee6d9e063_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2021/08/22/86001-590762248_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "butterfly",
+    "name": "الفراشة",
+    "emoji": "🦋",
+    "sound_url": "https://cdn.freesound.org/previews/122/122193_1575452-hq.mp3",
+    "image_url": "https://pixabay.com/get/gff55ec77e73deca5cf12bb28ece8658ec9140341aea904e706fdf7e197b5bff4c2932f7121038b345ca618ee9fd5af15_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2026/04/08/345137_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "ant",
+    "name": "النملة",
+    "emoji": "🐜",
+    "sound_url": "https://cdn.freesound.org/previews/340/340321_3077084-hq.mp3",
+    "image_url": "https://pixabay.com/get/g8c59b912d6d5754cb48babefdb7edced465c6343425387db8ff1f3857a83cc84c4f3453046f0d4939cd2362df6e72ed734e5005b8c90cb4a560f671a66d41d63_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/05/29/118532-715426719_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "spider",
+    "name": "العنكبوت",
+    "emoji": "🕷️",
+    "sound_url": "https://cdn.freesound.org/previews/451/451752_8644110-hq.mp3",
+    "image_url": "https://pixabay.com/get/g36367ea32f3308d3dcfdd3964c2cdd8bd5afc285f7716aea456fcfed68c17465a3a7c633a2780daaaf457829fde074943ed42fe2f9af330dbbe3b1b878c46ead_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2017/02/12/7795-204506406_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "mouse",
+    "name": "الفأر",
+    "emoji": "🐭",
+    "sound_url": "https://cdn.freesound.org/previews/712/712153_15025188-hq.mp3",
+    "image_url": "https://pixabay.com/get/g465434b7673a6cc378e985b52e8a5b5a583a3f660f8e1061c29c4224798a8f4fcabddf356643bf03ea8343add1c4afe57f7ac00d9b3e5d79e84a69bf9fc168f6_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2021/02/20/65809-515379610_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "dog",
+    "name": "الكلب",
+    "emoji": "🐶",
+    "sound_url": "https://archive.org/download/GOLD_TAPE_12_Animals/G12-09-Scottie%20Dog%20barking.mp3",
+    "image_url": "https://pixabay.com/get/g2ebd3e8a14467800b0cbbcdda09da302fc34b2caef31e5b9d65db35ca33eab2d679b02df2e8fe1589ad17a9d5799ca3b577d80a88b7bcf95fcceb3a3cee300cd_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2025/01/10/251873_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "goat",
+    "name": "الماعز",
+    "emoji": "🐐",
+    "sound_url": "https://archive.org/download/goat_20190905/goat.mp3",
+    "image_url": "https://pixabay.com/get/gebeb9d1b37393a452e2946896120ea522f04aab0cd5e0f9669b89e789c5aaf3913b1140eea50e10575d8e509fe5ac3a9fd3bcb736d9eef3e5ec8df707c714679_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2023/07/15/171641-845805098_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "donkey",
+    "name": "الحمار",
+    "emoji": "🫏",
+    "sound_url": "https://archive.org/download/SSE_Library_ANIMALS/FARM/ANMLFarm_Donkey%20braying_CS_USC.mp3",
+    "image_url": "https://pixabay.com/get/g3a5726b7b4110252f73c4df5de52b43178a96c4de4fbe2e8a3f97eae68ae0d532e0f9769c357189da19a107f1f0ef20f297e490ee31b88751ec5f37895dc0c8e_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2023/11/25/190643-888327682_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "chicken",
+    "name": "الدجاجة",
+    "emoji": "🐔",
+    "sound_url": "https://archive.org/download/Red_Library_Animals_Birds/R01-55-Chicken%20Vocals.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Male_and_female_chicken_sitting_together.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2023/11/22/190144-887464241_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "turkey",
+    "name": "الديك الرومي",
+    "emoji": "🦃",
+    "sound_url": "https://archive.org/download/turkeygobbleringtonefreeringtonesforandroidmp3download/Turkey%20Gobble%20Ringtone%20Free%20Ringtones%20For%20Android%20MP3%20Download.mp3",
+    "image_url": "https://pixabay.com/get/g70b9a90e49d7919ca9166d88acd157aadda07c1c1e866891968edc428de03f76d4321cf6b01f6c2760fdaf13321609c838a7eb4da976672dbd9307e230306c8e_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2020/01/17/31330-385855499_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "swan",
+    "name": "البجعة",
+    "emoji": "🦢",
+    "sound_url": null,
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mute_Swan_Emsworth2.JPG/3840px-Mute_Swan_Emsworth2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2024/05/17/212320_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "seal",
+    "name": "فقمة البحر",
+    "emoji": "🦭",
+    "sound_url": "https://archive.org/download/GOLD_TAPE_12_Animals/G12-28-Seal%20Bark.mp3",
+    "image_url": "https://pixabay.com/get/g5b8cfc8846f735f28f40192d92dd30c300c7475cb322138a47ed73ae9730ee00e1ad0cc78f03d8692ef8a0205ef3440c212cdefe4b75aed40099824eceb8ab80_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2024/03/22/205259-926528122_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "bat",
+    "name": "الخفاش",
+    "emoji": "🦇",
+    "sound_url": "https://cdn.freesound.org/previews/784/784302_16752880-hq.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Big-eared-townsend-fledermaus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2015/11/10/1308-145340160_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "panda",
+    "name": "الباندا",
+    "emoji": "🐼",
+    "sound_url": "https://cdn.freesound.org/previews/733/733553_15877364-hq.mp3",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/3840px-Grosser_Panda.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2022/10/29/137015-765458070_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "squirrel",
+    "name": "السنجاب",
+    "emoji": "🐿️",
+    "sound_url": "https://cdn.freesound.org/previews/168/168135_1037961-hq.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Sciuridae.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2016/07/20/3904-175596530_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "fish",
+    "name": "السمكة",
+    "emoji": "🐟",
+    "sound_url": "https://cdn.freesound.org/previews/629/629366_151878-hq.mp3",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Balantiocheilos_melanopterus_-_Karlsruhe_Zoo_02_%28cropped%29.jpg/3840px-Balantiocheilos_melanopterus_-_Karlsruhe_Zoo_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2023/07/29/173684-849839047_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "koala",
+    "name": "الكوالا",
+    "emoji": "🐨",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Koala_climbing_tree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2023/08/23/177369-857376756_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "hedgehog",
+    "name": "القنفذ",
+    "emoji": "🦔",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Igel.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2016/08/05/4250-177819845_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "gorilla",
+    "name": "الغوريلا",
+    "emoji": "🦍",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Gorille_des_plaines_de_l%27ouest_%C3%A0_l%27Espace_Zoologique.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2023/05/25/164517-830865498_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "leopard",
+    "name": "الفهد",
+    "emoji": "🐆",
+    "sound_url": "https://cdn.freesound.org/previews/683/683661_14828052-hq.mp3",
+    "image_url": "https://pixabay.com/get/ge0c43550609348859f4790cc9c9c46b298cb4c8bef348e6e6c6956653f634a9fd19a5e84bcc6914ae6712b529db77edba64b825bdacff31173144e9d6720083a_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2024/05/22/213101_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "cheetah",
+    "name": "الشيتا",
+    "emoji": "🐆",
+    "sound_url": null,
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Male_cheetah_facing_left_in_South_Africa.jpg/3840px-Male_cheetah_facing_left_in_South_Africa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2023/12/10/192688-893427283_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "kangaroo",
+    "name": "الكنغر",
+    "emoji": "🦘",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/gc051a304304ac0bd08efd43ee27944de1acdfa7889a3ec503f7247de20669fc9cb6d4a95deac1a8065d4a4f1df079a2bfbdb9a326c3c5eed79908b21148cf2be_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2023/09/19/181314-866094614_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "sloth",
+    "name": "الكسول",
+    "emoji": "🦥",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g0293c5b6b3b792844a646cd5539ab7bb6ecc912adbb8d15e260cae6da347d0dcf3d25a5392251322d3dc55dec7ac5c2c241bb4b22176f3a7a10e877380c1e0ee_1280.png",
+    "video_url": null,
+    "all_ok": false
+  },
+  {
+    "id": "otter",
+    "name": "ثعلب الماء",
+    "emoji": "🦦",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g6b04d8fc493b0a35abe0a5110ed262c3f141e5966609c5552484099902df8dab4e16cb59f87e53acbfc6bca669ddd7f04ed5f8964bcd85411f1cab2fbb257c99_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2025/01/10/251835_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "raccoon",
+    "name": "الراكون",
+    "emoji": "🦝",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g442d835620677d3e17b13c4b748f3716d7d03a1e13f713f6e6c3eaa4fe2a688a79673d141fe0a564b222136a542aeceebb2fdbbccaa82a9a6690b9e926def2ab_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2021/07/14/81448-575185235_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "skunk",
+    "name": "الظربان",
+    "emoji": "🦨",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g74639124537ce52ecac07b3854e22e934a4722f10704e066dc640e06c34f9eed38cc15a2cce87ada254f1b1f7354b79116f6c7b63287625070b368cd0f70973d_1280.jpg",
+    "video_url": null,
+    "all_ok": false
+  },
+  {
+    "id": "badger",
+    "name": "الغرير",
+    "emoji": "🦡",
+    "sound_url": null,
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/European_badger_%28Meles_meles_taxus%29_Drenthe.jpg/3840px-European_badger_%28Meles_meles_taxus%29_Drenthe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2019/09/22/27149-362214229_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "boar",
+    "name": "الخنزير البري",
+    "emoji": "🐗",
+    "sound_url": "https://cdn.freesound.org/previews/729/729296_13999124-hq.mp3",
+    "image_url": "https://pixabay.com/get/g411746a5450cea1b67e1d23e6ebdd16a03597a17a0f14fc55e10b1b4db819237ff68c3ab8de3d71458ae0801104381a7c3b280af6f48b9730d8f9583078383fa_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/07/17/124427-730817645_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "bison",
+    "name": "البيسون",
+    "emoji": "🦬",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g243413274005d86ef6597e6bd43d86bc0badd34702e49ad41be9ec15a421106001040482b76e272adb4c225f7e32a1ab_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2020/06/08/41469-429396832_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "llama",
+    "name": "اللاما",
+    "emoji": "🦙",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g9ea246a32bcffd4194a7b4d14af52f9ed2fc7ad1aeb5f999c1880680d7e4fc7d50aad5155669f2a2e856772c24950b40900fad4284e245ce7223a84382d5655f_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/05/04/116026-707531317_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "hamster",
+    "name": "الهامستر",
+    "emoji": "🐹",
+    "sound_url": "https://cdn.freesound.org/previews/763/763330_13999124-hq.mp3",
+    "image_url": "https://pixabay.com/get/g6ce690fe9044b001d49087df410dacca7572fc3d458dd7109093629d4c0fb546d239e694f6dbfbf3d2bf51ba9ee4a1492c616ccbeb3ae2f2ce1582aa5c97c2f0_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/10/29/136965-765457954_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "goose",
+    "name": "الإوزة",
+    "emoji": "🪿",
+    "sound_url": "https://cdn.freesound.org/previews/515/515408_10319640-hq.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Anser_anser_1_%28Piotr_Kuczynski%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2023/08/27/177908-858498324_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "pigeon",
+    "name": "الحمامة",
+    "emoji": "🐦",
+    "sound_url": "https://cdn.freesound.org/previews/642/642879_7811934-hq.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Treron_vernans_male_-_Kent_Ridge_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2023/06/27/169027-840229965_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "flamingo",
+    "name": "الفلامنغو",
+    "emoji": "🦩",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Flamingos_Laguna_Colorada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2018/04/30/15922-267503898_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "snail",
+    "name": "الحلزون",
+    "emoji": "🐌",
+    "sound_url": "https://cdn.freesound.org/previews/536/536183_10403565-hq.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Snail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2023/06/30/169471-841382876_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "worm",
+    "name": "الدودة",
+    "emoji": "🪱",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/gd1154c2588264f867998654bb334c2bd37b5ae01518bc4238d7bb77db884cb18d1b879edd8be1387ba0e99cc5d7f90592bfe029f248eb82b1fe3a40eda8cbe65_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2021/05/29/75649-556482813_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "moth",
+    "name": "العثة",
+    "emoji": "🦋",
+    "sound_url": "https://cdn.freesound.org/previews/27/27568_308-hq.mp3",
+    "image_url": "https://pixabay.com/get/g7d7d4a7ccd34f31cb16d574748e09a06647c8edba9e7793f0d9eb7ded9064e4330ec7dc2e04fecdf47cd3cc346017aa4e31d216083ecab7169f75cdc72f55ee3_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2021/05/11/73848-549547535_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "walrus",
+    "name": "الفظ",
+    "emoji": "🦭",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g7a1a130da2ca96c325a4cca5b29ed500e5a2600daf9a1e9a3c2339a4a2fa035227841ce452f1dd58eb35bebff8dfe390e20cae7e2f7494cb2af199c13e297dd9_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2016/12/03/6640-194334473_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "seahorse",
+    "name": "فرس البحر",
+    "emoji": "🐠",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g4b28d0399744c2610760b54fa1d4ab826b3bf7aa19473e77d3058f40f4f3c66c630c918c2c2857af05632d76965728d83579d904fb464af3b72c4e9d05804949_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/03/02/109332-684065412_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "starfish",
+    "name": "نجم البحر",
+    "emoji": "⭐",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g94661c581d11028d75e7158b9ed89b513709ac4339e353730c0c4716e78c32b29444e137b33c8d5e48353fc7544eec84f0909ee3cca56d645fb157ba10643d54_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2021/06/08/76867-560684333_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "crab",
+    "name": "السلطعون",
+    "emoji": "🦀",
+    "sound_url": "https://cdn.freesound.org/previews/183/183832_3381935-hq.mp3",
+    "image_url": "https://pixabay.com/get/g18b08facfec13bbe1de6be17f7b57a6222f226503084509fdffb71f397d8a3f2250783924840e96850fc32817b259f49e031d7798a604dbb621305bbb1a8e3c7_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2021/10/19/92545-636709870_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "jellyfish",
+    "name": "قنديل البحر",
+    "emoji": "🪼",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Jelly_cc11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2017/07/04/10480-224857514_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "lobster",
+    "name": "جراد البحر",
+    "emoji": "🦞",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/KreeftbijDenOsse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2021/02/07/64455-510542001_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "shrimp",
+    "name": "روبيان",
+    "emoji": "🦐",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g75768c1f15066910ab9e1f26849df9fa69b2b6ce4f4b1f3bb7d59f130f2b1827583b0fcb43b3616661131120db024c64a561780f8632b31852c896a8dd7d6e61_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2024/06/11/216290_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "albatross",
+    "name": "القطرس",
+    "emoji": "🦅",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Short_tailed_Albatross1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": null,
+    "all_ok": false
+  },
+  {
+    "id": "hawk",
+    "name": "باز",
+    "emoji": "🦅",
+    "sound_url": "https://cdn.freesound.org/previews/447/447495_6253486-hq.mp3",
+    "image_url": "https://pixabay.com/get/g7e754962886d41afbe76b38c429429d36f46836fc96ebc91bdf093f5e305d1a8ebea452ed6b33ab044bc0cea418e1b25ea1a7e98160b79458dfd8489ecab86d3_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/09/17/131646-750753098_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "sparrow",
+    "name": "عصفور",
+    "emoji": "🐦",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g703a52e417ecbf471212c988fd18124b8ee4df86db44047596d98f5e4604aee868225dcc253dfc1d1f36cb3a90b087c50cef0f1ed29cb8875a2fc8cdfb65ec01_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2024/09/06/230060_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "finch",
+    "name": "كناري",
+    "emoji": "🐦",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/gce4295d0c79bd01650ae7cee993b69f13abba315cda655f45f85101b2b1ce9d96c4ef1d45dfb15f06effce88aecffa94c349645e6ba110215b98750e090f6e1a_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2016/04/14/2797-162896263_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "hummingbird",
+    "name": "الطنان",
+    "emoji": "🐦",
+    "sound_url": "https://cdn.freesound.org/previews/522/522984_11586518-hq.mp3",
+    "image_url": "https://pixabay.com/get/g3e0354a8293cdb6982b69e842531df2304048b344bee5c08d8ff2f905f3c9ba75de847c4573bde8c111dd5deac7119eadb29781e9ba268702254a99ab2853034_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/03/12/110462-689510229_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "woodpecker",
+    "name": "نقار الخشب",
+    "emoji": "🐦",
+    "sound_url": "https://cdn.freesound.org/previews/514/514166_907124-hq.mp3",
+    "image_url": "https://pixabay.com/get/g148e4d4d09fbfc5c7d76d0a8d4dd4dfda895052deed81af0b20e1a99042b9ff5a20e352b0edadaf0aa4302494c9093d7caa20c1f00a571d219e87873199c759c_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2015/08/12/391-136133973_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "kingfisher",
+    "name": "السمكاء",
+    "emoji": "🐦",
+    "sound_url": "https://cdn.freesound.org/previews/826/826086_15895934-hq.mp3",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Alcedo_azurea_-_Julatten.jpg/3840px-Alcedo_azurea_-_Julatten.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2026/04/08/345244_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "heron",
+    "name": "البلشون",
+    "emoji": "🐦",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Ardeidae-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2019/10/30/28493-370050338_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "stork",
+    "name": "اللقلق",
+    "emoji": "🐦",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g4db1da17d958b38e0a0e87b713508f0d6b19a53b17ed9308311134de082c9d5af98f3c45da1cccd29030542d72becea35b05768ca4600526bb03c17d21dc474d_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2019/04/09/22703-329952757_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "crane",
+    "name": "الرافعة",
+    "emoji": "🐦",
+    "sound_url": "https://cdn.freesound.org/previews/880/880985_19332696-hq.mp3",
+    "image_url": "https://pixabay.com/get/g535a4314c58afd6fe8a0a30acc596965d5e137df66402273cb37e36ffc8301bba408b185a05462db8cb90fcf46aba0610be12dda8a8965a56c528e9eac6f2515_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2023/08/23/177298-857365344_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "ibis",
+    "name": "أبو منجل",
+    "emoji": "🐦",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g88e3fe8e7f16baf28ddb07dd4801e1150078bebbabd045411db92824bb25261b72fc6d16448e3bcf5f41f9388b7b085c600622d53d165833062ed9fb8afc4121_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/02/02/106472-673008178_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "pelican",
+    "name": "البجع",
+    "emoji": "🐦",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g4005dd7efb9ad288e88ab91f61db16c5661918e5162c14bb23dbf004a0b8c8da7738b78d691ef6cb4f0d77a2d91450fb9cd238fa15b725905478290534c7e1e9_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2020/08/16/47336-451297065_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "seagull",
+    "name": "النورس",
+    "emoji": "🐦",
+    "sound_url": "https://cdn.freesound.org/previews/59/59354_308-hq.mp3",
+    "image_url": "https://pixabay.com/get/g03c0129aea4f88150dd37a31c6d16b2adb237420663204dae9ef59b02b5aed7f57b8ee44b91fc1d1c28af1da7293ee50575b10dd16724f1a42d5c12743782fc3_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2024/07/27/223461_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "vulture",
+    "name": "النسر",
+    "emoji": "🦅",
+    "sound_url": "https://cdn.freesound.org/previews/58/58351_308-hq.mp3",
+    "image_url": "https://pixabay.com/get/g38fdfc284eeff42b815d1807b24e3de2f1b737085672f52bc78e88fd5f5d4363673be78e4bc465018d41d6347021e4ab2188a211edcce9f2d99bfdb05354302a_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2021/07/03/80027-572853496_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "condor",
+    "name": "الكوندور",
+    "emoji": "🦅",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/gad693b1158c30fe4facce3d37b8970ae46bba73387cae8f1dfc2fefe32d068d83d0501d14faeac608af449b5f4367cf8ce01053705876c230c6bb2cdff0be0a2_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/11/09/138305-769163768_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "scorpion",
+    "name": "عقرب",
+    "emoji": "🦂",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g20f7884847deec27420bd817098c29aba6d3d5b85e71496ba0c19a520c2c8c86d9ef3c67f9c25822db4dba870d4f0fd431647958bd729ba20e6166197df72cfa_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2024/05/11/211562_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "ladybug",
+    "name": "خنفساء",
+    "emoji": "🐞",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g5cc25755992af6c8ccd52dbbc496c07a3b69f90e714351386726630120d49fa841845ed3182c7a4906939f927d85d563ba62a9586f76e3623ae3fe3f82ea050d_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/06/14/120355-720505117_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "grasshopper",
+    "name": "جرادة",
+    "emoji": "🦗",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g2e49ac6f79cdb7388d0cd99b137d2d0a93fc393abcb46c9a4845712f69055f50f7ab50b36e1cdc2777c2f544f4907a8d425b5de2e601f7c32194ecf91f808ea8_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2025/09/11/303275_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "cricket",
+    "name": "صراصر",
+    "emoji": "🦗",
+    "sound_url": "https://cdn.freesound.org/previews/352/352789_3428684-hq.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Pollock_to_Hussey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2020/04/10/35618-406256528_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "dragonfly",
+    "name": "يعسوب",
+    "emoji": "🪰",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g7f91fd02d2cd3b698e49280d8a22683374d447e8243bfdc22adfa709e094e45732cf93c8f250dc260a00e9d77917fd125e4b429174b084b8902102448fca65fb_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2020/05/21/39710-423345351_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "slug",
+    "name": "بزاقة",
+    "emoji": "🐌",
+    "sound_url": "https://cdn.freesound.org/previews/536/536183_10403565-hq.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Slugs_1896.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2025/08/03/295206_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "centipede",
+    "name": "أم أربع وأربعين",
+    "emoji": "🐛",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Chilopoda_collage.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": null,
+    "all_ok": false
+  },
+  {
+    "id": "millipede",
+    "name": "ألفية",
+    "emoji": "🐛",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g3475ba4b27d350e0ba622e46ae05f1c4f71b2af1e4d805b46691cff1f72dbb5ba64ae4c604a16f901fc03fefe5f9e87e0c8a22896a2134995300c5bcecf7702f_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2018/10/17/18753-295718467_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "lizard",
+    "name": "سحلية",
+    "emoji": "🦎",
+    "sound_url": "https://cdn.freesound.org/previews/723/723564_15504031-hq.mp3",
+    "image_url": "https://pixabay.com/get/g2a97e78a2fd1f5c6ab180b5b207d95d8512eb7e7fa3749abf4afc1c37eb64ba7adf810d2ac720c1e0af8548fc1671483a529e34b2c0915d822244aef0ab05f09_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2025/03/16/265271_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "gecko",
+    "name": "جكو",
+    "emoji": "🦎",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g02adb158adfbefdde3bacd674058d3b3deec690b2816df8336a95c0f5d2b34318e07acc19d3cbf8f2f9ad7fe0560a5257251251efd951df53543f57972964d88_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/03/19/111290-690770704_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "iguana",
+    "name": "إيغوانا",
+    "emoji": "🦎",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g4a3eb338d620fab6a8c2bb6e054a99b13e07bd31f600b7d6f1604dcc6e35a58a5924c7f096d64572677d4af1028e68c682302d3a1b70ff8e578a0dd8dab422e1_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2024/05/02/210316_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "chameleon",
+    "name": "حرباء",
+    "emoji": "🦎",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Panther_Chameleon_738367_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2024/09/24/233037_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "python",
+    "name": "البيثون",
+    "emoji": "🐍",
+    "sound_url": "https://cdn.freesound.org/previews/829/829078_11133212-hq.mp3",
+    "image_url": "https://pixabay.com/get/g4f35bc0797ac867d72f823bded969f40270f42f3c84639cae68c5a48e4102f23729a7922242c3425279cdbe43dd2d6ecc6d182a8e8fd23f2ecd37d1a36022387_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2024/07/13/220923_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "cobra",
+    "name": "كوبرا",
+    "emoji": "🐍",
+    "sound_url": "https://cdn.freesound.org/previews/397/397143_7570065-hq.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Indiancobra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2023/07/25/173139-848555633_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "viper",
+    "name": "أفعى",
+    "emoji": "🐍",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/gc9e55241d24682674b2d270ed28621cca32f294e37cce0385fb7a14d9f7b88aa6e5b9508596024bb043e711032562a2163826971fae62f270d6495f9fd6145ee_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2017/01/10/7217-198992424_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "tortoise",
+    "name": "سلحفاة برية",
+    "emoji": "🐢",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/gc81b31c946ef1d5c3073b70250b4fb189cd17692ae85478695d43af83d0c255b4a09aade95ae3ce904940a6de4b6623b89a6d3a74d037e1a632daad8f0d943a8_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2024/05/09/211254_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "toad",
+    "name": "علجوم",
+    "emoji": "🐸",
+    "sound_url": "https://cdn.freesound.org/previews/502/502531_2434779-hq.mp3",
+    "image_url": "https://pixabay.com/get/g84306767bc15030c0647b94613de3711911157a041936cfa057b87593ee4dd9f89f5f2aabc1ffa03aaf3a0c64795bed7d8d55fbdd011f46557210dd672f512ce_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "salamander",
+    "name": "سمندل",
+    "emoji": "🦎",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g99664dc7872ff4538c19fda74708d5ff67274e8ffe511e53d6ab2f3f6eef913f3f6902756c1a237cbfe51a4bb2a596842f9ffe4d02ff5af8a8b3e97f1bcf10ce_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/06/29/122551-725882707_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "newt",
+    "name": "سمندل مائي",
+    "emoji": "🦎",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g0b52b34b20d1b9537fa9af12c9a166fb850c62551b2251b3cf9e8272de1391b722bea643546daded5820021d79125cb11f8e07cd19f2a650e39d9322dbc1256b_1280.jpg",
+    "video_url": null,
+    "all_ok": false
+  },
+  {
+    "id": "alligator",
+    "name": "أليجاتور",
+    "emoji": "🐊",
+    "sound_url": "https://cdn.freesound.org/previews/378/378788_2155630-hq.mp3",
+    "image_url": "https://pixabay.com/get/gb29a5bd37f8dbc87e238d9ae18cc7d9d53d9f4bdbbf8edd55c5950f2cf21bba4e4dff9507f78783e13d1040ceb0671233329ffec79280d65bbf20717149e5990_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/10/24/136331-764387848_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "caiman",
+    "name": "كيمان",
+    "emoji": "🐊",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g5f5b9e2dd7c4351d304808b984c28f87e0f035b45eb521546fc0756c6dede4037a5812e6311bea5a27f04d02893809582d4b6d1be39416dcda1c6f81243b5b0f_1280.jpg",
+    "video_url": null,
+    "all_ok": false
+  },
+  {
+    "id": "komodo",
+    "name": "ورل كومودو",
+    "emoji": "🦎",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g55a7193fcb4bf3cc2ec0272cc9b2905172155ebeeb12169ec0d166d4bd25088d84009aa33f10603ad7685b0c491cb6ae02d854afa22d4b2599e7687c5e11b61c_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/03/12/110536-689510284_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "monitor",
+    "name": "ورل",
+    "emoji": "🦎",
+    "sound_url": "https://cdn.freesound.org/previews/881/881762_19512113-hq.mp3",
+    "image_url": "https://pixabay.com/get/g04a9eb71a9886f19c781bca464841b351c2145804f5afe852487f0ceb88989e33c2f1d9dff7e8262308a99379d6e631e5c214040622d0dc3e3668546ea6ed0c7_1280.jpg",
+    "video_url": "https://cdn.pixabay.com/video/2022/01/10/103967-664525610_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "tyrannosaurus",
+    "name": "التيركس",
+    "emoji": "🦕",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/g4dafe08caf39b7e1d26cf167d7ea275ae5cdc626d78b2a1d4c867978b5fb0b4bcebe65f32c4fb33787fdb037849a1f035db0fa906d097e3e2caa5bc42ea57c2b_1280.jpg",
+    "video_url": null,
+    "all_ok": false
+  },
+  {
+    "id": "triceratops",
+    "name": "التريسيراتوبس",
+    "emoji": "🦕",
+    "sound_url": null,
+    "image_url": "https://pixabay.com/get/gff7ebd138381ea5660df931e82a71039010710580966f266418a378f2a37b3630347032795cc8747a46ee04946dc60832c2e6796ac2eaddc2acaa8975689ba8e_1280.jpg",
+    "video_url": null,
+    "all_ok": false
+  },
+  {
+    "id": "ostrich",
+    "name": "النعامة",
+    "emoji": "🦤",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Struthio_Diversity.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2021/07/05/80296-572395692_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "beaver",
+    "name": "القندس",
+    "emoji": "🦫",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/American_Beaver.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2021/02/18/65595-515085078_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "lynx",
+    "name": "الوشق",
+    "emoji": "🐈",
+    "sound_url": "https://cdn.freesound.org/previews/422/422671_7844747-hq.mp3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Lynx_heads_collage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2023/06/11/166720-835224068_medium.mp4",
+    "all_ok": true
+  },
+  {
+    "id": "gazelle",
+    "name": "الظبي",
+    "emoji": "🦌",
+    "sound_url": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Blackbuck_male_female.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "video_url": "https://cdn.pixabay.com/video/2023/09/15/180680-864967678_medium.mp4",
+    "all_ok": false
+  },
+  {
+    "id": "alpaca",
+    "name": "الألبكة",
+    "emoji": "🦙",
+    "sound_url": null,
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Alpaca_in_Higashiyama_Zoo_-_1.jpg/3840px-Alpaca_in_Higashiyama_Zoo_-_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "video_url": "https://cdn.pixabay.com/video/2022/06/18/120691-721759791_medium.mp4",
+    "all_ok": false
+  }
+]
