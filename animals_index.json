@@ -1,0 +1,1117 @@
+[
+  {
+    "id": "lion",
+    "name": "الأسد",
+    "emoji": "🦁"
+  },
+  {
+    "id": "elephant",
+    "name": "الفيل",
+    "emoji": "🐘"
+  },
+  {
+    "id": "sheep",
+    "name": "الخروف",
+    "emoji": "🐑"
+  },
+  {
+    "id": "horse",
+    "name": "الحصان",
+    "emoji": "🐴"
+  },
+  {
+    "id": "cow",
+    "name": "البقرة",
+    "emoji": "🐄"
+  },
+  {
+    "id": "rooster",
+    "name": "الديك",
+    "emoji": "🐓"
+  },
+  {
+    "id": "duck",
+    "name": "البطة",
+    "emoji": "🦆"
+  },
+  {
+    "id": "cat",
+    "name": "القطة",
+    "emoji": "🐱"
+  },
+  {
+    "id": "frog",
+    "name": "الضفدع",
+    "emoji": "🐸"
+  },
+  {
+    "id": "eagle",
+    "name": "الصقر",
+    "emoji": "🦅"
+  },
+  {
+    "id": "bee",
+    "name": "النحلة",
+    "emoji": "🐝"
+  },
+  {
+    "id": "camel",
+    "name": "الجمل",
+    "emoji": "🐪"
+  },
+  {
+    "id": "wolf",
+    "name": "الذئب",
+    "emoji": "🐺"
+  },
+  {
+    "id": "bird",
+    "name": "العصفور",
+    "emoji": "🐦"
+  },
+  {
+    "id": "giraffe",
+    "name": "الزرافة",
+    "emoji": "🦒"
+  },
+  {
+    "id": "dolphin",
+    "name": "الدولفين",
+    "emoji": "🐬"
+  },
+  {
+    "id": "tiger",
+    "name": "النمر",
+    "emoji": "🐯"
+  },
+  {
+    "id": "bear",
+    "name": "الدب",
+    "emoji": "🐻"
+  },
+  {
+    "id": "monkey",
+    "name": "القرد",
+    "emoji": "🐵"
+  },
+  {
+    "id": "rabbit",
+    "name": "الأرنب",
+    "emoji": "🐰"
+  },
+  {
+    "id": "fox",
+    "name": "الثعلب",
+    "emoji": "🦊"
+  },
+  {
+    "id": "deer",
+    "name": "الغزال",
+    "emoji": "🦌"
+  },
+  {
+    "id": "zebra",
+    "name": "الحمار الوحشي",
+    "emoji": "🦓"
+  },
+  {
+    "id": "hippo",
+    "name": "فرس النهر",
+    "emoji": "🦛"
+  },
+  {
+    "id": "rhino",
+    "name": "وحيد القرن",
+    "emoji": "🦏"
+  },
+  {
+    "id": "crocodile",
+    "name": "التمساح",
+    "emoji": "🐊"
+  },
+  {
+    "id": "snake",
+    "name": "الأفعى",
+    "emoji": "🐍"
+  },
+  {
+    "id": "turtle",
+    "name": "السلحفاة",
+    "emoji": "🐢"
+  },
+  {
+    "id": "whale",
+    "name": "الحوت",
+    "emoji": "🐋"
+  },
+  {
+    "id": "shark",
+    "name": "سمك القرش",
+    "emoji": "🦈"
+  },
+  {
+    "id": "octopus",
+    "name": "الأخطبوط",
+    "emoji": "🐙"
+  },
+  {
+    "id": "penguin",
+    "name": "البطريق",
+    "emoji": "🐧"
+  },
+  {
+    "id": "owl",
+    "name": "البومة",
+    "emoji": "🦉"
+  },
+  {
+    "id": "parrot",
+    "name": "الببغاء",
+    "emoji": "🦜"
+  },
+  {
+    "id": "peacock",
+    "name": "الطاووس",
+    "emoji": "🦚"
+  },
+  {
+    "id": "butterfly",
+    "name": "الفراشة",
+    "emoji": "🦋"
+  },
+  {
+    "id": "ant",
+    "name": "النملة",
+    "emoji": "🐜"
+  },
+  {
+    "id": "spider",
+    "name": "العنكبوت",
+    "emoji": "🕷️"
+  },
+  {
+    "id": "mouse",
+    "name": "الفأر",
+    "emoji": "🐭"
+  },
+  {
+    "id": "dog",
+    "name": "الكلب",
+    "emoji": "🐶"
+  },
+  {
+    "id": "goat",
+    "name": "الماعز",
+    "emoji": "🐐"
+  },
+  {
+    "id": "donkey",
+    "name": "الحمار",
+    "emoji": "🐴"
+  },
+  {
+    "id": "chicken",
+    "name": "الدجاجة",
+    "emoji": "🐔"
+  },
+  {
+    "id": "turkey",
+    "name": "الديك الرومي",
+    "emoji": "🦃"
+  },
+  {
+    "id": "swan",
+    "name": "البجعة",
+    "emoji": "🦢"
+  },
+  {
+    "id": "seal",
+    "name": "فقمة البحر",
+    "emoji": "🦭"
+  },
+  {
+    "id": "bat",
+    "name": "الخفاش",
+    "emoji": "🦇"
+  },
+  {
+    "id": "panda",
+    "name": "الباندا",
+    "emoji": "🐼"
+  },
+  {
+    "id": "squirrel",
+    "name": "السنجاب",
+    "emoji": "🐿️"
+  },
+  {
+    "id": "fish",
+    "name": "السمكة",
+    "emoji": "🐟"
+  },
+  {
+    "id": "koala",
+    "name": "الكوالا",
+    "emoji": "🐨"
+  },
+  {
+    "id": "hedgehog",
+    "name": "القنفذ",
+    "emoji": "🦔"
+  },
+  {
+    "id": "gorilla",
+    "name": "الغوريلا",
+    "emoji": "🦍"
+  },
+  {
+    "id": "leopard",
+    "name": "الفهد",
+    "emoji": "🐆"
+  },
+  {
+    "id": "cheetah",
+    "name": "الشيتا",
+    "emoji": "🐆"
+  },
+  {
+    "id": "kangaroo",
+    "name": "الكنغر",
+    "emoji": "🦘"
+  },
+  {
+    "id": "sloth",
+    "name": "الكسول",
+    "emoji": "🦥"
+  },
+  {
+    "id": "otter",
+    "name": "ثعلب الماء",
+    "emoji": "🦦"
+  },
+  {
+    "id": "raccoon",
+    "name": "الراكون",
+    "emoji": "🦝"
+  },
+  {
+    "id": "skunk",
+    "name": "الظربان",
+    "emoji": "🦨"
+  },
+  {
+    "id": "badger",
+    "name": "الغرير",
+    "emoji": "🦡"
+  },
+  {
+    "id": "boar",
+    "name": "الخنزير البري",
+    "emoji": "🐗"
+  },
+  {
+    "id": "bison",
+    "name": "البيسون",
+    "emoji": "🦬"
+  },
+  {
+    "id": "llama",
+    "name": "اللاما",
+    "emoji": "🦙"
+  },
+  {
+    "id": "hamster",
+    "name": "الهامستر",
+    "emoji": "🐹"
+  },
+  {
+    "id": "goose",
+    "name": "الإوزة",
+    "emoji": "🦆"
+  },
+  {
+    "id": "pigeon",
+    "name": "الحمامة",
+    "emoji": "🐦"
+  },
+  {
+    "id": "flamingo",
+    "name": "الفلامنغو",
+    "emoji": "🦩"
+  },
+  {
+    "id": "snail",
+    "name": "الحلزون",
+    "emoji": "🐌"
+  },
+  {
+    "id": "worm",
+    "name": "الدودة",
+    "emoji": "🐛"
+  },
+  {
+    "id": "moth",
+    "name": "العثة",
+    "emoji": "🦋"
+  },
+  {
+    "id": "walrus",
+    "name": "الفظ",
+    "emoji": "🦭"
+  },
+  {
+    "id": "seahorse",
+    "name": "فرس البحر",
+    "emoji": "🐠"
+  },
+  {
+    "id": "starfish",
+    "name": "نجم البحر",
+    "emoji": "⭐"
+  },
+  {
+    "id": "crab",
+    "name": "السلطعون",
+    "emoji": "🦀"
+  },
+  {
+    "id": "jellyfish",
+    "name": "قنديل البحر",
+    "emoji": "🐙"
+  },
+  {
+    "id": "lobster",
+    "name": "جراد البحر",
+    "emoji": "🦞"
+  },
+  {
+    "id": "shrimp",
+    "name": "روبيان",
+    "emoji": "🦐"
+  },
+  {
+    "id": "albatross",
+    "name": "القطرس",
+    "emoji": "🦅"
+  },
+  {
+    "id": "hawk",
+    "name": "باز",
+    "emoji": "🦅"
+  },
+  {
+    "id": "sparrow",
+    "name": "عصفور",
+    "emoji": "🐦"
+  },
+  {
+    "id": "finch",
+    "name": "كناري",
+    "emoji": "🐦"
+  },
+  {
+    "id": "hummingbird",
+    "name": "الطنان",
+    "emoji": "🐦"
+  },
+  {
+    "id": "woodpecker",
+    "name": "نقار الخشب",
+    "emoji": "🐦"
+  },
+  {
+    "id": "kingfisher",
+    "name": "السمكاء",
+    "emoji": "🐦"
+  },
+  {
+    "id": "heron",
+    "name": "البلشون",
+    "emoji": "🐦"
+  },
+  {
+    "id": "stork",
+    "name": "اللقلق",
+    "emoji": "🐦"
+  },
+  {
+    "id": "crane",
+    "name": "الرافعة",
+    "emoji": "🐦"
+  },
+  {
+    "id": "ibis",
+    "name": "أبو منجل",
+    "emoji": "🐦"
+  },
+  {
+    "id": "pelican",
+    "name": "البجع",
+    "emoji": "🐦"
+  },
+  {
+    "id": "seagull",
+    "name": "النورس",
+    "emoji": "🐦"
+  },
+  {
+    "id": "vulture",
+    "name": "النسر",
+    "emoji": "🦅"
+  },
+  {
+    "id": "condor",
+    "name": "الكوندور",
+    "emoji": "🦅"
+  },
+  {
+    "id": "scorpion",
+    "name": "عقرب",
+    "emoji": "🦂"
+  },
+  {
+    "id": "ladybug",
+    "name": "خنفساء",
+    "emoji": "🐞"
+  },
+  {
+    "id": "grasshopper",
+    "name": "جرادة",
+    "emoji": "🦗"
+  },
+  {
+    "id": "cricket",
+    "name": "صراصر",
+    "emoji": "🦗"
+  },
+  {
+    "id": "dragonfly",
+    "name": "يعسوب",
+    "emoji": "🦟"
+  },
+  {
+    "id": "slug",
+    "name": "بزاقة",
+    "emoji": "🐌"
+  },
+  {
+    "id": "centipede",
+    "name": "أم أربع وأربعين",
+    "emoji": "🐛"
+  },
+  {
+    "id": "millipede",
+    "name": "ألفية",
+    "emoji": "🐛"
+  },
+  {
+    "id": "lizard",
+    "name": "سحلية",
+    "emoji": "🦎"
+  },
+  {
+    "id": "gecko",
+    "name": "جكو",
+    "emoji": "🦎"
+  },
+  {
+    "id": "iguana",
+    "name": "إيغوانا",
+    "emoji": "🦎"
+  },
+  {
+    "id": "chameleon",
+    "name": "حرباء",
+    "emoji": "🦎"
+  },
+  {
+    "id": "python",
+    "name": "البيثون",
+    "emoji": "🐍"
+  },
+  {
+    "id": "cobra",
+    "name": "كوبرا",
+    "emoji": "🐍"
+  },
+  {
+    "id": "viper",
+    "name": "أفعى",
+    "emoji": "🐍"
+  },
+  {
+    "id": "tortoise",
+    "name": "سلحفاة برية",
+    "emoji": "🐢"
+  },
+  {
+    "id": "toad",
+    "name": "علجوم",
+    "emoji": "🐸"
+  },
+  {
+    "id": "salamander",
+    "name": "سمندل",
+    "emoji": "🦎"
+  },
+  {
+    "id": "newt",
+    "name": "سمندل مائي",
+    "emoji": "🦎"
+  },
+  {
+    "id": "alligator",
+    "name": "أليجاتور",
+    "emoji": "🐊"
+  },
+  {
+    "id": "caiman",
+    "name": "كيمان",
+    "emoji": "🐊"
+  },
+  {
+    "id": "komodo",
+    "name": "ورل كومودو",
+    "emoji": "🦎"
+  },
+  {
+    "id": "monitor",
+    "name": "ورل",
+    "emoji": "🦎"
+  },
+  {
+    "id": "tyrannosaurus",
+    "name": "التيركس",
+    "emoji": "🦕"
+  },
+  {
+    "id": "triceratops",
+    "name": "التريسيراتوبس",
+    "emoji": "🦕"
+  },
+  {
+    "id": "ostrich",
+    "name": "النعامة",
+    "emoji": "🦤"
+  },
+  {
+    "id": "beaver",
+    "name": "القندس",
+    "emoji": "🦫"
+  },
+  {
+    "id": "lynx",
+    "name": "الوشق",
+    "emoji": "🐈"
+  },
+  {
+    "id": "gazelle",
+    "name": "الظبي",
+    "emoji": "🦌"
+  },
+  {
+    "id": "alpaca",
+    "name": "الألبكة",
+    "emoji": "🦙"
+  },
+  {
+    "id": "pig",
+    "name": "الخنزير",
+    "emoji": "🐷"
+  },
+  {
+    "id": "gnu",
+    "name": "نو",
+    "emoji": "🐃"
+  },
+  {
+    "id": "buffalo",
+    "name": "جاموس",
+    "emoji": "🐃"
+  },
+  {
+    "id": "hyena",
+    "name": "ضبع",
+    "emoji": "🐆"
+  },
+  {
+    "id": "jackal",
+    "name": "ابن آوى",
+    "emoji": "🐕"
+  },
+  {
+    "id": "meerkat",
+    "name": "سرقاط",
+    "emoji": "🦡"
+  },
+  {
+    "id": "armadillo",
+    "name": "المدرع",
+    "emoji": "🦔"
+  },
+  {
+    "id": "canary",
+    "name": "كناري",
+    "emoji": "🐤"
+  },
+  {
+    "id": "capybara",
+    "name": "كابيبارا",
+    "emoji": "🦫"
+  },
+  {
+    "id": "jaguar",
+    "name": "اليغور",
+    "emoji": "🐆"
+  },
+  {
+    "id": "giant_anteater",
+    "name": "آكل النمل العملاق",
+    "emoji": "🦡"
+  },
+  {
+    "id": "chimpanzee",
+    "name": "شمبانزي",
+    "emoji": "🐒"
+  },
+  {
+    "id": "toucan",
+    "name": "الطوقان",
+    "emoji": "🦜"
+  },
+  {
+    "id": "marmoset",
+    "name": "القشة قرد أميركي",
+    "emoji": "🐒"
+  },
+  {
+    "id": "cuckoo",
+    "name": "وقواق",
+    "emoji": "🐦"
+  },
+  {
+    "id": "gibbon",
+    "name": "جيبون",
+    "emoji": "🐒"
+  },
+  {
+    "id": "mosquito",
+    "name": "البعوضيات",
+    "emoji": "🦟"
+  },
+  {
+    "id": "fly",
+    "name": "ذوات الجناحين",
+    "emoji": "🪰"
+  },
+  {
+    "id": "bumblebee",
+    "name": "النّحلة الطنّانة",
+    "emoji": "🐝"
+  },
+  {
+    "id": "killer_whale",
+    "name": "الحوت القاتل",
+    "emoji": "🐋"
+  },
+  {
+    "id": "sea_lion",
+    "name": "أسد البحر",
+    "emoji": "🦭"
+  },
+  {
+    "id": "sea_elephant",
+    "name": "فيل البحر",
+    "emoji": "🦭"
+  },
+  {
+    "id": "beluga",
+    "name": "الحوت الأبيض",
+    "emoji": "🐋"
+  },
+  {
+    "id": "pheasant",
+    "name": "طائر التدرج",
+    "emoji": "🦃"
+  },
+  {
+    "id": "eurasian_jay",
+    "name": "القيق الأوراسي",
+    "emoji": "🐦"
+  },
+  {
+    "id": "bobcat",
+    "name": "وشق كميت",
+    "emoji": "🐈"
+  },
+  {
+    "id": "robin",
+    "name": "أبو الحناء الأوروبي",
+    "emoji": "🐦"
+  },
+  {
+    "id": "kookaburra",
+    "name": "الرفراف طائر",
+    "emoji": "🐦"
+  },
+  {
+    "id": "moose",
+    "name": "أيِّل الموظ",
+    "emoji": "🫎"
+  },
+  {
+    "id": "nightingale",
+    "name": "عندليب",
+    "emoji": "🐦"
+  },
+  {
+    "id": "cougar",
+    "name": "أسد الجبال",
+    "emoji": "🐆"
+  },
+  {
+    "id": "ibex",
+    "name": "وعل",
+    "emoji": "🐐"
+  },
+  {
+    "id": "snow_leopard",
+    "name": "نمر الثلوج",
+    "emoji": "🐆"
+  },
+  {
+    "id": "ptarmigan",
+    "name": "طائر الترمجان",
+    "emoji": "🐦"
+  },
+  {
+    "id": "peregrine_falcon",
+    "name": "الشاهين",
+    "emoji": "🦅"
+  },
+  {
+    "id": "stoat",
+    "name": "ابن عرس قصير الذيل",
+    "emoji": "🦫"
+  },
+  {
+    "id": "coyote",
+    "name": "ذئب البراري",
+    "emoji": "🐺"
+  },
+  {
+    "id": "crow",
+    "name": "غراب",
+    "emoji": "🐦"
+  },
+  {
+    "id": "magpie",
+    "name": "عقعق",
+    "emoji": "🐦"
+  },
+  {
+    "id": "rattlesnake",
+    "name": "أفعى الجلجلة",
+    "emoji": "🐍"
+  },
+  {
+    "id": "gopher",
+    "name": "غوفرية",
+    "emoji": "🐹"
+  },
+  {
+    "id": "groundhog",
+    "name": "مرموط خنزير الأرض",
+    "emoji": "🦫"
+  },
+  {
+    "id": "mole",
+    "name": "خلد",
+    "emoji": "🦡"
+  },
+  {
+    "id": "hoopoe",
+    "name": "هدهد",
+    "emoji": "🐦"
+  },
+  {
+    "id": "loon",
+    "name": "غواص",
+    "emoji": "🦆"
+  },
+  {
+    "id": "nutria",
+    "name": "كيب",
+    "emoji": "🦫"
+  },
+  {
+    "id": "brachiosaurus",
+    "name": "براكيوصور",
+    "emoji": "🦕"
+  },
+  {
+    "id": "stegosaurus",
+    "name": "ستيغوصور",
+    "emoji": "🦕"
+  },
+  {
+    "id": "ankylosaurus",
+    "name": "أنكيلوصور",
+    "emoji": "🦕"
+  },
+  {
+    "id": "archaeopteryx",
+    "name": "أركيوبتركس",
+    "emoji": "🦕"
+  },
+  {
+    "id": "ceratosaurus",
+    "name": "سيراتوصور",
+    "emoji": "🦕"
+  },
+  {
+    "id": "african_grey_parrot",
+    "name": "الببغاء الرمادي الأفريقي",
+    "emoji": "🦜"
+  },
+  {
+    "id": "ape",
+    "name": "القرد الأعلى",
+    "emoji": "🦍"
+  },
+  {
+    "id": "baboon",
+    "name": "البابون",
+    "emoji": "🐒"
+  },
+  {
+    "id": "bald_eagle",
+    "name": "العقاب الأصلع",
+    "emoji": "🦅"
+  },
+  {
+    "id": "barn_owl",
+    "name": "بومة الحظائر",
+    "emoji": "🦉"
+  },
+  {
+    "id": "blackbird",
+    "name": "الشحرور الأسود",
+    "emoji": "🐦"
+  },
+  {
+    "id": "blue_jay",
+    "name": "القيق الأزرق",
+    "emoji": "🐦"
+  },
+  {
+    "id": "blue_whale",
+    "name": "الحوت الأزرق",
+    "emoji": "🐋"
+  },
+  {
+    "id": "cicada",
+    "name": "حشرة الزيز",
+    "emoji": "🦗"
+  },
+  {
+    "id": "cockatoo",
+    "name": "ببغاء الكوكاتو",
+    "emoji": "🦜"
+  },
+  {
+    "id": "curlew",
+    "name": "الكروان",
+    "emoji": "🐦"
+  },
+  {
+    "id": "elk",
+    "name": "الأيل الضخم",
+    "emoji": "🦌"
+  },
+  {
+    "id": "emu",
+    "name": "طائر الإيمو",
+    "emoji": "🐦"
+  },
+  {
+    "id": "golden_eagle",
+    "name": "العقاب الذهبية",
+    "emoji": "🦅"
+  },
+  {
+    "id": "goldfinch",
+    "name": "طائر الحسون",
+    "emoji": "🐦"
+  },
+  {
+    "id": "guinea_pig",
+    "name": "خنزير غينيا",
+    "emoji": "🐹"
+  },
+  {
+    "id": "hornbill",
+    "name": "طائر أبو قرن",
+    "emoji": "🐦"
+  },
+  {
+    "id": "howler_monkey",
+    "name": "القرد العواء",
+    "emoji": "🐒"
+  },
+  {
+    "id": "humpback_whale",
+    "name": "الحوت الأحدب",
+    "emoji": "🐋"
+  },
+  {
+    "id": "impala",
+    "name": "ظبي الإمبالا",
+    "emoji": "🦌"
+  },
+  {
+    "id": "indri",
+    "name": "الإندري",
+    "emoji": "🐒"
+  },
+  {
+    "id": "katydid",
+    "name": "نطاط الأوراق",
+    "emoji": "🦗"
+  },
+  {
+    "id": "lemur",
+    "name": "الليمور",
+    "emoji": "🐒"
+  },
+  {
+    "id": "macaw",
+    "name": "ببغاء المكاو",
+    "emoji": "🦜"
+  },
+  {
+    "id": "dove",
+    "name": "الحمامة المطوقة",
+    "emoji": "🕊️"
+  },
+  {
+    "id": "cardinal",
+    "name": "الكاردينال الشمالي",
+    "emoji": "🐦"
+  },
+  {
+    "id": "puffin",
+    "name": "البفن",
+    "emoji": "🐧"
+  },
+  {
+    "id": "quail",
+    "name": "السمان",
+    "emoji": "🐦"
+  },
+  {
+    "id": "raven",
+    "name": "الغراب الأسحم",
+    "emoji": "🐦"
+  },
+  {
+    "id": "red_deer",
+    "name": "الأيل الأحمر",
+    "emoji": "🦌"
+  },
+  {
+    "id": "starling",
+    "name": "الزرزور",
+    "emoji": "🐦"
+  },
+  {
+    "id": "tree_frog",
+    "name": "ضفدع الشجر",
+    "emoji": "🐸"
+  },
+  {
+    "id": "umbrella_bird",
+    "name": "الطائر المظلي",
+    "emoji": "🐦"
+  },
+  {
+    "id": "ural_owl",
+    "name": "بومة الأورال",
+    "emoji": "🦉"
+  },
+  {
+    "id": "wren",
+    "name": "طائر النمنمة",
+    "emoji": "🐦"
+  },
+  {
+    "id": "capuchin",
+    "name": "قرد الكابوشين",
+    "emoji": "🐒"
+  },
+  {
+    "id": "chinchilla",
+    "name": "الشنشيلا",
+    "emoji": "🐹"
+  },
+  {
+    "id": "anteater",
+    "name": "ابن مقرض",
+    "emoji": "🦡"
+  },
+  {
+    "id": "gaur",
+    "name": "الجور",
+    "emoji": "🐂"
+  },
+  {
+    "id": "gerbil",
+    "name": "اليربوع",
+    "emoji": "🐭"
+  },
+  {
+    "id": "hornet",
+    "name": "الدبور",
+    "emoji": "🐝"
+  },
+  {
+    "id": "okapi",
+    "name": "الأكاب",
+    "emoji": "🦒"
+  },
+  {
+    "id": "orangutan",
+    "name": "إنسان الغاب",
+    "emoji": "🦧"
+  },
+  {
+    "id": "ox",
+    "name": "الثور",
+    "emoji": "🐂"
+  },
+  {
+    "id": "rat",
+    "name": "الجرذ",
+    "emoji": "🐀"
+  },
+  {
+    "id": "spinosaurus",
+    "name": "السبينوصور",
+    "emoji": "🦕"
+  },
+  {
+    "id": "velociraptor",
+    "name": "الفيلوسيرابتور",
+    "emoji": "🦕"
+  },
+  {
+    "id": "xoloitzcuintli",
+    "name": "كلب شووو",
+    "emoji": "🐕"
+  },
+  {
+    "id": "yak",
+    "name": "ثور الياك",
+    "emoji": "🐂"
+  }
+]

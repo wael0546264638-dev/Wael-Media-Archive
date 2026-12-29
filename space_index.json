@@ -1,0 +1,182 @@
+[
+  {
+    "id": "Sun",
+    "name": "الشمس",
+    "emoji": "☀️",
+    "englishQuery": "Sun"
+  },
+  {
+    "id": "Moon",
+    "name": "القمر",
+    "emoji": "🌕",
+    "englishQuery": "Moon"
+  },
+  {
+    "id": "Earth",
+    "name": "الأرض",
+    "emoji": "🌍",
+    "englishQuery": "Earth"
+  },
+  {
+    "id": "Mercury",
+    "name": "عطارد",
+    "emoji": "⛰️",
+    "englishQuery": "Mercury"
+  },
+  {
+    "id": "Venus",
+    "name": "الزهرة",
+    "emoji": "🌤️",
+    "englishQuery": "Venus"
+  },
+  {
+    "id": "Mars",
+    "name": "المريخ",
+    "emoji": "🔴",
+    "englishQuery": "Mars"
+  },
+  {
+    "id": "Jupiter",
+    "name": "المشتري",
+    "emoji": "🌌",
+    "englishQuery": "Jupiter"
+  },
+  {
+    "id": "Saturn",
+    "name": "زحل",
+    "emoji": "🌌",
+    "englishQuery": "Saturn"
+  },
+  {
+    "id": "Uranus",
+    "name": "أورانوس",
+    "emoji": "🔵",
+    "englishQuery": "Uranus"
+  },
+  {
+    "id": "Neptune",
+    "name": "نبتون",
+    "emoji": "🌌",
+    "englishQuery": "Neptune"
+  },
+  {
+    "id": "Stars",
+    "name": "النجوم",
+    "emoji": "⭐",
+    "englishQuery": "Stars"
+  },
+  {
+    "id": "Rocket",
+    "name": "الصاروخ",
+    "emoji": "🚀",
+    "englishQuery": "Rocket"
+  },
+  {
+    "id": "Satellite",
+    "name": "القمر الصناعي",
+    "emoji": "🛰️",
+    "englishQuery": "Satellite"
+  },
+  {
+    "id": "Meteor",
+    "name": "الشهب",
+    "emoji": "🌠",
+    "englishQuery": "Meteor"
+  },
+  {
+    "id": "Comet",
+    "name": "المذنب",
+    "emoji": "☄️",
+    "englishQuery": "Comet"
+  },
+  {
+    "id": "Milky Way",
+    "name": "المجرة",
+    "emoji": "🌌",
+    "englishQuery": "Milky Way"
+  },
+  {
+    "id": "Astronaut",
+    "name": "رائد الفضاء",
+    "emoji": "👨‍🚀",
+    "englishQuery": "Astronaut"
+  },
+  {
+    "id": "Telescope",
+    "name": "التلسكوب",
+    "emoji": "🔭",
+    "englishQuery": "Telescope"
+  },
+  {
+    "id": "Crescent",
+    "name": "الهلال",
+    "emoji": "🌙",
+    "englishQuery": "Crescent"
+  },
+  {
+    "id": "Solar Eclipse",
+    "name": "كسوف الشمس",
+    "emoji": "🌑",
+    "englishQuery": "Solar Eclipse"
+  },
+  {
+    "id": "Andromeda galaxy",
+    "name": "مجرة أندروميدا",
+    "emoji": "🌌",
+    "englishQuery": "Andromeda galaxy"
+  },
+  {
+    "id": "Orion nebula",
+    "name": "سديم الجبار",
+    "emoji": "🌫️",
+    "englishQuery": "Orion nebula"
+  },
+  {
+    "id": "black hole",
+    "name": "الثقب الأسود",
+    "emoji": "🕳️",
+    "englishQuery": "black hole"
+  },
+  {
+    "id": "International Space Station",
+    "name": "محطة الفضاء الدولية",
+    "emoji": "🛰️",
+    "englishQuery": "International Space Station"
+  },
+  {
+    "id": "Titan moon",
+    "name": "قمر تيتان",
+    "emoji": "🌌",
+    "englishQuery": "Titan moon"
+  },
+  {
+    "id": "Europa moon",
+    "name": "قمر يوروبا",
+    "emoji": "🧊",
+    "englishQuery": "Europa moon"
+  },
+  {
+    "id": "Ganymede moon",
+    "name": "قمر غانيميد",
+    "emoji": "🌑",
+    "englishQuery": "Ganymede moon"
+  },
+  {
+    "id": "Pluto dwarf planet",
+    "name": "بلوتو",
+    "emoji": "⛰️",
+    "englishQuery": "Pluto dwarf planet"
+  },
+  {
+    "id": "aurora borealis",
+    "name": "الشفق القطبي",
+    "emoji": "🌈",
+    "englishQuery": "aurora borealis"
+  },
+  {
+    "id": "neutron star",
+    "name": "النجم النيوتروني",
+    "emoji": "✨",
+    "englishQuery": "neutron star"
+  }
+]
