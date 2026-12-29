@@ -1,1080 +1,2228 @@
 [
- {
-  "id": "dolphin",
-  "section": "animals",
-  "emoji": "🐬",
-  "name": "الدولفين",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/dolphin.webp"
- },
- {
-  "id": "horse",
-  "section": "animals",
-  "emoji": "🐴",
-  "name": "الحصان",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/horse.webp"
- },
- {
-  "id": "crocodile",
-  "section": "animals",
-  "emoji": "🐊",
-  "name": "التمساح",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/crocodile.webp"
- },
- {
-  "id": "duck",
-  "section": "animals",
-  "emoji": "🦆",
-  "name": "البطة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/duck.webp"
- },
- {
-  "id": "giraffe",
-  "section": "animals",
-  "emoji": "🦒",
-  "name": "الزرافة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/giraffe.webp"
- },
- {
-  "id": "fox",
-  "section": "animals",
-  "emoji": "🦊",
-  "name": "الثعلب",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/fox.webp"
- },
- {
-  "id": "deer",
-  "section": "animals",
-  "emoji": "🦌",
-  "name": "الغزال",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/deer.webp"
- },
- {
-  "id": "elephant",
-  "section": "animals",
-  "emoji": "🐘",
-  "name": "الفيل",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/elephant.webp"
- },
- {
-  "id": "whale",
-  "section": "animals",
-  "emoji": "🐋",
-  "name": "الحوت",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/whale.webp"
- },
- {
-  "id": "bear",
-  "section": "animals",
-  "emoji": "🐻",
-  "name": "الدب",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bear.webp"
- },
- {
-  "id": "cow",
-  "section": "animals",
-  "emoji": "🐄",
-  "name": "البقرة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cow.webp"
- },
- {
-  "id": "sheep",
-  "section": "animals",
-  "emoji": "🐑",
-  "name": "الخروف",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/sheep.webp"
- },
- {
-  "id": "shark",
-  "section": "animals",
-  "emoji": "🦈",
-  "name": "سمك القرش",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/shark.webp"
- },
- {
-  "id": "bird",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "العصفور",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bird.webp"
- },
- {
-  "id": "lion",
-  "section": "animals",
-  "emoji": "🦁",
-  "name": "الأسد",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/lion.webp"
- },
- {
-  "id": "monkey",
-  "section": "animals",
-  "emoji": "🐵",
-  "name": "القرد",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/monkey.webp"
- },
- {
-  "id": "zebra",
-  "section": "animals",
-  "emoji": "🦓",
-  "name": "الحمار الوحشي",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/zebra.webp"
- },
- {
-  "id": "snake",
-  "section": "animals",
-  "emoji": "🐍",
-  "name": "الأفعى",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/snake.webp"
- },
- {
-  "id": "rooster",
-  "section": "animals",
-  "emoji": "🐓",
-  "name": "الديك",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/rooster.webp"
- },
- {
-  "id": "raccoon",
-  "section": "animals",
-  "emoji": "🦝",
-  "name": "الراكون",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/raccoon.webp"
- },
- {
-  "id": "kangaroo",
-  "section": "animals",
-  "emoji": "🦘",
-  "name": "الكنغر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/kangaroo.webp"
- },
- {
-  "id": "dog",
-  "section": "animals",
-  "emoji": "🐶",
-  "name": "الكلب",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/dog.webp"
- },
- {
-  "id": "bat",
-  "section": "animals",
-  "emoji": "🦇",
-  "name": "الخفاش",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bat.webp"
- },
- {
-  "id": "butterfly",
-  "section": "animals",
-  "emoji": "🦋",
-  "name": "الفراشة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/butterfly.webp"
- },
- {
-  "id": "sloth",
-  "section": "animals",
-  "emoji": "🦥",
-  "name": "الكسول",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/sloth.webp"
- },
- {
-  "id": "donkey",
-  "section": "animals",
-  "emoji": "🐴",
-  "name": "الحمار",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/donkey.webp"
- },
- {
-  "id": "mouse",
-  "section": "animals",
-  "emoji": "🐭",
-  "name": "الفأر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/mouse.webp"
- },
- {
-  "id": "hedgehog",
-  "section": "animals",
-  "emoji": "🦔",
-  "name": "القنفذ",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hedgehog.webp"
- },
- {
-  "id": "chicken",
-  "section": "animals",
-  "emoji": "🐔",
-  "name": "الدجاجة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/chicken.webp"
- },
- {
-  "id": "otter",
-  "section": "animals",
-  "emoji": "🦦",
-  "name": "ثعلب الماء",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/otter.webp"
- },
- {
-  "id": "squirrel",
-  "section": "animals",
-  "emoji": "🐿️",
-  "name": "السنجاب",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/squirrel.webp"
- },
- {
-  "id": "peacock",
-  "section": "animals",
-  "emoji": "🦚",
-  "name": "الطاووس",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/peacock.webp"
- },
- {
-  "id": "seal",
-  "section": "animals",
-  "emoji": "🦭",
-  "name": "فقمة البحر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/seal.webp"
- },
- {
-  "id": "swan",
-  "section": "animals",
-  "emoji": "🦢",
-  "name": "البجعة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/swan.webp"
- },
- {
-  "id": "skunk",
-  "section": "animals",
-  "emoji": "🦨",
-  "name": "الظربان",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/skunk.webp"
- },
- {
-  "id": "koala",
-  "section": "animals",
-  "emoji": "🐨",
-  "name": "الكوالا",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/koala.webp"
- },
- {
-  "id": "penguin",
-  "section": "animals",
-  "emoji": "🐧",
-  "name": "البطريق",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/penguin.webp"
- },
- {
-  "id": "gorilla",
-  "section": "animals",
-  "emoji": "🦍",
-  "name": "الغوريلا",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/gorilla.webp"
- },
- {
-  "id": "seahorse",
-  "section": "animals",
-  "emoji": "🐠",
-  "name": "فرس البحر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/seahorse.webp"
- },
- {
-  "id": "walrus",
-  "section": "animals",
-  "emoji": "🦭",
-  "name": "الفظ",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/walrus.webp"
- },
- {
-  "id": "badger",
-  "section": "animals",
-  "emoji": "🦡",
-  "name": "الغرير",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/badger.webp"
- },
- {
-  "id": "hummingbird",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "الطنان",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hummingbird.webp"
- },
- {
-  "id": "moth",
-  "section": "animals",
-  "emoji": "🦋",
-  "name": "العثة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/moth.webp"
- },
- {
-  "id": "finch",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "كناري",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/finch.webp"
- },
- {
-  "id": "condor",
-  "section": "animals",
-  "emoji": "🦅",
-  "name": "الكوندور",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/condor.webp"
- },
- {
-  "id": "pigeon",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "الحمامة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/pigeon.webp"
- },
- {
-  "id": "flamingo",
-  "section": "animals",
-  "emoji": "🦩",
-  "name": "الفلامنغو",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/flamingo.webp"
- },
- {
-  "id": "eagle",
-  "section": "animals",
-  "emoji": "🦅",
-  "name": "الصقر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/eagle.webp"
- },
- {
-  "id": "stork",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "اللقلق",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/stork.webp"
- },
- {
-  "id": "owl",
-  "section": "animals",
-  "emoji": "🦉",
-  "name": "البومة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/owl.webp"
- },
- {
-  "id": "pelican",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "البجع",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/pelican.webp"
- },
- {
-  "id": "goose",
-  "section": "animals",
-  "emoji": "🦆",
-  "name": "الإوزة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/goose.webp"
- },
- {
-  "id": "sparrow",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "عصفور",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/sparrow.webp"
- },
- {
-  "id": "heron",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "البلشون",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/heron.webp"
- },
- {
-  "id": "jellyfish",
-  "section": "animals",
-  "emoji": "🐙",
-  "name": "قنديل البحر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/jellyfish.webp"
- },
- {
-  "id": "crane",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "الرافعة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/crane.webp"
- },
- {
-  "id": "crab",
-  "section": "animals",
-  "emoji": "🦀",
-  "name": "السلطعون",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/crab.webp"
- },
- {
-  "id": "grasshopper",
-  "section": "animals",
-  "emoji": "🦗",
-  "name": "جرادة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/grasshopper.webp"
- },
- {
-  "id": "ibis",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "أبو منجل",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ibis.webp"
- },
- {
-  "id": "starfish",
-  "section": "animals",
-  "emoji": "⭐",
-  "name": "نجم البحر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/starfish.webp"
- },
- {
-  "id": "ladybug",
-  "section": "animals",
-  "emoji": "🐞",
-  "name": "خنفساء",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ladybug.webp"
- },
- {
-  "id": "hamster",
-  "section": "animals",
-  "emoji": "🐹",
-  "name": "الهامستر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hamster.webp"
- },
- {
-  "id": "kingfisher",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "السمكاء",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/kingfisher.webp"
- },
- {
-  "id": "albatross",
-  "section": "animals",
-  "emoji": "🦅",
-  "name": "القطرس",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/albatross.webp"
- },
- {
-  "id": "seagull",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "النورس",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/seagull.webp"
- },
- {
-  "id": "centipede",
-  "section": "animals",
-  "emoji": "🐛",
-  "name": "أم أربع وأربعين",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/centipede.webp"
- },
- {
-  "id": "lizard",
-  "section": "animals",
-  "emoji": "🦎",
-  "name": "سحلية",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/lizard.webp"
- },
- {
-  "id": "iguana",
-  "section": "animals",
-  "emoji": "🦎",
-  "name": "إيغوانا",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/iguana.webp"
- },
- {
-  "id": "triceratops",
-  "section": "animals",
-  "emoji": "🦕",
-  "name": "التريسيراتوبس",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/triceratops.webp"
- },
- {
-  "id": "toad",
-  "section": "animals",
-  "emoji": "🐸",
-  "name": "علجوم",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/toad.webp"
- },
- {
-  "id": "python",
-  "section": "animals",
-  "emoji": "🐍",
-  "name": "البيثون",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/python.webp"
- },
- {
-  "id": "gecko",
-  "section": "animals",
-  "emoji": "🦎",
-  "name": "جكو",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/gecko.webp"
- },
- {
-  "id": "slug",
-  "section": "animals",
-  "emoji": "🐌",
-  "name": "بزاقة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/slug.webp"
- },
- {
-  "id": "cricket",
-  "section": "animals",
-  "emoji": "🦗",
-  "name": "صراصر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cricket.webp"
- },
- {
-  "id": "salamander",
-  "section": "animals",
-  "emoji": "🦎",
-  "name": "سمندل",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/salamander.webp"
- },
- {
-  "id": "alligator",
-  "section": "animals",
-  "emoji": "🐊",
-  "name": "أليجاتور",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/alligator.webp"
- },
- {
-  "id": "frog",
-  "section": "animals",
-  "emoji": "🐸",
-  "name": "الضفدع",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/frog.webp"
- },
- {
-  "id": "newt",
-  "section": "animals",
-  "emoji": "🦎",
-  "name": "سمندل مائي",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/newt.webp"
- },
- {
-  "id": "millipede",
-  "section": "animals",
-  "emoji": "🐛",
-  "name": "ألفية",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/millipede.webp"
- },
- {
-  "id": "tyrannosaurus",
-  "section": "animals",
-  "emoji": "🦕",
-  "name": "التيركس",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/tyrannosaurus.webp"
- },
- {
-  "id": "viper",
-  "section": "animals",
-  "emoji": "🐍",
-  "name": "أفعى",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/viper.webp"
- },
- {
-  "id": "tortoise",
-  "section": "animals",
-  "emoji": "🐢",
-  "name": "سلحفاة برية",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/tortoise.webp"
- },
- {
-  "id": "komodo",
-  "section": "animals",
-  "emoji": "🦎",
-  "name": "ورل كومودو",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/komodo.webp"
- },
- {
-  "id": "chameleon",
-  "section": "animals",
-  "emoji": "🦎",
-  "name": "حرباء",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/chameleon.webp"
- },
- {
-  "id": "caiman",
-  "section": "animals",
-  "emoji": "🐊",
-  "name": "كيمان",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/caiman.webp"
- },
- {
-  "id": "monitor",
-  "section": "animals",
-  "emoji": "🦎",
-  "name": "ورل",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/monitor.webp"
- },
- {
-  "id": "cobra",
-  "section": "animals",
-  "emoji": "🐍",
-  "name": "كوبرا",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cobra.webp"
- },
- {
-  "id": "beaver",
-  "section": "animals",
-  "emoji": "🦫",
-  "name": "القندس",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/beaver.webp"
- },
- {
-  "id": "alpaca",
-  "section": "animals",
-  "emoji": "🦙",
-  "name": "الألبكة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/alpaca.webp"
- },
- {
-  "id": "gazelle",
-  "section": "animals",
-  "emoji": "🦌",
-  "name": "الظبي",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/gazelle.webp"
- },
- {
-  "id": "lynx",
-  "section": "animals",
-  "emoji": "🐈",
-  "name": "الوشق",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/lynx.webp"
- },
- {
-  "id": "ostrich",
-  "section": "animals",
-  "emoji": "🦤",
-  "name": "النعامة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ostrich.webp"
- },
- {
-  "id": "Meteor",
-  "section": "space",
-  "emoji": "🌠",
-  "name": "الشهب",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/meteor.webp"
- },
- {
-  "id": "Jupiter",
-  "section": "space",
-  "emoji": "🌌",
-  "name": "المشتري",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/jupiter.webp"
- },
- {
-  "id": "Crescent",
-  "section": "space",
-  "emoji": "🌙",
-  "name": "الهلال",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/crescent.webp"
- },
- {
-  "id": "Mercury",
-  "section": "space",
-  "emoji": "⛰️",
-  "name": "عطارد",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/mercury.webp"
- },
- {
-  "id": "Satellite",
-  "section": "space",
-  "emoji": "🛰️",
-  "name": "القمر الصناعي",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/satellite.webp"
- },
- {
-  "id": "Mars",
-  "section": "space",
-  "emoji": "🔴",
-  "name": "المريخ",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/mars.webp"
- },
- {
-  "id": "Telescope",
-  "section": "space",
-  "emoji": "🔭",
-  "name": "التلسكوب",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/telescope.webp"
- },
- {
-  "id": "Stars",
-  "section": "space",
-  "emoji": "⭐",
-  "name": "النجوم",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/stars.webp"
- },
- {
-  "id": "Uranus",
-  "section": "space",
-  "emoji": "🔵",
-  "name": "أورانوس",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/uranus.webp"
- },
- {
-  "id": "Rocket",
-  "section": "space",
-  "emoji": "🚀",
-  "name": "الصاروخ",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/rocket.webp"
- },
- {
-  "id": "Sun",
-  "section": "space",
-  "emoji": "☀️",
-  "name": "الشمس",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/sun.webp"
- },
- {
-  "id": "Andromeda galaxy",
-  "section": "space",
-  "emoji": "🌌",
-  "name": "مجرة أندروميدا",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/andromeda_galaxy.webp"
- },
- {
-  "id": "Earth",
-  "section": "space",
-  "emoji": "🌍",
-  "name": "الأرض",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/earth.webp"
- },
- {
-  "id": "Neptune",
-  "section": "space",
-  "emoji": "🌌",
-  "name": "نبتون",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/neptune.webp"
- },
- {
-  "id": "Venus",
-  "section": "space",
-  "emoji": "🌤️",
-  "name": "الزهرة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/venus.webp"
- },
- {
-  "id": "Saturn",
-  "section": "space",
-  "emoji": "🌌",
-  "name": "زحل",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/saturn.webp"
- },
- {
-  "id": "Astronaut",
-  "section": "space",
-  "emoji": "👨‍🚀",
-  "name": "رائد الفضاء",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/astronaut.webp"
- },
- {
-  "id": "Moon",
-  "section": "space",
-  "emoji": "🌕",
-  "name": "القمر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/moon.webp"
- },
- {
-  "id": "Pluto dwarf planet",
-  "section": "space",
-  "emoji": "⛰️",
-  "name": "بلوتو",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/pluto_dwarf_planet.webp"
- },
- {
-  "id": "aurora borealis",
-  "section": "space",
-  "emoji": "🌈",
-  "name": "الشفق القطبي",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/aurora_borealis.webp"
- },
- {
-  "id": "Milky Way",
-  "section": "space",
-  "emoji": "🌌",
-  "name": "المجرة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/milky_way.webp"
- },
- {
-  "id": "Orion nebula",
-  "section": "space",
-  "emoji": "🌫️",
-  "name": "سديم الجبار",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/orion_nebula.webp"
- },
- {
-  "id": "Europa moon",
-  "section": "space",
-  "emoji": "🧊",
-  "name": "قمر يوروبا",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/europa_moon.webp"
- },
- {
-  "id": "neutron star",
-  "section": "space",
-  "emoji": "✨",
-  "name": "النجم النيوتروني",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/neutron_star.webp"
- },
- {
-  "id": "Titan moon",
-  "section": "space",
-  "emoji": "🌌",
-  "name": "قمر تيتان",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/titan_moon.webp"
- },
- {
-  "id": "black hole",
-  "section": "space",
-  "emoji": "🕳️",
-  "name": "الثقب الأسود",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/black_hole.webp"
- },
- {
-  "id": "Ganymede moon",
-  "section": "space",
-  "emoji": "🌑",
-  "name": "قمر غانيميد",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ganymede_moon.webp"
- },
- {
-  "id": "International Space Station",
-  "section": "space",
-  "emoji": "🛰️",
-  "name": "محطة الفضاء الدولية",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/international_space_station.webp"
- },
- {
-  "id": "bumblebee",
-  "section": "animals",
-  "emoji": "🐝",
-  "name": "النّحلة الطنّانة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bumblebee.webp"
- },
- {
-  "id": "turtle",
-  "section": "animals",
-  "emoji": "🐢",
-  "name": "السلحفاة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/turtle.webp"
- },
- {
-  "id": "octopus",
-  "section": "animals",
-  "emoji": "🐙",
-  "name": "الأخطبوط",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/octopus.webp"
- },
- {
-  "id": "tiger",
-  "section": "animals",
-  "emoji": "🐯",
-  "name": "النمر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/tiger.webp"
- },
- {
-  "id": "rhino",
-  "section": "animals",
-  "emoji": "🦏",
-  "name": "وحيد القرن",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/rhino.webp"
- },
- {
-  "id": "rabbit",
-  "section": "animals",
-  "emoji": "🐰",
-  "name": "الأرنب",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/rabbit.webp"
- },
- {
-  "id": "wolf",
-  "section": "animals",
-  "emoji": "🐺",
-  "name": "الذئب",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/wolf.webp"
- },
- {
-  "id": "turkey",
-  "section": "animals",
-  "emoji": "🦃",
-  "name": "الديك الرومي",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/turkey.webp"
- },
- {
-  "id": "cheetah",
-  "section": "animals",
-  "emoji": "🐆",
-  "name": "الشيتا",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cheetah.webp"
- },
- {
-  "id": "parrot",
-  "section": "animals",
-  "emoji": "🦜",
-  "name": "الببغاء",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/parrot.webp"
- },
- {
-  "id": "fish",
-  "section": "animals",
-  "emoji": "🐟",
-  "name": "السمكة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/fish.webp"
- },
- {
-  "id": "boar",
-  "section": "animals",
-  "emoji": "🐗",
-  "name": "الخنزير البري",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/boar.webp"
- },
- {
-  "id": "leopard",
-  "section": "animals",
-  "emoji": "🐆",
-  "name": "الفهد",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/leopard.webp"
- },
- {
-  "id": "goat",
-  "section": "animals",
-  "emoji": "🐐",
-  "name": "الماعز",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/goat.webp"
- },
- {
-  "id": "spider",
-  "section": "animals",
-  "emoji": "🕷️",
-  "name": "العنكبوت",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/spider.webp"
- },
- {
-  "id": "panda",
-  "section": "animals",
-  "emoji": "🐼",
-  "name": "الباندا",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/panda.webp"
- },
- {
-  "id": "bison",
-  "section": "animals",
-  "emoji": "🦬",
-  "name": "البيسون",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bison.webp"
- },
- {
-  "id": "golden_eagle",
-  "section": "animals",
-  "emoji": "🦅",
-  "name": "العقاب الذهبية",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/golden_eagle.webp"
- },
- {
-  "id": "worm",
-  "section": "animals",
-  "emoji": "🐛",
-  "name": "الدودة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/worm.webp"
- },
- {
-  "id": "lobster",
-  "section": "animals",
-  "emoji": "🦞",
-  "name": "جراد البحر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/lobster.webp"
- },
- {
-  "id": "peregrine_falcon",
-  "section": "animals",
-  "emoji": "🦅",
-  "name": "الشاهين",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/peregrine_falcon.webp"
- },
- {
-  "id": "bald_eagle",
-  "section": "animals",
-  "emoji": "🦅",
-  "name": "العقاب الأصلع",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bald_eagle.webp"
- },
- {
-  "id": "woodpecker",
-  "section": "animals",
-  "emoji": "🐦",
-  "name": "نقار الخشب",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/woodpecker.webp"
- },
- {
-  "id": "llama",
-  "section": "animals",
-  "emoji": "🦙",
-  "name": "اللاما",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/llama.webp"
- },
- {
-  "id": "scorpion",
-  "section": "animals",
-  "emoji": "🦂",
-  "name": "عقرب",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/scorpion.webp"
- },
- {
-  "id": "Solar Eclipse",
-  "section": "space",
-  "emoji": "🌑",
-  "name": "كسوف الشمس",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/solar_eclipse.webp"
- },
- {
-  "id": "Comet",
-  "section": "space",
-  "emoji": "☄️",
-  "name": "المذنب",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/comet.webp"
- },
- {
-  "id": "camel",
-  "section": "animals",
-  "emoji": "🐪",
-  "name": "الجمل",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/camel.webp"
- },
- {
-  "id": "ant",
-  "section": "animals",
-  "emoji": "🐜",
-  "name": "النملة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ant.webp"
- },
- {
-  "id": "hippo",
-  "section": "animals",
-  "emoji": "🦛",
-  "name": "فرس النهر",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hippo.webp"
- },
- {
-  "id": "hawk",
-  "section": "animals",
-  "emoji": "🦅",
-  "name": "باز",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hawk.webp"
- },
- {
-  "id": "dragonfly",
-  "section": "animals",
-  "emoji": "🦟",
-  "name": "يعسوب",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/dragonfly.webp"
- },
- {
-  "id": "shrimp",
-  "section": "animals",
-  "emoji": "🦐",
-  "name": "روبيان",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/shrimp.webp"
- },
- {
-  "id": "cat",
-  "section": "animals",
-  "emoji": "🐱",
-  "name": "القطة",
-  "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cat.webp"
- }
+  {
+    "id": "dolphin",
+    "section": "animals",
+    "emoji": "🐬",
+    "name": "الدولفين",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/dolphin.webp"
+  },
+  {
+    "id": "horse",
+    "section": "animals",
+    "emoji": "🐴",
+    "name": "الحصان",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/horse.webp"
+  },
+  {
+    "id": "crocodile",
+    "section": "animals",
+    "emoji": "🐊",
+    "name": "التمساح",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/crocodile.webp"
+  },
+  {
+    "id": "duck",
+    "section": "animals",
+    "emoji": "🦆",
+    "name": "البطة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/duck.webp"
+  },
+  {
+    "id": "giraffe",
+    "section": "animals",
+    "emoji": "🦒",
+    "name": "الزرافة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/giraffe.webp"
+  },
+  {
+    "id": "fox",
+    "section": "animals",
+    "emoji": "🦊",
+    "name": "الثعلب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/fox.webp"
+  },
+  {
+    "id": "deer",
+    "section": "animals",
+    "emoji": "🦌",
+    "name": "الغزال",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/deer.webp"
+  },
+  {
+    "id": "elephant",
+    "section": "animals",
+    "emoji": "🐘",
+    "name": "الفيل",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/elephant.webp"
+  },
+  {
+    "id": "whale",
+    "section": "animals",
+    "emoji": "🐋",
+    "name": "الحوت",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/whale.webp"
+  },
+  {
+    "id": "bear",
+    "section": "animals",
+    "emoji": "🐻",
+    "name": "الدب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bear.webp"
+  },
+  {
+    "id": "cow",
+    "section": "animals",
+    "emoji": "🐄",
+    "name": "البقرة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cow.webp"
+  },
+  {
+    "id": "sheep",
+    "section": "animals",
+    "emoji": "🐑",
+    "name": "الخروف",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/sheep.webp"
+  },
+  {
+    "id": "shark",
+    "section": "animals",
+    "emoji": "🦈",
+    "name": "سمك القرش",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/shark.webp"
+  },
+  {
+    "id": "bird",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "العصفور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bird.webp"
+  },
+  {
+    "id": "lion",
+    "section": "animals",
+    "emoji": "🦁",
+    "name": "الأسد",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/lion.webp"
+  },
+  {
+    "id": "monkey",
+    "section": "animals",
+    "emoji": "🐵",
+    "name": "القرد",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/monkey.webp"
+  },
+  {
+    "id": "zebra",
+    "section": "animals",
+    "emoji": "🦓",
+    "name": "الحمار الوحشي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/zebra.webp"
+  },
+  {
+    "id": "snake",
+    "section": "animals",
+    "emoji": "🐍",
+    "name": "الأفعى",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/snake.webp"
+  },
+  {
+    "id": "rooster",
+    "section": "animals",
+    "emoji": "🐓",
+    "name": "الديك",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/rooster.webp"
+  },
+  {
+    "id": "raccoon",
+    "section": "animals",
+    "emoji": "🦝",
+    "name": "الراكون",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/raccoon.webp"
+  },
+  {
+    "id": "kangaroo",
+    "section": "animals",
+    "emoji": "🦘",
+    "name": "الكنغر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/kangaroo.webp"
+  },
+  {
+    "id": "dog",
+    "section": "animals",
+    "emoji": "🐶",
+    "name": "الكلب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/dog.webp"
+  },
+  {
+    "id": "bat",
+    "section": "animals",
+    "emoji": "🦇",
+    "name": "الخفاش",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bat.webp"
+  },
+  {
+    "id": "butterfly",
+    "section": "animals",
+    "emoji": "🦋",
+    "name": "الفراشة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/butterfly.webp"
+  },
+  {
+    "id": "sloth",
+    "section": "animals",
+    "emoji": "🦥",
+    "name": "الكسول",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/sloth.webp"
+  },
+  {
+    "id": "donkey",
+    "section": "animals",
+    "emoji": "🐴",
+    "name": "الحمار",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/donkey.webp"
+  },
+  {
+    "id": "mouse",
+    "section": "animals",
+    "emoji": "🐭",
+    "name": "الفأر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/mouse.webp"
+  },
+  {
+    "id": "hedgehog",
+    "section": "animals",
+    "emoji": "🦔",
+    "name": "القنفذ",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hedgehog.webp"
+  },
+  {
+    "id": "chicken",
+    "section": "animals",
+    "emoji": "🐔",
+    "name": "الدجاجة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/chicken.webp"
+  },
+  {
+    "id": "otter",
+    "section": "animals",
+    "emoji": "🦦",
+    "name": "ثعلب الماء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/otter.webp"
+  },
+  {
+    "id": "squirrel",
+    "section": "animals",
+    "emoji": "🐿️",
+    "name": "السنجاب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/squirrel.webp"
+  },
+  {
+    "id": "peacock",
+    "section": "animals",
+    "emoji": "🦚",
+    "name": "الطاووس",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/peacock.webp"
+  },
+  {
+    "id": "seal",
+    "section": "animals",
+    "emoji": "🦭",
+    "name": "فقمة البحر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/seal.webp"
+  },
+  {
+    "id": "swan",
+    "section": "animals",
+    "emoji": "🦢",
+    "name": "البجعة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/swan.webp"
+  },
+  {
+    "id": "skunk",
+    "section": "animals",
+    "emoji": "🦨",
+    "name": "الظربان",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/skunk.webp"
+  },
+  {
+    "id": "koala",
+    "section": "animals",
+    "emoji": "🐨",
+    "name": "الكوالا",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/koala.webp"
+  },
+  {
+    "id": "penguin",
+    "section": "animals",
+    "emoji": "🐧",
+    "name": "البطريق",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/penguin.webp"
+  },
+  {
+    "id": "gorilla",
+    "section": "animals",
+    "emoji": "🦍",
+    "name": "الغوريلا",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/gorilla.webp"
+  },
+  {
+    "id": "seahorse",
+    "section": "animals",
+    "emoji": "🐠",
+    "name": "فرس البحر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/seahorse.webp"
+  },
+  {
+    "id": "walrus",
+    "section": "animals",
+    "emoji": "🦭",
+    "name": "الفظ",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/walrus.webp"
+  },
+  {
+    "id": "badger",
+    "section": "animals",
+    "emoji": "🦡",
+    "name": "الغرير",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/badger.webp"
+  },
+  {
+    "id": "hummingbird",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "الطنان",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hummingbird.webp"
+  },
+  {
+    "id": "moth",
+    "section": "animals",
+    "emoji": "🦋",
+    "name": "العثة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/moth.webp"
+  },
+  {
+    "id": "finch",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "كناري",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/finch.webp"
+  },
+  {
+    "id": "condor",
+    "section": "animals",
+    "emoji": "🦅",
+    "name": "الكوندور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/condor.webp"
+  },
+  {
+    "id": "pigeon",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "الحمامة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/pigeon.webp"
+  },
+  {
+    "id": "flamingo",
+    "section": "animals",
+    "emoji": "🦩",
+    "name": "الفلامنغو",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/flamingo.webp"
+  },
+  {
+    "id": "eagle",
+    "section": "animals",
+    "emoji": "🦅",
+    "name": "الصقر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/eagle.webp"
+  },
+  {
+    "id": "stork",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "اللقلق",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/stork.webp"
+  },
+  {
+    "id": "owl",
+    "section": "animals",
+    "emoji": "🦉",
+    "name": "البومة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/owl.webp"
+  },
+  {
+    "id": "pelican",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "البجع",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/pelican.webp"
+  },
+  {
+    "id": "goose",
+    "section": "animals",
+    "emoji": "🦆",
+    "name": "الإوزة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/goose.webp"
+  },
+  {
+    "id": "sparrow",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "عصفور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/sparrow.webp"
+  },
+  {
+    "id": "heron",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "البلشون",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/heron.webp"
+  },
+  {
+    "id": "jellyfish",
+    "section": "animals",
+    "emoji": "🐙",
+    "name": "قنديل البحر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/jellyfish.webp"
+  },
+  {
+    "id": "crane",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "الرافعة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/crane.webp"
+  },
+  {
+    "id": "crab",
+    "section": "animals",
+    "emoji": "🦀",
+    "name": "السلطعون",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/crab.webp"
+  },
+  {
+    "id": "grasshopper",
+    "section": "animals",
+    "emoji": "🦗",
+    "name": "جرادة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/grasshopper.webp"
+  },
+  {
+    "id": "ibis",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "أبو منجل",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ibis.webp"
+  },
+  {
+    "id": "starfish",
+    "section": "animals",
+    "emoji": "⭐",
+    "name": "نجم البحر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/starfish.webp"
+  },
+  {
+    "id": "ladybug",
+    "section": "animals",
+    "emoji": "🐞",
+    "name": "خنفساء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ladybug.webp"
+  },
+  {
+    "id": "hamster",
+    "section": "animals",
+    "emoji": "🐹",
+    "name": "الهامستر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hamster.webp"
+  },
+  {
+    "id": "kingfisher",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "السمكاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/kingfisher.webp"
+  },
+  {
+    "id": "albatross",
+    "section": "animals",
+    "emoji": "🦅",
+    "name": "القطرس",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/albatross.webp"
+  },
+  {
+    "id": "seagull",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "النورس",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/seagull.webp"
+  },
+  {
+    "id": "centipede",
+    "section": "animals",
+    "emoji": "🐛",
+    "name": "أم أربع وأربعين",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/centipede.webp"
+  },
+  {
+    "id": "lizard",
+    "section": "animals",
+    "emoji": "🦎",
+    "name": "سحلية",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/lizard.webp"
+  },
+  {
+    "id": "iguana",
+    "section": "animals",
+    "emoji": "🦎",
+    "name": "إيغوانا",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/iguana.webp"
+  },
+  {
+    "id": "triceratops",
+    "section": "animals",
+    "emoji": "🦕",
+    "name": "التريسيراتوبس",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/triceratops.webp"
+  },
+  {
+    "id": "toad",
+    "section": "animals",
+    "emoji": "🐸",
+    "name": "علجوم",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/toad.webp"
+  },
+  {
+    "id": "python",
+    "section": "animals",
+    "emoji": "🐍",
+    "name": "البيثون",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/python.webp"
+  },
+  {
+    "id": "gecko",
+    "section": "animals",
+    "emoji": "🦎",
+    "name": "جكو",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/gecko.webp"
+  },
+  {
+    "id": "slug",
+    "section": "animals",
+    "emoji": "🐌",
+    "name": "بزاقة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/slug.webp"
+  },
+  {
+    "id": "cricket",
+    "section": "animals",
+    "emoji": "🦗",
+    "name": "صراصر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cricket.webp"
+  },
+  {
+    "id": "salamander",
+    "section": "animals",
+    "emoji": "🦎",
+    "name": "سمندل",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/salamander.webp"
+  },
+  {
+    "id": "alligator",
+    "section": "animals",
+    "emoji": "🐊",
+    "name": "أليجاتور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/alligator.webp"
+  },
+  {
+    "id": "frog",
+    "section": "animals",
+    "emoji": "🐸",
+    "name": "الضفدع",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/frog.webp"
+  },
+  {
+    "id": "newt",
+    "section": "animals",
+    "emoji": "🦎",
+    "name": "سمندل مائي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/newt.webp"
+  },
+  {
+    "id": "millipede",
+    "section": "animals",
+    "emoji": "🐛",
+    "name": "ألفية",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/millipede.webp"
+  },
+  {
+    "id": "tyrannosaurus",
+    "section": "animals",
+    "emoji": "🦕",
+    "name": "التيركس",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/tyrannosaurus.webp"
+  },
+  {
+    "id": "viper",
+    "section": "animals",
+    "emoji": "🐍",
+    "name": "أفعى",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/viper.webp"
+  },
+  {
+    "id": "tortoise",
+    "section": "animals",
+    "emoji": "🐢",
+    "name": "سلحفاة برية",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/tortoise.webp"
+  },
+  {
+    "id": "komodo",
+    "section": "animals",
+    "emoji": "🦎",
+    "name": "ورل كومودو",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/komodo.webp"
+  },
+  {
+    "id": "chameleon",
+    "section": "animals",
+    "emoji": "🦎",
+    "name": "حرباء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/chameleon.webp"
+  },
+  {
+    "id": "caiman",
+    "section": "animals",
+    "emoji": "🐊",
+    "name": "كيمان",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/caiman.webp"
+  },
+  {
+    "id": "monitor",
+    "section": "animals",
+    "emoji": "🦎",
+    "name": "ورل",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/monitor.webp"
+  },
+  {
+    "id": "cobra",
+    "section": "animals",
+    "emoji": "🐍",
+    "name": "كوبرا",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cobra.webp"
+  },
+  {
+    "id": "beaver",
+    "section": "animals",
+    "emoji": "🦫",
+    "name": "القندس",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/beaver.webp"
+  },
+  {
+    "id": "alpaca",
+    "section": "animals",
+    "emoji": "🦙",
+    "name": "الألبكة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/alpaca.webp"
+  },
+  {
+    "id": "gazelle",
+    "section": "animals",
+    "emoji": "🦌",
+    "name": "الظبي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/gazelle.webp"
+  },
+  {
+    "id": "lynx",
+    "section": "animals",
+    "emoji": "🐈",
+    "name": "الوشق",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/lynx.webp"
+  },
+  {
+    "id": "ostrich",
+    "section": "animals",
+    "emoji": "🦤",
+    "name": "النعامة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ostrich.webp"
+  },
+  {
+    "id": "Meteor",
+    "section": "space",
+    "emoji": "🌠",
+    "name": "الشهب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/meteor.webp"
+  },
+  {
+    "id": "Jupiter",
+    "section": "space",
+    "emoji": "🌌",
+    "name": "المشتري",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/jupiter.webp"
+  },
+  {
+    "id": "Crescent",
+    "section": "space",
+    "emoji": "🌙",
+    "name": "الهلال",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/crescent.webp"
+  },
+  {
+    "id": "Mercury",
+    "section": "space",
+    "emoji": "⛰️",
+    "name": "عطارد",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/mercury.webp"
+  },
+  {
+    "id": "Satellite",
+    "section": "space",
+    "emoji": "🛰️",
+    "name": "القمر الصناعي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/satellite.webp"
+  },
+  {
+    "id": "Mars",
+    "section": "space",
+    "emoji": "🔴",
+    "name": "المريخ",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/mars.webp"
+  },
+  {
+    "id": "Telescope",
+    "section": "space",
+    "emoji": "🔭",
+    "name": "التلسكوب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/telescope.webp"
+  },
+  {
+    "id": "Stars",
+    "section": "space",
+    "emoji": "⭐",
+    "name": "النجوم",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/stars.webp"
+  },
+  {
+    "id": "Uranus",
+    "section": "space",
+    "emoji": "🔵",
+    "name": "أورانوس",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/uranus.webp"
+  },
+  {
+    "id": "Rocket",
+    "section": "space",
+    "emoji": "🚀",
+    "name": "الصاروخ",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/rocket.webp"
+  },
+  {
+    "id": "Sun",
+    "section": "space",
+    "emoji": "☀️",
+    "name": "الشمس",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/sun.webp"
+  },
+  {
+    "id": "Andromeda galaxy",
+    "section": "space",
+    "emoji": "🌌",
+    "name": "مجرة أندروميدا",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/andromeda_galaxy.webp"
+  },
+  {
+    "id": "Earth",
+    "section": "space",
+    "emoji": "🌍",
+    "name": "الأرض",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/earth.webp"
+  },
+  {
+    "id": "Neptune",
+    "section": "space",
+    "emoji": "🌌",
+    "name": "نبتون",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/neptune.webp"
+  },
+  {
+    "id": "Venus",
+    "section": "space",
+    "emoji": "🌤️",
+    "name": "الزهرة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/venus.webp"
+  },
+  {
+    "id": "Saturn",
+    "section": "space",
+    "emoji": "🌌",
+    "name": "زحل",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/saturn.webp"
+  },
+  {
+    "id": "Astronaut",
+    "section": "space",
+    "emoji": "👨‍🚀",
+    "name": "رائد الفضاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/astronaut.webp"
+  },
+  {
+    "id": "Moon",
+    "section": "space",
+    "emoji": "🌕",
+    "name": "القمر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/moon.webp"
+  },
+  {
+    "id": "Pluto dwarf planet",
+    "section": "space",
+    "emoji": "⛰️",
+    "name": "بلوتو",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/pluto_dwarf_planet.webp"
+  },
+  {
+    "id": "aurora borealis",
+    "section": "space",
+    "emoji": "🌈",
+    "name": "الشفق القطبي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/aurora_borealis.webp"
+  },
+  {
+    "id": "Milky Way",
+    "section": "space",
+    "emoji": "🌌",
+    "name": "المجرة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/milky_way.webp"
+  },
+  {
+    "id": "Orion nebula",
+    "section": "space",
+    "emoji": "🌫️",
+    "name": "سديم الجبار",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/orion_nebula.webp"
+  },
+  {
+    "id": "Europa moon",
+    "section": "space",
+    "emoji": "🧊",
+    "name": "قمر يوروبا",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/europa_moon.webp"
+  },
+  {
+    "id": "neutron star",
+    "section": "space",
+    "emoji": "✨",
+    "name": "النجم النيوتروني",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/neutron_star.webp"
+  },
+  {
+    "id": "Titan moon",
+    "section": "space",
+    "emoji": "🌌",
+    "name": "قمر تيتان",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/titan_moon.webp"
+  },
+  {
+    "id": "black hole",
+    "section": "space",
+    "emoji": "🕳️",
+    "name": "الثقب الأسود",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/black_hole.webp"
+  },
+  {
+    "id": "Ganymede moon",
+    "section": "space",
+    "emoji": "🌑",
+    "name": "قمر غانيميد",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ganymede_moon.webp"
+  },
+  {
+    "id": "International Space Station",
+    "section": "space",
+    "emoji": "🛰️",
+    "name": "محطة الفضاء الدولية",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/international_space_station.webp"
+  },
+  {
+    "id": "bumblebee",
+    "section": "animals",
+    "emoji": "🐝",
+    "name": "النّحلة الطنّانة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bumblebee.webp"
+  },
+  {
+    "id": "turtle",
+    "section": "animals",
+    "emoji": "🐢",
+    "name": "السلحفاة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/turtle.webp"
+  },
+  {
+    "id": "octopus",
+    "section": "animals",
+    "emoji": "🐙",
+    "name": "الأخطبوط",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/octopus.webp"
+  },
+  {
+    "id": "tiger",
+    "section": "animals",
+    "emoji": "🐯",
+    "name": "النمر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/tiger.webp"
+  },
+  {
+    "id": "rhino",
+    "section": "animals",
+    "emoji": "🦏",
+    "name": "وحيد القرن",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/rhino.webp"
+  },
+  {
+    "id": "rabbit",
+    "section": "animals",
+    "emoji": "🐰",
+    "name": "الأرنب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/rabbit.webp"
+  },
+  {
+    "id": "wolf",
+    "section": "animals",
+    "emoji": "🐺",
+    "name": "الذئب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/wolf.webp"
+  },
+  {
+    "id": "turkey",
+    "section": "animals",
+    "emoji": "🦃",
+    "name": "الديك الرومي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/turkey.webp"
+  },
+  {
+    "id": "cheetah",
+    "section": "animals",
+    "emoji": "🐆",
+    "name": "الشيتا",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cheetah.webp"
+  },
+  {
+    "id": "parrot",
+    "section": "animals",
+    "emoji": "🦜",
+    "name": "الببغاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/parrot.webp"
+  },
+  {
+    "id": "fish",
+    "section": "animals",
+    "emoji": "🐟",
+    "name": "السمكة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/fish.webp"
+  },
+  {
+    "id": "boar",
+    "section": "animals",
+    "emoji": "🐗",
+    "name": "الخنزير البري",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/boar.webp"
+  },
+  {
+    "id": "leopard",
+    "section": "animals",
+    "emoji": "🐆",
+    "name": "الفهد",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/leopard.webp"
+  },
+  {
+    "id": "goat",
+    "section": "animals",
+    "emoji": "🐐",
+    "name": "الماعز",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/goat.webp"
+  },
+  {
+    "id": "spider",
+    "section": "animals",
+    "emoji": "🕷️",
+    "name": "العنكبوت",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/spider.webp"
+  },
+  {
+    "id": "panda",
+    "section": "animals",
+    "emoji": "🐼",
+    "name": "الباندا",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/panda.webp"
+  },
+  {
+    "id": "bison",
+    "section": "animals",
+    "emoji": "🦬",
+    "name": "البيسون",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bison.webp"
+  },
+  {
+    "id": "golden_eagle",
+    "section": "animals",
+    "emoji": "🦅",
+    "name": "العقاب الذهبية",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/golden_eagle.webp"
+  },
+  {
+    "id": "worm",
+    "section": "animals",
+    "emoji": "🐛",
+    "name": "الدودة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/worm.webp"
+  },
+  {
+    "id": "lobster",
+    "section": "animals",
+    "emoji": "🦞",
+    "name": "جراد البحر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/lobster.webp"
+  },
+  {
+    "id": "peregrine_falcon",
+    "section": "animals",
+    "emoji": "🦅",
+    "name": "الشاهين",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/peregrine_falcon.webp"
+  },
+  {
+    "id": "bald_eagle",
+    "section": "animals",
+    "emoji": "🦅",
+    "name": "العقاب الأصلع",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bald_eagle.webp"
+  },
+  {
+    "id": "woodpecker",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "نقار الخشب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/woodpecker.webp"
+  },
+  {
+    "id": "llama",
+    "section": "animals",
+    "emoji": "🦙",
+    "name": "اللاما",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/llama.webp"
+  },
+  {
+    "id": "scorpion",
+    "section": "animals",
+    "emoji": "🦂",
+    "name": "عقرب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/scorpion.webp"
+  },
+  {
+    "id": "Solar Eclipse",
+    "section": "space",
+    "emoji": "🌑",
+    "name": "كسوف الشمس",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/solar_eclipse.webp"
+  },
+  {
+    "id": "Comet",
+    "section": "space",
+    "emoji": "☄️",
+    "name": "المذنب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/comet.webp"
+  },
+  {
+    "id": "camel",
+    "section": "animals",
+    "emoji": "🐪",
+    "name": "الجمل",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/camel.webp"
+  },
+  {
+    "id": "ant",
+    "section": "animals",
+    "emoji": "🐜",
+    "name": "النملة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ant.webp"
+  },
+  {
+    "id": "hippo",
+    "section": "animals",
+    "emoji": "🦛",
+    "name": "فرس النهر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hippo.webp"
+  },
+  {
+    "id": "hawk",
+    "section": "animals",
+    "emoji": "🦅",
+    "name": "باز",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hawk.webp"
+  },
+  {
+    "id": "dragonfly",
+    "section": "animals",
+    "emoji": "🦟",
+    "name": "يعسوب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/dragonfly.webp"
+  },
+  {
+    "id": "shrimp",
+    "section": "animals",
+    "emoji": "🦐",
+    "name": "روبيان",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/shrimp.webp"
+  },
+  {
+    "id": "cat",
+    "section": "animals",
+    "emoji": "🐱",
+    "name": "القطة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cat.webp"
+  },
+  {
+    "id": "bee",
+    "section": "animals",
+    "emoji": "🐝",
+    "name": "النحلة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bee.webp"
+  },
+  {
+    "id": "snail",
+    "section": "animals",
+    "emoji": "🐌",
+    "name": "الحلزون",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/snail.webp"
+  },
+  {
+    "id": "vulture",
+    "section": "animals",
+    "emoji": "🦅",
+    "name": "النسر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/vulture.webp"
+  },
+  {
+    "id": "pig",
+    "section": "animals",
+    "emoji": "🐷",
+    "name": "الخنزير",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/pig.webp"
+  },
+  {
+    "id": "gnu",
+    "section": "animals",
+    "emoji": "🐃",
+    "name": "نو",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/gnu.webp"
+  },
+  {
+    "id": "buffalo",
+    "section": "animals",
+    "emoji": "🐃",
+    "name": "جاموس",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/buffalo.webp"
+  },
+  {
+    "id": "hyena",
+    "section": "animals",
+    "emoji": "🐆",
+    "name": "ضبع",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hyena.webp"
+  },
+  {
+    "id": "jackal",
+    "section": "animals",
+    "emoji": "🐕",
+    "name": "ابن آوى",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/jackal.webp"
+  },
+  {
+    "id": "meerkat",
+    "section": "animals",
+    "emoji": "🦡",
+    "name": "سرقاط",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/meerkat.webp"
+  },
+  {
+    "id": "armadillo",
+    "section": "animals",
+    "emoji": "🦔",
+    "name": "المدرع",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/armadillo.webp"
+  },
+  {
+    "id": "canary",
+    "section": "animals",
+    "emoji": "🐤",
+    "name": "كناري",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/canary.webp"
+  },
+  {
+    "id": "capybara",
+    "section": "animals",
+    "emoji": "🦫",
+    "name": "كابيبارا",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/capybara.webp"
+  },
+  {
+    "id": "jaguar",
+    "section": "animals",
+    "emoji": "🐆",
+    "name": "اليغور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/jaguar.webp"
+  },
+  {
+    "id": "giant_anteater",
+    "section": "animals",
+    "emoji": "🦡",
+    "name": "آكل النمل العملاق",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/giant_anteater.webp"
+  },
+  {
+    "id": "chimpanzee",
+    "section": "animals",
+    "emoji": "🐒",
+    "name": "شمبانزي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/chimpanzee.webp"
+  },
+  {
+    "id": "toucan",
+    "section": "animals",
+    "emoji": "🦜",
+    "name": "الطوقان",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/toucan.webp"
+  },
+  {
+    "id": "marmoset",
+    "section": "animals",
+    "emoji": "🐒",
+    "name": "القشة قرد أميركي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/marmoset.webp"
+  },
+  {
+    "id": "cuckoo",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "وقواق",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cuckoo.webp"
+  },
+  {
+    "id": "gibbon",
+    "section": "animals",
+    "emoji": "🐒",
+    "name": "جيبون",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/gibbon.webp"
+  },
+  {
+    "id": "mosquito",
+    "section": "animals",
+    "emoji": "🦟",
+    "name": "البعوضيات",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/mosquito.webp"
+  },
+  {
+    "id": "fly",
+    "section": "animals",
+    "emoji": "🪰",
+    "name": "ذوات الجناحين",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/fly.webp"
+  },
+  {
+    "id": "killer_whale",
+    "section": "animals",
+    "emoji": "🐋",
+    "name": "الحوت القاتل",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/killer_whale.webp"
+  },
+  {
+    "id": "sea_lion",
+    "section": "animals",
+    "emoji": "🦭",
+    "name": "أسد البحر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/sea_lion.webp"
+  },
+  {
+    "id": "sea_elephant",
+    "section": "animals",
+    "emoji": "🦭",
+    "name": "فيل البحر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/sea_elephant.webp"
+  },
+  {
+    "id": "beluga",
+    "section": "animals",
+    "emoji": "🐋",
+    "name": "الحوت الأبيض",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/beluga.webp"
+  },
+  {
+    "id": "pheasant",
+    "section": "animals",
+    "emoji": "🦃",
+    "name": "طائر التدرج",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/pheasant.webp"
+  },
+  {
+    "id": "eurasian_jay",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "القيق الأوراسي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/eurasian_jay.webp"
+  },
+  {
+    "id": "bobcat",
+    "section": "animals",
+    "emoji": "🐈",
+    "name": "وشق كميت",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/bobcat.webp"
+  },
+  {
+    "id": "robin",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "أبو الحناء الأوروبي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/robin.webp"
+  },
+  {
+    "id": "kookaburra",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "الرفراف طائر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/kookaburra.webp"
+  },
+  {
+    "id": "moose",
+    "section": "animals",
+    "emoji": "🫎",
+    "name": "أيِّل الموظ",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/moose.webp"
+  },
+  {
+    "id": "nightingale",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "عندليب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/nightingale.webp"
+  },
+  {
+    "id": "cougar",
+    "section": "animals",
+    "emoji": "🐆",
+    "name": "أسد الجبال",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cougar.webp"
+  },
+  {
+    "id": "ibex",
+    "section": "animals",
+    "emoji": "🐐",
+    "name": "وعل",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ibex.webp"
+  },
+  {
+    "id": "snow_leopard",
+    "section": "animals",
+    "emoji": "🐆",
+    "name": "نمر الثلوج",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/snow_leopard.webp"
+  },
+  {
+    "id": "ptarmigan",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "طائر الترمجان",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ptarmigan.webp"
+  },
+  {
+    "id": "stoat",
+    "section": "animals",
+    "emoji": "🦫",
+    "name": "ابن عرس قصير الذيل",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/stoat.webp"
+  },
+  {
+    "id": "coyote",
+    "section": "animals",
+    "emoji": "🐺",
+    "name": "ذئب البراري",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/coyote.webp"
+  },
+  {
+    "id": "crow",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "غراب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/crow.webp"
+  },
+  {
+    "id": "magpie",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "عقعق",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/magpie.webp"
+  },
+  {
+    "id": "rattlesnake",
+    "section": "animals",
+    "emoji": "🐍",
+    "name": "أفعى الجلجلة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/rattlesnake.webp"
+  },
+  {
+    "id": "gopher",
+    "section": "animals",
+    "emoji": "🐹",
+    "name": "غوفرية",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/gopher.webp"
+  },
+  {
+    "id": "groundhog",
+    "section": "animals",
+    "emoji": "🦫",
+    "name": "مرموط خنزير الأرض",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/groundhog.webp"
+  },
+  {
+    "id": "mole",
+    "section": "animals",
+    "emoji": "🦡",
+    "name": "خلد",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/mole.webp"
+  },
+  {
+    "id": "hoopoe",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "هدهد",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hoopoe.webp"
+  },
+  {
+    "id": "loon",
+    "section": "animals",
+    "emoji": "🦆",
+    "name": "غواص",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/loon.webp"
+  },
+  {
+    "id": "nutria",
+    "section": "animals",
+    "emoji": "🦫",
+    "name": "كيب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/nutria.webp"
+  },
+  {
+    "id": "brachiosaurus",
+    "section": "animals",
+    "emoji": "🦕",
+    "name": "براكيوصور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/brachiosaurus.webp"
+  },
+  {
+    "id": "stegosaurus",
+    "section": "animals",
+    "emoji": "🦕",
+    "name": "ستيغوصور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/stegosaurus.webp"
+  },
+  {
+    "id": "ankylosaurus",
+    "section": "animals",
+    "emoji": "🦕",
+    "name": "أنكيلوصور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ankylosaurus.webp"
+  },
+  {
+    "id": "archaeopteryx",
+    "section": "animals",
+    "emoji": "🦕",
+    "name": "أركيوبتركس",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/archaeopteryx.webp"
+  },
+  {
+    "id": "ceratosaurus",
+    "section": "animals",
+    "emoji": "🦕",
+    "name": "سيراتوصور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ceratosaurus.webp"
+  },
+  {
+    "id": "african_grey_parrot",
+    "section": "animals",
+    "emoji": "🦜",
+    "name": "الببغاء الرمادي الأفريقي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/african_grey_parrot.webp"
+  },
+  {
+    "id": "ape",
+    "section": "animals",
+    "emoji": "🦍",
+    "name": "القرد الأعلى",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ape.webp"
+  },
+  {
+    "id": "baboon",
+    "section": "animals",
+    "emoji": "🐒",
+    "name": "البابون",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/baboon.webp"
+  },
+  {
+    "id": "barn_owl",
+    "section": "animals",
+    "emoji": "🦉",
+    "name": "بومة الحظائر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/barn_owl.webp"
+  },
+  {
+    "id": "blackbird",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "الشحرور الأسود",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/blackbird.webp"
+  },
+  {
+    "id": "blue_jay",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "القيق الأزرق",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/blue_jay.webp"
+  },
+  {
+    "id": "blue_whale",
+    "section": "animals",
+    "emoji": "🐋",
+    "name": "الحوت الأزرق",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/blue_whale.webp"
+  },
+  {
+    "id": "cicada",
+    "section": "animals",
+    "emoji": "🦗",
+    "name": "حشرة الزيز",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cicada.webp"
+  },
+  {
+    "id": "cockatoo",
+    "section": "animals",
+    "emoji": "🦜",
+    "name": "ببغاء الكوكاتو",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cockatoo.webp"
+  },
+  {
+    "id": "curlew",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "الكروان",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/curlew.webp"
+  },
+  {
+    "id": "elk",
+    "section": "animals",
+    "emoji": "🦌",
+    "name": "الأيل الضخم",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/elk.webp"
+  },
+  {
+    "id": "emu",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "طائر الإيمو",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/emu.webp"
+  },
+  {
+    "id": "goldfinch",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "طائر الحسون",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/goldfinch.webp"
+  },
+  {
+    "id": "guinea_pig",
+    "section": "animals",
+    "emoji": "🐹",
+    "name": "خنزير غينيا",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/guinea_pig.webp"
+  },
+  {
+    "id": "hornbill",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "طائر أبو قرن",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hornbill.webp"
+  },
+  {
+    "id": "howler_monkey",
+    "section": "animals",
+    "emoji": "🐒",
+    "name": "القرد العواء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/howler_monkey.webp"
+  },
+  {
+    "id": "humpback_whale",
+    "section": "animals",
+    "emoji": "🐋",
+    "name": "الحوت الأحدب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/humpback_whale.webp"
+  },
+  {
+    "id": "impala",
+    "section": "animals",
+    "emoji": "🦌",
+    "name": "ظبي الإمبالا",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/impala.webp"
+  },
+  {
+    "id": "indri",
+    "section": "animals",
+    "emoji": "🐒",
+    "name": "الإندري",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/indri.webp"
+  },
+  {
+    "id": "katydid",
+    "section": "animals",
+    "emoji": "🦗",
+    "name": "نطاط الأوراق",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/katydid.webp"
+  },
+  {
+    "id": "lemur",
+    "section": "animals",
+    "emoji": "🐒",
+    "name": "الليمور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/lemur.webp"
+  },
+  {
+    "id": "macaw",
+    "section": "animals",
+    "emoji": "🦜",
+    "name": "ببغاء المكاو",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/macaw.webp"
+  },
+  {
+    "id": "dove",
+    "section": "animals",
+    "emoji": "🕊️",
+    "name": "الحمامة المطوقة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/dove.webp"
+  },
+  {
+    "id": "cardinal",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "الكاردينال الشمالي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/cardinal.webp"
+  },
+  {
+    "id": "puffin",
+    "section": "animals",
+    "emoji": "🐧",
+    "name": "البفن",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/puffin.webp"
+  },
+  {
+    "id": "quail",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "السمان",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/quail.webp"
+  },
+  {
+    "id": "raven",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "الغراب الأسحم",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/raven.webp"
+  },
+  {
+    "id": "red_deer",
+    "section": "animals",
+    "emoji": "🦌",
+    "name": "الأيل الأحمر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/red_deer.webp"
+  },
+  {
+    "id": "starling",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "الزرزور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/starling.webp"
+  },
+  {
+    "id": "tree_frog",
+    "section": "animals",
+    "emoji": "🐸",
+    "name": "ضفدع الشجر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/tree_frog.webp"
+  },
+  {
+    "id": "umbrella_bird",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "الطائر المظلي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/umbrella_bird.webp"
+  },
+  {
+    "id": "ural_owl",
+    "section": "animals",
+    "emoji": "🦉",
+    "name": "بومة الأورال",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ural_owl.webp"
+  },
+  {
+    "id": "wren",
+    "section": "animals",
+    "emoji": "🐦",
+    "name": "طائر النمنمة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/wren.webp"
+  },
+  {
+    "id": "capuchin",
+    "section": "animals",
+    "emoji": "🐒",
+    "name": "قرد الكابوشين",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/capuchin.webp"
+  },
+  {
+    "id": "chinchilla",
+    "section": "animals",
+    "emoji": "🐹",
+    "name": "الشنشيلا",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/chinchilla.webp"
+  },
+  {
+    "id": "anteater",
+    "section": "animals",
+    "emoji": "🦡",
+    "name": "ابن مقرض",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/anteater.webp"
+  },
+  {
+    "id": "gaur",
+    "section": "animals",
+    "emoji": "🐂",
+    "name": "الجور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/gaur.webp"
+  },
+  {
+    "id": "gerbil",
+    "section": "animals",
+    "emoji": "🐭",
+    "name": "اليربوع",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/gerbil.webp"
+  },
+  {
+    "id": "hornet",
+    "section": "animals",
+    "emoji": "🐝",
+    "name": "الدبور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/hornet.webp"
+  },
+  {
+    "id": "okapi",
+    "section": "animals",
+    "emoji": "🦒",
+    "name": "الأكاب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/okapi.webp"
+  },
+  {
+    "id": "orangutan",
+    "section": "animals",
+    "emoji": "🦧",
+    "name": "إنسان الغاب",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/orangutan.webp"
+  },
+  {
+    "id": "ox",
+    "section": "animals",
+    "emoji": "🐂",
+    "name": "الثور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/ox.webp"
+  },
+  {
+    "id": "rat",
+    "section": "animals",
+    "emoji": "🐀",
+    "name": "الجرذ",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/rat.webp"
+  },
+  {
+    "id": "spinosaurus",
+    "section": "animals",
+    "emoji": "🦕",
+    "name": "السبينوصور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/spinosaurus.webp"
+  },
+  {
+    "id": "velociraptor",
+    "section": "animals",
+    "emoji": "🦕",
+    "name": "الفيلوسيرابتور",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/velociraptor.webp"
+  },
+  {
+    "id": "xoloitzcuintli",
+    "section": "animals",
+    "emoji": "🐕",
+    "name": "كلب شووو",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/xoloitzcuintli.webp"
+  },
+  {
+    "id": "yak",
+    "section": "animals",
+    "emoji": "🐂",
+    "name": "ثور الياك",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/yak.webp"
+  },
+  {
+    "id": "letter_ar_alif",
+    "section": "letters",
+    "emoji": "أ",
+    "name": "أَلِف",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_alif.webp"
+  },
+  {
+    "id": "letter_ar_ba",
+    "section": "letters",
+    "emoji": "ب",
+    "name": "بَاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_ba.webp"
+  },
+  {
+    "id": "letter_ar_ta",
+    "section": "letters",
+    "emoji": "ت",
+    "name": "تَاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_ta.webp"
+  },
+  {
+    "id": "letter_ar_tha",
+    "section": "letters",
+    "emoji": "ث",
+    "name": "ثَاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_tha.webp"
+  },
+  {
+    "id": "letter_ar_jim",
+    "section": "letters",
+    "emoji": "ج",
+    "name": "جِيم",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_jim.webp"
+  },
+  {
+    "id": "letter_ar_ha",
+    "section": "letters",
+    "emoji": "ح",
+    "name": "حَاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_ha.webp"
+  },
+  {
+    "id": "letter_ar_kha",
+    "section": "letters",
+    "emoji": "خ",
+    "name": "خَاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_kha.webp"
+  },
+  {
+    "id": "letter_ar_dal",
+    "section": "letters",
+    "emoji": "د",
+    "name": "دَال",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_dal.webp"
+  },
+  {
+    "id": "letter_ar_dhal",
+    "section": "letters",
+    "emoji": "ذ",
+    "name": "ذَال",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_dhal.webp"
+  },
+  {
+    "id": "letter_ar_ra",
+    "section": "letters",
+    "emoji": "ر",
+    "name": "رَاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_ra.webp"
+  },
+  {
+    "id": "letter_ar_zay",
+    "section": "letters",
+    "emoji": "ز",
+    "name": "زَاي",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_zay.webp"
+  },
+  {
+    "id": "letter_ar_sin",
+    "section": "letters",
+    "emoji": "س",
+    "name": "سِين",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_sin.webp"
+  },
+  {
+    "id": "letter_ar_shin",
+    "section": "letters",
+    "emoji": "ش",
+    "name": "شِين",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_shin.webp"
+  },
+  {
+    "id": "letter_ar_sad",
+    "section": "letters",
+    "emoji": "ص",
+    "name": "صَاد",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_sad.webp"
+  },
+  {
+    "id": "letter_ar_dad",
+    "section": "letters",
+    "emoji": "ض",
+    "name": "ضَاد",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_dad.webp"
+  },
+  {
+    "id": "letter_ar_tah",
+    "section": "letters",
+    "emoji": "ط",
+    "name": "طَاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_tah.webp"
+  },
+  {
+    "id": "letter_ar_zah",
+    "section": "letters",
+    "emoji": "ظ",
+    "name": "ظَاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_zah.webp"
+  },
+  {
+    "id": "letter_ar_ain",
+    "section": "letters",
+    "emoji": "ع",
+    "name": "عَيْن",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_ain.webp"
+  },
+  {
+    "id": "letter_ar_ghain",
+    "section": "letters",
+    "emoji": "غ",
+    "name": "غَيْن",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_ghain.webp"
+  },
+  {
+    "id": "letter_ar_fa",
+    "section": "letters",
+    "emoji": "ف",
+    "name": "فَاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_fa.webp"
+  },
+  {
+    "id": "letter_ar_qaf",
+    "section": "letters",
+    "emoji": "ق",
+    "name": "قَاف",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_qaf.webp"
+  },
+  {
+    "id": "letter_ar_kaf",
+    "section": "letters",
+    "emoji": "ك",
+    "name": "كَاف",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_kaf.webp"
+  },
+  {
+    "id": "letter_ar_lam",
+    "section": "letters",
+    "emoji": "ل",
+    "name": "لَام",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_lam.webp"
+  },
+  {
+    "id": "letter_ar_mim",
+    "section": "letters",
+    "emoji": "م",
+    "name": "مِيم",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_mim.webp"
+  },
+  {
+    "id": "letter_ar_nun",
+    "section": "letters",
+    "emoji": "ن",
+    "name": "نُون",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_nun.webp"
+  },
+  {
+    "id": "letter_ar_ha2",
+    "section": "letters",
+    "emoji": "ه",
+    "name": "هَاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_ha2.webp"
+  },
+  {
+    "id": "letter_ar_waw",
+    "section": "letters",
+    "emoji": "و",
+    "name": "وَاو",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_waw.webp"
+  },
+  {
+    "id": "letter_ar_ya",
+    "section": "letters",
+    "emoji": "ي",
+    "name": "يَاء",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_ar_ya.webp"
+  },
+  {
+    "id": "letter_en_a",
+    "section": "letters_en",
+    "emoji": "A",
+    "name": "Letter A",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_a.webp"
+  },
+  {
+    "id": "letter_en_b",
+    "section": "letters_en",
+    "emoji": "B",
+    "name": "Letter B",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_b.webp"
+  },
+  {
+    "id": "letter_en_c",
+    "section": "letters_en",
+    "emoji": "C",
+    "name": "Letter C",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_c.webp"
+  },
+  {
+    "id": "letter_en_d",
+    "section": "letters_en",
+    "emoji": "D",
+    "name": "Letter D",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_d.webp"
+  },
+  {
+    "id": "letter_en_e",
+    "section": "letters_en",
+    "emoji": "E",
+    "name": "Letter E",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_e.webp"
+  },
+  {
+    "id": "letter_en_f",
+    "section": "letters_en",
+    "emoji": "F",
+    "name": "Letter F",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_f.webp"
+  },
+  {
+    "id": "letter_en_g",
+    "section": "letters_en",
+    "emoji": "G",
+    "name": "Letter G",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_g.webp"
+  },
+  {
+    "id": "letter_en_h",
+    "section": "letters_en",
+    "emoji": "H",
+    "name": "Letter H",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_h.webp"
+  },
+  {
+    "id": "letter_en_i",
+    "section": "letters_en",
+    "emoji": "I",
+    "name": "Letter I",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_i.webp"
+  },
+  {
+    "id": "letter_en_j",
+    "section": "letters_en",
+    "emoji": "J",
+    "name": "Letter J",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_j.webp"
+  },
+  {
+    "id": "letter_en_k",
+    "section": "letters_en",
+    "emoji": "K",
+    "name": "Letter K",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_k.webp"
+  },
+  {
+    "id": "letter_en_l",
+    "section": "letters_en",
+    "emoji": "L",
+    "name": "Letter L",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_l.webp"
+  },
+  {
+    "id": "letter_en_m",
+    "section": "letters_en",
+    "emoji": "M",
+    "name": "Letter M",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_m.webp"
+  },
+  {
+    "id": "letter_en_n",
+    "section": "letters_en",
+    "emoji": "N",
+    "name": "Letter N",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_n.webp"
+  },
+  {
+    "id": "letter_en_o",
+    "section": "letters_en",
+    "emoji": "O",
+    "name": "Letter O",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_o.webp"
+  },
+  {
+    "id": "letter_en_p",
+    "section": "letters_en",
+    "emoji": "P",
+    "name": "Letter P",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_p.webp"
+  },
+  {
+    "id": "letter_en_q",
+    "section": "letters_en",
+    "emoji": "Q",
+    "name": "Letter Q",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_q.webp"
+  },
+  {
+    "id": "letter_en_r",
+    "section": "letters_en",
+    "emoji": "R",
+    "name": "Letter R",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_r.webp"
+  },
+  {
+    "id": "letter_en_s",
+    "section": "letters_en",
+    "emoji": "S",
+    "name": "Letter S",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_s.webp"
+  },
+  {
+    "id": "letter_en_t",
+    "section": "letters_en",
+    "emoji": "T",
+    "name": "Letter T",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_t.webp"
+  },
+  {
+    "id": "letter_en_u",
+    "section": "letters_en",
+    "emoji": "U",
+    "name": "Letter U",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_u.webp"
+  },
+  {
+    "id": "letter_en_v",
+    "section": "letters_en",
+    "emoji": "V",
+    "name": "Letter V",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_v.webp"
+  },
+  {
+    "id": "letter_en_w",
+    "section": "letters_en",
+    "emoji": "W",
+    "name": "Letter W",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_w.webp"
+  },
+  {
+    "id": "letter_en_x",
+    "section": "letters_en",
+    "emoji": "X",
+    "name": "Letter X",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_x.webp"
+  },
+  {
+    "id": "letter_en_y",
+    "section": "letters_en",
+    "emoji": "Y",
+    "name": "Letter Y",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_y.webp"
+  },
+  {
+    "id": "letter_en_z",
+    "section": "letters_en",
+    "emoji": "Z",
+    "name": "Letter Z",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/letter_en_z.webp"
+  },
+  {
+    "id": "number_0",
+    "section": "numbers",
+    "emoji": "0",
+    "name": "صفر",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/number_0.webp"
+  },
+  {
+    "id": "number_1",
+    "section": "numbers",
+    "emoji": "1",
+    "name": "واحد",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/number_1.webp"
+  },
+  {
+    "id": "number_2",
+    "section": "numbers",
+    "emoji": "2",
+    "name": "اثنان",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/number_2.webp"
+  },
+  {
+    "id": "number_3",
+    "section": "numbers",
+    "emoji": "3",
+    "name": "ثلاثة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/number_3.webp"
+  },
+  {
+    "id": "number_4",
+    "section": "numbers",
+    "emoji": "4",
+    "name": "أربعة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/number_4.webp"
+  },
+  {
+    "id": "number_5",
+    "section": "numbers",
+    "emoji": "5",
+    "name": "خمسة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/number_5.webp"
+  },
+  {
+    "id": "number_6",
+    "section": "numbers",
+    "emoji": "6",
+    "name": "ستة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/number_6.webp"
+  },
+  {
+    "id": "number_7",
+    "section": "numbers",
+    "emoji": "7",
+    "name": "سبعة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/number_7.webp"
+  },
+  {
+    "id": "number_8",
+    "section": "numbers",
+    "emoji": "8",
+    "name": "ثمانية",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/number_8.webp"
+  },
+  {
+    "id": "number_9",
+    "section": "numbers",
+    "emoji": "9",
+    "name": "تسعة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/number_9.webp"
+  },
+  {
+    "id": "number_10",
+    "section": "numbers",
+    "emoji": "10",
+    "name": "عشرة",
+    "url": "https://github.com/wael0546264638-dev/Wael-Media-Archive/releases/download/kids-custom-cards-v1/number_10.webp"
+  }
 ]
