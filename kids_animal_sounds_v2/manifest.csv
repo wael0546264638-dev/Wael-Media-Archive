@@ -1,0 +1,57 @@
+﻿id,action,upload_path,future_sound_url,app_file,app_change,pair_fix,note
+cat,replace,kids_animal_sounds_v2/cat_sound.mp3,https://raw.githubusercontent.com/wael0546264638-dev/Wael-Media-Archive/main/kids_animal_sounds_v2/cat_sound.mp3,kids-addon/src/main/res/raw/animal_cat.mp3,overwrite with the new file,,one clear domestic cat meow
+monkey,replace,kids_animal_sounds_v2/monkey_sound.mp3,https://raw.githubusercontent.com/wael0546264638-dev/Wael-Media-Archive/main/kids_animal_sounds_v2/monkey_sound.mp3,kids-addon/src/main/res/raw/animal_monkey.mp3,overwrite with the new file,,"brown woolly monkey alarm call, can sound sharp"
+cheetah,replace,kids_animal_sounds_v2/cheetah_sound.mp3,https://raw.githubusercontent.com/wael0546264638-dev/Wael-Media-Archive/main/kids_animal_sounds_v2/cheetah_sound.mp3,kids-addon/src/main/res/raw/animal_cheetah.mp3,overwrite with the new file,,cheetah chirps from a research recording
+lemur,replace,kids_animal_sounds_v2/lemur_sound.mp3,https://raw.githubusercontent.com/wael0546264638-dev/Wael-Media-Archive/main/kids_animal_sounds_v2/lemur_sound.mp3,kids-addon/src/main/res/raw/animal_lemur.mp3,overwrite with the new file,,ring-tailed lemur group calls
+emu,replace,kids_animal_sounds_v2/emu_sound.mp3,https://raw.githubusercontent.com/wael0546264638-dev/Wael-Media-Archive/main/kids_animal_sounds_v2/emu_sound.mp3,kids-addon/src/main/res/raw/animal_emu.mp3,overwrite with the new file,,"same source as the old file with the spoken intro cut; low drumming, quiet on small speakers"
+starling,replace,kids_animal_sounds_v2/starling_sound.mp3,https://raw.githubusercontent.com/wael0546264638-dev/Wael-Media-Archive/main/kids_animal_sounds_v2/starling_sound.mp3,kids-addon/src/main/res/raw/animal_starling.mp3,overwrite with the new file,,"superb starling song, fresh cut from the original recording"
+ox,replace,kids_animal_sounds_v2/ox_sound.mp3,https://raw.githubusercontent.com/wael0546264638-dev/Wael-Media-Archive/main/kids_animal_sounds_v2/ox_sound.mp3,kids-addon/src/main/res/raw/animal_ox.mp3,overwrite with the new file,"gaur: ox gets new file, gaur muted",cattle moo (an ox is cattle)
+red_deer,replace,kids_animal_sounds_v2/red_deer_sound.mp3,https://raw.githubusercontent.com/wael0546264638-dev/Wael-Media-Archive/main/kids_animal_sounds_v2/red_deer_sound.mp3,kids-addon/src/main/res/raw/animal_red_deer.mp3,overwrite with the new file,"deer: red_deer gets new file, deer keeps current",red deer rutting roar; splits the deer pair
+golden_eagle,replace,kids_animal_sounds_v2/golden_eagle_sound.mp3,https://raw.githubusercontent.com/wael0546264638-dev/Wael-Media-Archive/main/kids_animal_sounds_v2/golden_eagle_sound.mp3,kids-addon/src/main/res/raw/animal_golden_eagle.mp3,overwrite with the new file,"eagle: golden_eagle gets new file, eagle keeps current",golden eagle calls; splits the eagle pair
+boar,replace,kids_animal_sounds_v2/boar_sound.mp3,https://raw.githubusercontent.com/wael0546264638-dev/Wael-Media-Archive/main/kids_animal_sounds_v2/boar_sound.mp3,kids-addon/src/main/res/raw/animal_boar.mp3,overwrite with the new file,"pig: boar gets new file, pig keeps current",wild boar grunts; splits the pig pair
+goldfinch,replace,kids_animal_sounds_v2/goldfinch_sound.mp3,https://raw.githubusercontent.com/wael0546264638-dev/Wael-Media-Archive/main/kids_animal_sounds_v2/goldfinch_sound.mp3,kids-addon/src/main/res/raw/animal_goldfinch.mp3,overwrite with the new file,"finch: goldfinch gets new file, finch keeps current",European goldfinch song; splits the finch pair
+leopard,mute,,,kids-addon/src/main/res/raw/animal_leopard.mp3,"add to silentAnimalIds, block playback, delete file",,
+giraffe,mute,,,kids-addon/src/main/res/raw/animal_giraffe.mp3,"add to silentAnimalIds, block playback, delete file",,
+vulture,mute,,,kids-addon/src/main/res/raw/animal_vulture.mp3,"add to silentAnimalIds, block playback, delete file",,
+iguana,mute,,,kids-addon/src/main/res/raw/animal_iguana.mp3,"add to silentAnimalIds, block playback, delete file",,
+chameleon,mute,,,kids-addon/src/main/res/raw/animal_chameleon.mp3,"add to silentAnimalIds, block playback, delete file",,
+python,mute,,,kids-addon/src/main/res/raw/animal_python.mp3,"add to silentAnimalIds, block playback, delete file",,
+skunk,mute,,,kids-addon/src/main/res/raw/animal_skunk.mp3,"add to silentAnimalIds, block playback, delete file",,
+sloth,mute,,,kids-addon/src/main/res/raw/animal_sloth.mp3,"add to silentAnimalIds, block playback, delete file",,
+komodo,mute,,,kids-addon/src/main/res/raw/animal_komodo.mp3,"add to silentAnimalIds, block playback, delete file",,
+ladybug,mute,,,kids-addon/src/main/res/raw/animal_ladybug.mp3,"add to silentAnimalIds, block playback, delete file",,
+starfish,mute,,,kids-addon/src/main/res/raw/animal_starfish.mp3,"add to silentAnimalIds, block playback, delete file",,
+millipede,mute,,,kids-addon/src/main/res/raw/animal_millipede.mp3,"add to silentAnimalIds, block playback, delete file",,
+slug,mute,,,kids-addon/src/main/res/raw/animal_slug.mp3,"add to silentAnimalIds, block playback, delete file",snail: both muted,
+snail,mute,,,kids-addon/src/main/res/raw/animal_snail.mp3,"add to silentAnimalIds, block playback, delete file",slug: both muted,
+fish,mute,,,kids-addon/src/main/res/raw/animal_fish.mp3,"add to silentAnimalIds, block playback, delete file",,
+monitor,mute,,,kids-addon/src/main/res/raw/animal_monitor.mp3,"add to silentAnimalIds, block playback, delete file",,
+lizard,mute,,,kids-addon/src/main/res/raw/animal_lizard.mp3,"add to silentAnimalIds, block playback, delete file",,
+shark,mute,,,kids-addon/src/main/res/raw/animal_shark.mp3,"add to silentAnimalIds, block playback, delete file",,
+jellyfish,mute,,,kids-addon/src/main/res/raw/animal_jellyfish.mp3,"add to silentAnimalIds, block playback, delete file",,
+octopus,mute,,,kids-addon/src/main/res/raw/animal_octopus.mp3,"add to silentAnimalIds, block playback, delete file",,
+worm,mute,,,kids-addon/src/main/res/raw/animal_worm.mp3,"add to silentAnimalIds, block playback, delete file",,
+giant_anteater,mute,,,kids-addon/src/main/res/raw/animal_giant_anteater.mp3,"add to silentAnimalIds, block playback, delete file",,
+scorpion,mute,,,kids-addon/src/main/res/raw/animal_scorpion.mp3,"add to silentAnimalIds, block playback, delete file",,
+turtle,mute,,,kids-addon/src/main/res/raw/animal_turtle.mp3,"add to silentAnimalIds, block playback, delete file",,
+ant,mute,,,kids-addon/src/main/res/raw/animal_ant.mp3,"add to silentAnimalIds, block playback, delete file",,
+gazelle,mute,,,kids-addon/src/main/res/raw/animal_gazelle.mp3,"add to silentAnimalIds, block playback, delete file",,
+gaur,mute,,,kids-addon/src/main/res/raw/animal_gaur.mp3,"add to silentAnimalIds, block playback, delete file",ox: gaur muted,
+viper,mute,,,kids-addon/src/main/res/raw/animal_viper.mp3,"add to silentAnimalIds, block playback, delete file","rattlesnake: viper muted, rattlesnake keeps current",
+lynx,mute,,,kids-addon/src/main/res/raw/animal_lynx.mp3,"add to silentAnimalIds, block playback, delete file","bobcat: lynx muted, bobcat keeps current",
+spider,mute_suggested,,,kids-addon/src/main/res/raw/animal_spider.mp3,needs his OK first,,near-silent animal with a noise clip
+centipede,mute_suggested,,,kids-addon/src/main/res/raw/animal_centipede.mp3,needs his OK first,,near-silent animal with a noise clip
+crab,mute_suggested,,,kids-addon/src/main/res/raw/animal_crab.mp3,needs his OK first,,near-silent animal with a noise clip
+lobster,mute_suggested,,,kids-addon/src/main/res/raw/animal_lobster.mp3,needs his OK first,,near-silent animal with a noise clip
+shrimp,mute_suggested,,,kids-addon/src/main/res/raw/animal_shrimp.mp3,needs his OK first,,near-silent animal with a noise clip
+seahorse,mute_suggested,,,kids-addon/src/main/res/raw/animal_seahorse.mp3,needs his OK first,,near-silent animal with a noise clip
+butterfly,mute_suggested,,,kids-addon/src/main/res/raw/animal_butterfly.mp3,needs his OK first,,near-silent animal with a noise clip
+moth,mute_suggested,,,kids-addon/src/main/res/raw/animal_moth.mp3,needs his OK first,,near-silent animal with a noise clip
+dragonfly,mute_suggested,,,kids-addon/src/main/res/raw/animal_dragonfly.mp3,needs his OK first,,near-silent animal with a noise clip
+gnu,keep,,,kids-addon/src/main/res/raw/animal_gnu.mp3,no change,,needs his ear
+deer,keep,,,kids-addon/src/main/res/raw/animal_deer.mp3,no change,red_deer: deer keeps current file,kept side of a shared-file pair
+eagle,keep,,,kids-addon/src/main/res/raw/animal_eagle.mp3,no change,golden_eagle: eagle keeps current file,kept side of a shared-file pair
+pig,keep,,,kids-addon/src/main/res/raw/animal_pig.mp3,no change,boar: pig keeps current file,kept side of a shared-file pair
+finch,keep,,,kids-addon/src/main/res/raw/animal_finch.mp3,no change,goldfinch: finch keeps current file,kept side of a shared-file pair
+rattlesnake,keep,,,kids-addon/src/main/res/raw/animal_rattlesnake.mp3,no change,viper: rattlesnake keeps current file,kept side of a shared-file pair
+bobcat,keep,,,kids-addon/src/main/res/raw/animal_bobcat.mp3,no change,lynx: bobcat keeps current file,kept side of a shared-file pair
